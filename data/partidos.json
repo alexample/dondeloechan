@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T19:55:40+01:00",
+ "actualizado": "2026-11-28T21:07:48+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -20966,7 +20966,59 @@
     "mplus7",
     "orange1"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    2,
+    3
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "5'",
+     "seg": 290,
+     "j": "Alejandro Grimaldo",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "7'",
+     "seg": 368,
+     "j": "Lee Kang-In",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "26'",
+     "seg": 1560,
+     "j": "Martim Neto",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "41'",
+     "seg": 2448,
+     "j": "Julián Álvarez",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "48'",
+     "seg": 2871,
+     "j": "Buba Sangaré",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-16-eib-bur",
@@ -20981,7 +21033,50 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    3,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "7'",
+     "seg": 361,
+     "j": "Jon Guruzeta",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "38'",
+     "seg": 2238,
+     "j": "Jon Magunacelaya",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "49'",
+     "seg": 2929,
+     "j": "Ignasi Vilarrasa",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "52'",
+     "seg": 3095,
+     "j": "Javier Martón",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-14-alcorcon-real-zaragoza",
@@ -21001,7 +21096,32 @@
    "provisional": false,
    "localAbbr": "ALC",
    "visitanteAbbr": "ZAR",
-   "etiqueta": "Grupo 2"
+   "etiqueta": "Grupo 2",
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "41'",
+     "seg": 2460,
+     "j": "Esteban Aparicio",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45+5'",
+     "seg": 2730,
+     "j": "Pau Sans",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-14-cd-lugo-ud-ourense",
@@ -21027,7 +21147,41 @@
    "localAbbr": "LUG",
    "visitanteAbbr": "OUR",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite TVG; completo, en FANPLAY TV y FootballClub."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite TVG; completo, en FANPLAY TV y FootballClub.",
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "17'",
+     "seg": 1020,
+     "j": "Rufino Lucero",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "51'",
+     "seg": 3060,
+     "j": "Xabi Domínguez",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "61'",
+     "seg": 3660,
+     "j": "Guille Berzal",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-14-juventud-torremolinos-cartagena",
@@ -21046,7 +21200,50 @@
    "localAbbr": "TOR",
    "visitanteAbbr": "CAR",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    1,
+    3
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "19'",
+     "seg": 1140,
+     "j": "Raúl Dacosta",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "56'",
+     "seg": 3360,
+     "j": "Marcos Moreno",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "82'",
+     "seg": 4920,
+     "j": "Álex Guti",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90+4'",
+     "seg": 5424,
+     "j": "Angel Climent",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-14-real-union-arenas-club",
@@ -21065,7 +21262,32 @@
    "localAbbr": "RUN",
    "visitanteAbbr": "ARE",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "21'",
+     "seg": 1260,
+     "j": "Ruben Torres",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "85'",
+     "seg": 5100,
+     "j": "Ekain Azkune",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-14-zamora-pontevedra",
@@ -21084,7 +21306,32 @@
    "localAbbr": "ZAM",
    "visitanteAbbr": "PON",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "10'",
+     "seg": 600,
+     "j": "Javier Carbonell",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "30'",
+     "seg": 1800,
+     "j": "José Albert",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-14-ce-europa-villarreal-b",
@@ -21103,7 +21350,68 @@
    "localAbbr": "EUR",
    "visitanteAbbr": "VIB",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    1,
+    4
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "13'",
+     "seg": 780,
+     "j": "Albert Garcia",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "28'",
+     "seg": 1680,
+     "j": "Nico Barattucci",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "62'",
+     "seg": 3720,
+     "j": "Gori",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "80'",
+     "seg": 4800,
+     "j": "Gori",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "81'",
+     "seg": 4860,
+     "j": "Albert Garcia",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "83'",
+     "seg": 4980,
+     "j": "Douga Fofana",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-14-rma-ala",
@@ -22679,6 +22987,106 @@
    "visitanteAbbr": "SBH"
   },
   {
+   "id": "2627-4-fase-liga-j6-aek-atenas-galatasaray",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-08T21:00:00+01:00",
+   "local": "AEK Atenas",
+   "localId": "aek-atenas",
+   "visitante": "Galatasaray",
+   "visitanteId": "galatasaray",
+   "canales": [],
+   "provisional": true,
+   "localAbbr": "AEK",
+   "visitanteAbbr": "GAL"
+  },
+  {
+   "id": "2627-4-fase-liga-j6-aston-villa-psg",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-08T21:00:00+01:00",
+   "local": "Aston Villa",
+   "localId": "aston-villa",
+   "visitante": "PSG",
+   "visitanteId": "psg",
+   "canales": [],
+   "provisional": true,
+   "localAbbr": "AVL"
+  },
+  {
+   "id": "2627-4-fase-liga-j6-bar-manchester-city",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-08T21:00:00+01:00",
+   "local": "FC Barcelona",
+   "localId": "bar",
+   "visitante": "Manchester City",
+   "visitanteId": "manchester-city",
+   "canales": [
+    "mlc",
+    "mlcmulti",
+    "orange1"
+   ],
+   "provisional": true,
+   "visitanteAbbr": "MCI"
+  },
+  {
+   "id": "2627-4-fase-liga-j6-bayern-munich-slavia-praga",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-08T21:00:00+01:00",
+   "local": "Bayern Múnich",
+   "localId": "bayern-munich",
+   "visitante": "Slavia Praga",
+   "visitanteId": "slavia-praga",
+   "canales": [],
+   "provisional": true,
+   "localAbbr": "BAY",
+   "visitanteAbbr": "SLA"
+  },
+  {
+   "id": "2627-4-fase-liga-j6-manchester-united-rb-leipzig",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-08T21:00:00+01:00",
+   "local": "Manchester United",
+   "localId": "manchester-united",
+   "visitante": "RB Leipzig",
+   "visitanteId": "rb-leipzig",
+   "canales": [],
+   "provisional": true,
+   "localAbbr": "MUN",
+   "visitanteAbbr": "RBL"
+  },
+  {
+   "id": "2627-4-fase-liga-j6-napoli-club-brugge",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-08T21:00:00+01:00",
+   "local": "Napoli",
+   "localId": "napoli",
+   "visitante": "Club Brugge",
+   "visitanteId": "club-brugge",
+   "canales": [],
+   "provisional": true,
+   "localAbbr": "NAP",
+   "visitanteAbbr": "BRU"
+  },
+  {
+   "id": "2627-4-fase-liga-j6-roma-sporting-cp",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-08T21:00:00+01:00",
+   "local": "Roma",
+   "localId": "roma",
+   "visitante": "Sporting CP",
+   "visitanteId": "sporting-cp",
+   "canales": [],
+   "provisional": true,
+   "localAbbr": "ROM",
+   "visitanteAbbr": "SCP"
+  },
+  {
    "id": "2627-2-13-and-mll",
    "liga": 2,
    "jornada": "13",
@@ -22763,6 +23171,16 @@
      36
     ],
     [
+     "rma",
+     14,
+     11,
+     1,
+     2,
+     33,
+     11,
+     34
+    ],
+    [
      "atm",
      14,
      11,
@@ -22771,16 +23189,6 @@
      29,
      12,
      34
-    ],
-    [
-     "rma",
-     13,
-     11,
-     0,
-     2,
-     33,
-     11,
-     33
     ],
     [
      "bet",
@@ -22834,13 +23242,13 @@
     ],
     [
      "ala",
-     13,
+     14,
      4,
-     4,
+     5,
      5,
      18,
      18,
-     16
+     17
     ],
     [
      "vil",
@@ -23068,6 +23476,16 @@
      21
     ],
     [
+     "vll",
+     16,
+     5,
+     5,
+     6,
+     23,
+     22,
+     20
+    ],
+    [
      "sab",
      16,
      4,
@@ -23086,16 +23504,6 @@
      18,
      23,
      20
-    ],
-    [
-     "vll",
-     15,
-     5,
-     4,
-     6,
-     23,
-     22,
-     19
     ],
     [
      "ten",
@@ -23149,13 +23557,13 @@
     ],
     [
      "rsb",
-     15,
+     16,
      3,
-     4,
+     5,
      8,
      17,
      27,
-     13
+     14
     ],
     [
      "and",
@@ -24437,9 +24845,115 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-28T20:07:41+01:00",
-  "cambio": "2026-11-28T19:55:40+01:00",
+  "comprobado": "2026-11-28T21:07:48+01:00",
+  "cambio": "2026-11-28T21:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-11-28T21:07:48+01:00",
+    "nuevos": 7,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 8,
+    "tablas": [
+     "Primera",
+     "Segunda"
+    ],
+    "detalle": [
+     "Nuevo partido: Napoli – Club Brugge",
+     "Nuevo partido: FC Barcelona – Manchester City",
+     "Nuevo partido: Roma – Sporting CP",
+     "Nuevo partido: Manchester United – RB Leipzig",
+     "Nuevo partido: Aston Villa – PSG",
+     "Nuevo partido: Bayern Múnich – Slavia Praga",
+     "Nuevo partido: AEK Atenas – Galatasaray",
+     "Resultado: Elche CF 2-3 Atlético de Madrid",
+     "Resultado: SD Eibar 3-0 Burgos CF",
+     "Resultado: CD Lugo 2-0 UD Ourense",
+     "Resultado: Real Unión 1-1 Arenas Club",
+     "Resultado: Zamora 2-0 Pontevedra",
+     "Resultado: Alcorcón 1-1 Real Zaragoza",
+     "Resultado: Juventud Torremolinos 1-3 Cartagena",
+     "Resultado: CE Europa 1-4 Villarreal B"
+    ],
+    "avisos": 1,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-14-elc-atm",
+       "t": "Elche CF 2-3 Atlético de Madrid"
+      },
+      {
+       "id": "2627-2-16-eib-bur",
+       "t": "SD Eibar 3-0 Burgos CF"
+      },
+      {
+       "id": "2627-5-14-cd-lugo-ud-ourense",
+       "t": "CD Lugo 2-0 UD Ourense"
+      },
+      {
+       "id": "2627-5-14-real-union-arenas-club",
+       "t": "Real Unión 1-1 Arenas Club"
+      },
+      {
+       "id": "2627-5-14-zamora-pontevedra",
+       "t": "Zamora 2-0 Pontevedra"
+      },
+      {
+       "id": "2627-5-14-alcorcon-real-zaragoza",
+       "t": "Alcorcón 1-1 Real Zaragoza"
+      },
+      {
+       "id": "2627-5-14-juventud-torremolinos-cartagena",
+       "t": "Juventud Torremolinos 1-3 Cartagena"
+      },
+      {
+       "id": "2627-5-14-ce-europa-villarreal-b",
+       "t": "CE Europa 1-4 Villarreal B"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-bar-manchester-city",
+       "t": "FC Barcelona – Manchester City"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-4-fase-liga-j6-napoli-club-brugge",
+       "t": "Napoli – Club Brugge (Champions)"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-bar-manchester-city",
+       "t": "FC Barcelona – Manchester City (Champions)"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-roma-sporting-cp",
+       "t": "Roma – Sporting CP (Champions)"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-manchester-united-rb-leipzig",
+       "t": "Manchester United – RB Leipzig (Champions)"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-aston-villa-psg",
+       "t": "Aston Villa – PSG (Champions)"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-bayern-munich-slavia-praga",
+       "t": "Bayern Múnich – Slavia Praga (Champions)"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-aek-atenas-galatasaray",
+       "t": "AEK Atenas – Galatasaray (Champions)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-11-28T20:07:41+01:00",
     "nuevos": 0,
@@ -25026,29 +25540,6 @@
     ],
     "detalle": [],
     "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-28T00:07:50+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 14,
     "items": {
      "resultados": [],
      "canales": [
