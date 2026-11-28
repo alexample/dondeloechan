@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T22:07:42+01:00",
+ "actualizado": "2026-11-28T23:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -21421,7 +21421,50 @@
     "mliga",
     "mliga2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "22'",
+     "seg": 1267,
+     "j": "Toni Martínez",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "61'",
+     "seg": 3601,
+     "j": "Ángel Pérez",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "69'",
+     "seg": 4137,
+     "j": "Kylian Mbappé",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "88'",
+     "seg": 5268,
+     "j": "Jude Bellingham",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-16-vll-rsb",
@@ -21436,7 +21479,50 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    3,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "7'",
+     "seg": 371,
+     "j": "Javier Soroeta",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "26'",
+     "seg": 1555,
+     "j": "Victor Barberà",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45'+1'",
+     "seg": 2700,
+     "j": "Víctor Fernández",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "63'",
+     "seg": 3731,
+     "j": "Víctor Fernández",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-14-cd-extremadura-cp-cacereno",
@@ -21456,7 +21542,50 @@
    "provisional": false,
    "localAbbr": "EXT",
    "visitanteAbbr": "CAC",
-   "etiqueta": "Grupo 1"
+   "etiqueta": "Grupo 1",
+   "marcador": [
+    3,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "22'",
+     "seg": 1320,
+     "j": "Diego Espejo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "28'",
+     "seg": 1680,
+     "j": "Nico Conesa",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "32'",
+     "seg": 1920,
+     "j": "Giovani Zarfino",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "62'",
+     "seg": 3720,
+     "j": "Luis Morcillo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-14-racing-ferrol-merida",
@@ -23181,8 +23310,8 @@
      11,
      0,
      3,
-     33,
-     12,
+     34,
+     13,
      33
     ],
     [
@@ -23231,8 +23360,8 @@
      5,
      4,
      5,
+     20,
      19,
-     18,
      19
     ],
     [
@@ -23466,7 +23595,7 @@
      6,
      4,
      6,
-     25,
+     26,
      23,
      22
     ],
@@ -23557,7 +23686,7 @@
      4,
      9,
      18,
-     29,
+     30,
      13
     ],
     [
@@ -24335,17 +24464,6 @@
        "SD Huesca"
       ],
       [
-       "algeciras-cf",
-       14,
-       5,
-       2,
-       7,
-       18,
-       21,
-       17,
-       "Algeciras CF"
-      ],
-      [
        "atletico-madrileno",
        14,
        4,
@@ -24355,6 +24473,17 @@
        23,
        17,
        "Atlético Madrileño"
+      ],
+      [
+       "algeciras-cf",
+       14,
+       5,
+       2,
+       7,
+       18,
+       21,
+       17,
+       "Algeciras CF"
       ],
       [
        "ue-sant-andreu",
@@ -24840,9 +24969,51 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-28T22:07:42+01:00",
-  "cambio": "2026-11-28T22:07:42+01:00",
+  "comprobado": "2026-11-28T23:07:47+01:00",
+  "cambio": "2026-11-28T23:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-11-28T23:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 3,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Real Madrid 1-2 Deportivo Alavés",
+     "Resultado: Real Valladolid 3-1 Real Sociedad B",
+     "Resultado: CD Extremadura 3-1 CP Cacereño"
+    ],
+    "avisos": 14,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-14-rma-ala",
+       "t": "Real Madrid 1-2 Deportivo Alavés"
+      },
+      {
+       "id": "2627-2-16-vll-rsb",
+       "t": "Real Valladolid 3-1 Real Sociedad B"
+      },
+      {
+       "id": "2627-5-14-cd-extremadura-cp-cacereno",
+       "t": "CD Extremadura 3-1 CP Cacereño"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-28T22:07:42+01:00",
     "nuevos": 0,
@@ -25514,29 +25685,6 @@
     ],
     "detalle": [],
     "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-28T02:07:51+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 14,
     "items": {
      "resultados": [],
      "canales": [
