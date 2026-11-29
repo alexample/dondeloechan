@@ -24975,9 +24975,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-29T10:07:42+01:00",
+  "comprobado": "2026-11-29T11:07:43+01:00",
   "cambio": "2026-11-29T09:44:29+01:00",
   "historial": [
+   {
+    "hora": "2026-11-29T11:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 1,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-29T10:07:42+01:00",
     "nuevos": 0,
@@ -25699,31 +25720,6 @@
        "t": "CD Coria 1-2 Ponferradina"
       }
      ],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-28T14:07:48+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 14,
-    "items": {
-     "resultados": [],
      "canales": [
       {
        "id": "2627-1-15-sev-mal",
