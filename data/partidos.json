@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T09:07:48+01:00",
+ "actualizado": "2026-11-29T09:44:29+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22067,9 +22067,10 @@
    "visitante": "RC Deportivo",
    "visitanteId": "dep",
    "canales": [
+    "mliga2",
     "mcopa"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "POR"
   },
   {
@@ -22210,9 +22211,10 @@
    "visitante": "RC Celta",
    "visitanteId": "cel",
    "canales": [
+    "mliga4",
     "mcopa"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ARO"
   },
   {
@@ -22246,9 +22248,10 @@
    "visitante": "Villarreal CF",
    "visitanteId": "vil",
    "canales": [
+    "mliga3",
     "mcopa"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "SES"
   },
   {
@@ -22289,9 +22292,10 @@
    "visitante": "Málaga CF",
    "visitanteId": "mal",
    "canales": [
+    "mliga3",
     "mcopa"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "COR"
   },
   {
@@ -22319,9 +22323,10 @@
    "visitante": "Burgos CF",
    "visitanteId": "bur",
    "canales": [
+    "mliga4",
     "mcopa"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ZAR"
   },
   {
@@ -22334,9 +22339,10 @@
    "visitante": "CA Osasuna",
    "visitanteId": "osa",
    "canales": [
+    "mliga2",
     "mcopa"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "AMO"
   },
   {
@@ -24464,17 +24470,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "algeciras-cf",
        14,
        5,
@@ -24484,6 +24479,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ue-sant-andreu",
@@ -24969,9 +24975,63 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-29T09:07:48+01:00",
-  "cambio": "2026-11-29T09:07:48+01:00",
+  "comprobado": "2026-11-29T09:44:29+01:00",
+  "cambio": "2026-11-29T09:44:29+01:00",
   "historial": [
+   {
+    "hora": "2026-11-29T09:44:29+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 8,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Canal confirmado: Portugalete – RC Deportivo",
+     "Canal confirmado: Sestao River – Villarreal CF",
+     "Canal confirmado: Arosa SC – RC Celta",
+     "Canal confirmado: Real Zaragoza – Burgos CF",
+     "Canal confirmado: SD Amorebieta – CA Osasuna",
+     "Canal confirmado: CD Coria – Málaga CF"
+    ],
+    "avisos": 1,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      },
+      {
+       "id": "2627-3-segunda-ronda-portugalete-dep",
+       "t": "Portugalete – RC Deportivo · confirmado"
+      },
+      {
+       "id": "2627-3-segunda-ronda-sestao-river-vil",
+       "t": "Sestao River – Villarreal CF · confirmado"
+      },
+      {
+       "id": "2627-3-segunda-ronda-arosa-sc-cel",
+       "t": "Arosa SC – RC Celta · confirmado"
+      },
+      {
+       "id": "2627-3-segunda-ronda-real-zaragoza-bur",
+       "t": "Real Zaragoza – Burgos CF · confirmado"
+      },
+      {
+       "id": "2627-3-segunda-ronda-sd-amorebieta-osa",
+       "t": "SD Amorebieta – CA Osasuna · confirmado"
+      },
+      {
+       "id": "2627-3-segunda-ronda-cd-coria-mal",
+       "t": "CD Coria – Málaga CF · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-29T09:07:48+01:00",
     "nuevos": 0,
@@ -25660,29 +25720,6 @@
     "canales": 2,
     "resultados": 0,
     "tablas": [],
-    "detalle": [],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-28T12:07:41+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
     "detalle": [],
     "avisos": 1,
     "items": {
