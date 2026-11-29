@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T18:07:40+01:00",
+ "actualizado": "2026-11-29T18:48:14+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -21761,7 +21761,6 @@
    "localAbbr": "NAS",
    "visitanteAbbr": "TER",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite Aragón TV; completo, en FANPLAY TV y FootballClub.",
    "marcador": [
     0,
     0
@@ -21807,7 +21806,68 @@
    "canales": [
     "daznll"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    5
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "2'",
+     "seg": 85,
+     "j": "Lamine Yamal",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "9'",
+     "seg": 521,
+     "j": "Pierre-Emerick Aubameyang",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "20'",
+     "seg": 1192,
+     "j": "Dani Olmo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "50'",
+     "seg": 2981,
+     "j": "Raphinha",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "83'",
+     "seg": 4952,
+     "j": "Raphinha",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+1'",
+     "seg": 5400,
+     "j": "Raphinha",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-16-mll-cas",
@@ -21823,7 +21883,23 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    0,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "r",
+     "min": "41'",
+     "seg": 2412,
+     "j": "Arnau Puigmal",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-14-real-aviles-industrial-mirandes",
@@ -23401,7 +23477,7 @@
      13,
      0,
      1,
-     55,
+     56,
      16,
      39
     ],
@@ -23486,6 +23562,16 @@
      19
     ],
     [
+     "vil",
+     14,
+     5,
+     3,
+     6,
+     20,
+     18,
+     18
+    ],
+    [
      "osa",
      14,
      4,
@@ -23494,16 +23580,6 @@
      14,
      24,
      16
-    ],
-    [
-     "vil",
-     13,
-     4,
-     3,
-     6,
-     19,
-     18,
-     15
     ],
     [
      "esp",
@@ -23522,7 +23598,7 @@
      6,
      5,
      17,
-     21,
+     22,
      15
     ],
     [
@@ -23537,12 +23613,12 @@
     ],
     [
      "cel",
-     13,
+     14,
      2,
      7,
-     4,
+     5,
      11,
-     12,
+     13,
      13
     ],
     [
@@ -23682,13 +23758,13 @@
     ],
     [
      "cor",
-     15,
+     16,
      7,
-     2,
+     3,
      6,
      28,
      25,
-     23
+     24
     ],
     [
      "spo",
@@ -23772,13 +23848,13 @@
     ],
     [
      "cad",
-     15,
+     16,
      3,
-     5,
+     6,
      7,
      20,
      19,
-     14
+     15
     ],
     [
      "clb",
@@ -24586,6 +24662,17 @@
        "Atlético Madrileño"
       ],
       [
+       "gimnastic-de-tarragona",
+       14,
+       4,
+       5,
+       5,
+       18,
+       20,
+       17,
+       "Gimnàstic de Tarragona"
+      ],
+      [
        "algeciras-cf",
        14,
        5,
@@ -24606,17 +24693,6 @@
        16,
        16,
        "UE Sant Andreu"
-      ],
-      [
-       "gimnastic-de-tarragona",
-       13,
-       4,
-       4,
-       5,
-       18,
-       20,
-       16,
-       "Gimnàstic de Tarragona"
       ],
       [
        "ce-europa",
@@ -24664,13 +24740,13 @@
       ],
       [
        "cd-teruel",
-       13,
+       14,
        1,
-       4,
+       5,
        8,
        5,
        20,
-       7,
+       8,
        "CD Teruel"
       ]
      ]
@@ -25080,9 +25156,46 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-29T18:07:40+01:00",
-  "cambio": "2026-11-29T18:07:40+01:00",
+  "comprobado": "2026-11-29T18:48:14+01:00",
+  "cambio": "2026-11-29T18:48:14+01:00",
   "historial": [
+   {
+    "hora": "2026-11-29T18:48:14+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 2,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: RC Deportivo 1-5 FC Barcelona",
+     "Resultado: RCD Mallorca 0-0 CD Castellón"
+    ],
+    "avisos": 14,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-14-dep-bar",
+       "t": "RC Deportivo 1-5 FC Barcelona"
+      },
+      {
+       "id": "2627-2-16-mll-cas",
+       "t": "RCD Mallorca 0-0 CD Castellón"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-29T18:07:40+01:00",
     "nuevos": 0,
@@ -25680,112 +25793,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-28T21:07:48+01:00",
-    "nuevos": 7,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 8,
-    "tablas": [
-     "Primera",
-     "Segunda"
-    ],
-    "detalle": [
-     "Nuevo partido: Napoli – Club Brugge",
-     "Nuevo partido: FC Barcelona – Manchester City",
-     "Nuevo partido: Roma – Sporting CP",
-     "Nuevo partido: Manchester United – RB Leipzig",
-     "Nuevo partido: Aston Villa – PSG",
-     "Nuevo partido: Bayern Múnich – Slavia Praga",
-     "Nuevo partido: AEK Atenas – Galatasaray",
-     "Resultado: Elche CF 2-3 Atlético de Madrid",
-     "Resultado: SD Eibar 3-0 Burgos CF",
-     "Resultado: CD Lugo 2-0 UD Ourense",
-     "Resultado: Real Unión 1-1 Arenas Club",
-     "Resultado: Zamora 2-0 Pontevedra",
-     "Resultado: Alcorcón 1-1 Real Zaragoza",
-     "Resultado: Juventud Torremolinos 1-3 Cartagena",
-     "Resultado: CE Europa 1-4 Villarreal B"
-    ],
-    "avisos": 1,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-14-elc-atm",
-       "t": "Elche CF 2-3 Atlético de Madrid"
-      },
-      {
-       "id": "2627-2-16-eib-bur",
-       "t": "SD Eibar 3-0 Burgos CF"
-      },
-      {
-       "id": "2627-5-14-cd-lugo-ud-ourense",
-       "t": "CD Lugo 2-0 UD Ourense"
-      },
-      {
-       "id": "2627-5-14-real-union-arenas-club",
-       "t": "Real Unión 1-1 Arenas Club"
-      },
-      {
-       "id": "2627-5-14-zamora-pontevedra",
-       "t": "Zamora 2-0 Pontevedra"
-      },
-      {
-       "id": "2627-5-14-alcorcon-real-zaragoza",
-       "t": "Alcorcón 1-1 Real Zaragoza"
-      },
-      {
-       "id": "2627-5-14-juventud-torremolinos-cartagena",
-       "t": "Juventud Torremolinos 1-3 Cartagena"
-      },
-      {
-       "id": "2627-5-14-ce-europa-villarreal-b",
-       "t": "CE Europa 1-4 Villarreal B"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-bar-manchester-city",
-       "t": "FC Barcelona – Manchester City"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-4-fase-liga-j6-napoli-club-brugge",
-       "t": "Napoli – Club Brugge (Champions)"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-bar-manchester-city",
-       "t": "FC Barcelona – Manchester City (Champions)"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-roma-sporting-cp",
-       "t": "Roma – Sporting CP (Champions)"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-manchester-united-rb-leipzig",
-       "t": "Manchester United – RB Leipzig (Champions)"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-aston-villa-psg",
-       "t": "Aston Villa – PSG (Champions)"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-bayern-munich-slavia-praga",
-       "t": "Bayern Múnich – Slavia Praga (Champions)"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-aek-atenas-galatasaray",
-       "t": "AEK Atenas – Galatasaray (Champions)"
-      }
-     ]
     }
    }
   ]
