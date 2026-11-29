@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T20:07:42+01:00",
+ "actualizado": "2026-11-29T21:07:44+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -21919,7 +21919,50 @@
    "provisional": false,
    "localAbbr": "AVI",
    "visitanteAbbr": "MIR",
-   "etiqueta": "Grupo 1"
+   "etiqueta": "Grupo 1",
+   "marcador": [
+    0,
+    3
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "11'",
+     "seg": 660,
+     "j": "Raúl Martínez",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45'",
+     "seg": 2700,
+     "j": "Josué Dorrio",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "63'",
+     "seg": 3780,
+     "j": "Aritz Arambarri",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "78'",
+     "seg": 4680,
+     "j": "Riki de Moraes",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-14-cel-vil",
@@ -21934,7 +21977,41 @@
     "mliga",
     "mliga2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "3'",
+     "seg": 176,
+     "j": "Georges Mikautadze",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "30'",
+     "seg": 1756,
+     "j": "Ferran Jutglà",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "54'",
+     "seg": 3194,
+     "j": "Georges Mikautadze",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-16-cad-cor",
@@ -21950,7 +22027,50 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    3
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "22'",
+     "seg": 1290,
+     "j": "García Pascual",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45'+4'",
+     "seg": 2700,
+     "j": "Adnane Ghailan",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "51'",
+     "seg": 3052,
+     "j": "Diego Bri",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "67'",
+     "seg": 4020,
+     "j": "Rubén González",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-14-real-murcia-ue-sant-andreu",
@@ -22538,7 +22658,7 @@
    "canales": [
     "mliga"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-15-villarreal-b-alcorcon",
@@ -22555,7 +22675,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "VIB",
    "visitanteAbbr": "ALC",
    "etiqueta": "Grupo 2"
@@ -23492,6 +23612,101 @@
    ],
    "provisional": false,
    "goles": []
+  },
+  {
+   "id": "2627-4-fase-liga-j6-arsenal-rma",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-09T21:00:00+01:00",
+   "local": "Arsenal",
+   "localId": "arsenal",
+   "visitante": "Real Madrid",
+   "visitanteId": "rma",
+   "canales": [],
+   "provisional": true,
+   "localAbbr": "ARS"
+  },
+  {
+   "id": "2627-4-fase-liga-j6-borussia-dortmund-inter",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-09T21:00:00+01:00",
+   "local": "Borussia Dortmund",
+   "localId": "borussia-dortmund",
+   "visitante": "Inter",
+   "visitanteId": "inter",
+   "canales": [],
+   "provisional": true,
+   "localAbbr": "BVB",
+   "visitanteAbbr": "INT"
+  },
+  {
+   "id": "2627-4-fase-liga-j6-lask-fenerbahce",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-09T21:00:00+01:00",
+   "local": "LASK",
+   "localId": "lask",
+   "visitante": "Fenerbahçe",
+   "visitanteId": "fenerbahce",
+   "canales": [],
+   "provisional": true,
+   "localAbbr": "LAS",
+   "visitanteAbbr": "FEN"
+  },
+  {
+   "id": "2627-4-fase-liga-j6-liverpool-porto",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-09T21:00:00+01:00",
+   "local": "Liverpool",
+   "localId": "liverpool",
+   "visitante": "Porto",
+   "visitanteId": "porto",
+   "canales": [],
+   "provisional": true,
+   "localAbbr": "LIV",
+   "visitanteAbbr": "POR"
+  },
+  {
+   "id": "2627-4-fase-liga-j6-psv-atm",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-09T21:00:00+01:00",
+   "local": "PSV",
+   "localId": "psv",
+   "visitante": "Atlético de Madrid",
+   "visitanteId": "atm",
+   "canales": [],
+   "provisional": true
+  },
+  {
+   "id": "2627-4-fase-liga-j6-rc-lens-bod-glimt",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-09T21:00:00+01:00",
+   "local": "RC Lens",
+   "localId": "rc-lens",
+   "visitante": "Bodø/Glimt",
+   "visitanteId": "bod-glimt",
+   "canales": [],
+   "provisional": true,
+   "localAbbr": "LEN",
+   "visitanteAbbr": "BOD"
+  },
+  {
+   "id": "2627-4-fase-liga-j6-stuttgart-lille",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-09T21:00:00+01:00",
+   "local": "Stuttgart",
+   "localId": "stuttgart",
+   "visitante": "Lille",
+   "visitanteId": "lille",
+   "canales": [],
+   "provisional": true,
+   "localAbbr": "STU",
+   "visitanteAbbr": "LIL"
   }
  ],
  "clasificacion": {
@@ -23540,12 +23755,22 @@
     ],
     [
      "rso",
-     13,
+     14,
      7,
      1,
-     5,
+     6,
      23,
-     23,
+     24,
+     22
+    ],
+    [
+     "sev",
+     14,
+     6,
+     4,
+     4,
+     19,
+     20,
      22
     ],
     [
@@ -23576,16 +23801,6 @@
      5,
      20,
      19,
-     19
-    ],
-    [
-     "sev",
-     13,
-     5,
-     4,
-     4,
-     18,
-     20,
      19
     ],
     [
@@ -23705,13 +23920,13 @@
    "filas": [
     [
      "alm",
-     15,
+     16,
      11,
-     2,
+     3,
      2,
      29,
      13,
-     35
+     36
     ],
     [
      "cas",
@@ -23795,13 +24010,13 @@
     ],
     [
      "spo",
-     15,
+     16,
      7,
-     2,
+     3,
      6,
      16,
      19,
-     23
+     24
     ],
     [
      "vll",
@@ -24354,6 +24569,17 @@
        "UD Logroñés"
       ],
       [
+       "mirandes",
+       14,
+       7,
+       2,
+       5,
+       19,
+       14,
+       23,
+       "Mirandés"
+      ],
+      [
        "bilbao-athletic",
        14,
        6,
@@ -24377,12 +24603,12 @@
       ],
       [
        "real-aviles-industrial",
-       13,
+       14,
        6,
        3,
-       4,
+       5,
        27,
-       18,
+       21,
        21,
        "Real Avilés Industrial"
       ],
@@ -24429,17 +24655,6 @@
        17,
        21,
        "Pontevedra"
-      ],
-      [
-       "mirandes",
-       13,
-       6,
-       2,
-       5,
-       16,
-       14,
-       20,
-       "Mirandés"
       ],
       [
        "cd-extremadura",
@@ -25183,9 +25398,97 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-29T20:07:42+01:00",
-  "cambio": "2026-11-29T20:07:42+01:00",
+  "comprobado": "2026-11-29T21:07:44+01:00",
+  "cambio": "2026-11-29T21:07:44+01:00",
   "historial": [
+   {
+    "hora": "2026-11-29T21:07:44+01:00",
+    "nuevos": 7,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 3,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Arsenal – Real Madrid",
+     "Nuevo partido: Liverpool – Porto",
+     "Nuevo partido: PSV – Atlético de Madrid",
+     "Nuevo partido: Borussia Dortmund – Inter",
+     "Nuevo partido: Stuttgart – Lille",
+     "Nuevo partido: RC Lens – Bodø/Glimt",
+     "Nuevo partido: LASK – Fenerbahçe",
+     "Resultado: RC Celta 1-2 Villarreal CF",
+     "Resultado: Cádiz CF 1-3 Córdoba CF",
+     "Canal confirmado: Deportivo Alavés – RCD Espanyol",
+     "Canal confirmado: Villarreal B – Alcorcón",
+     "Resultado: Real Avilés Industrial 0-3 Mirandés"
+    ],
+    "avisos": 1,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-14-cel-vil",
+       "t": "RC Celta 1-2 Villarreal CF"
+      },
+      {
+       "id": "2627-2-16-cad-cor",
+       "t": "Cádiz CF 1-3 Córdoba CF"
+      },
+      {
+       "id": "2627-5-14-real-aviles-industrial-mirandes",
+       "t": "Real Avilés Industrial 0-3 Mirandés"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      },
+      {
+       "id": "2627-1-15-ala-esp",
+       "t": "Deportivo Alavés – RCD Espanyol · confirmado"
+      },
+      {
+       "id": "2627-5-15-villarreal-b-alcorcon",
+       "t": "Villarreal B – Alcorcón · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-4-fase-liga-j6-arsenal-rma",
+       "t": "Arsenal – Real Madrid (Champions)"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-liverpool-porto",
+       "t": "Liverpool – Porto (Champions)"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-psv-atm",
+       "t": "PSV – Atlético de Madrid (Champions)"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-borussia-dortmund-inter",
+       "t": "Borussia Dortmund – Inter (Champions)"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-stuttgart-lille",
+       "t": "Stuttgart – Lille (Champions)"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-rc-lens-bod-glimt",
+       "t": "RC Lens – Bodø/Glimt (Champions)"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-lask-fenerbahce",
+       "t": "LASK – Fenerbahçe (Champions)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-11-29T20:07:42+01:00",
     "nuevos": 0,
@@ -25781,29 +26084,6 @@
     ],
     "detalle": [],
     "avisos": 14,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-29T00:07:46+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 1,
     "items": {
      "resultados": [],
      "canales": [
