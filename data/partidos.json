@@ -24975,9 +24975,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-29T12:07:41+01:00",
+  "comprobado": "2026-11-29T13:07:46+01:00",
   "cambio": "2026-11-29T09:44:29+01:00",
   "historial": [
+   {
+    "hora": "2026-11-29T13:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 1,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-29T12:07:41+01:00",
     "nuevos": 0,
@@ -25673,43 +25694,6 @@
     "avisos": 1,
     "items": {
      "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-28T16:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 2,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Real Betis 0-1 Rayo Vallecano",
-     "Resultado: UD Las Palmas 4-1 FC Andorra"
-    ],
-    "avisos": 1,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-14-bet-ray",
-       "t": "Real Betis 0-1 Rayo Vallecano"
-      },
-      {
-       "id": "2627-2-16-lpa-and",
-       "t": "UD Las Palmas 4-1 FC Andorra"
-      }
-     ],
      "canales": [
       {
        "id": "2627-1-15-sev-mal",
