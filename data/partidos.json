@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T09:44:29+01:00",
+ "actualizado": "2026-11-29T14:07:51+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -21605,7 +21605,32 @@
    "provisional": false,
    "localAbbr": "RFE",
    "visitanteAbbr": "MER",
-   "etiqueta": "Grupo 1"
+   "etiqueta": "Grupo 1",
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "5'",
+     "seg": 300,
+     "j": "Sigurður Hallsson",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "65'",
+     "seg": 3900,
+     "j": "Etienne Eto'o",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-14-val-osa",
@@ -23381,6 +23406,16 @@
      19
     ],
     [
+     "osa",
+     14,
+     4,
+     4,
+     6,
+     13,
+     23,
+     16
+    ],
+    [
      "vil",
      13,
      4,
@@ -23421,16 +23456,6 @@
      15
     ],
     [
-     "osa",
-     13,
-     4,
-     3,
-     6,
-     13,
-     23,
-     15
-    ],
-    [
      "cel",
      13,
      2,
@@ -23441,6 +23466,16 @@
      13
     ],
     [
+     "val",
+     14,
+     3,
+     4,
+     7,
+     9,
+     20,
+     13
+    ],
+    [
      "lev",
      14,
      2,
@@ -23448,16 +23483,6 @@
      6,
      18,
      25,
-     12
-    ],
-    [
-     "val",
-     13,
-     3,
-     3,
-     7,
-     9,
-     20,
      12
     ],
     [
@@ -23516,6 +23541,16 @@
      33
     ],
     [
+     "gra",
+     15,
+     9,
+     3,
+     3,
+     23,
+     15,
+     30
+    ],
+    [
      "gir",
      16,
      8,
@@ -23533,16 +23568,6 @@
      4,
      26,
      17,
-     27
-    ],
-    [
-     "gra",
-     14,
-     8,
-     3,
-     3,
-     22,
-     15,
      27
     ],
     [
@@ -23707,12 +23732,12 @@
     ],
     [
      "ceu",
-     15,
+     16,
      1,
      2,
+     13,
      12,
-     12,
-     35,
+     36,
      5
     ]
    ]
@@ -24470,17 +24495,6 @@
        "SD Huesca"
       ],
       [
-       "algeciras-cf",
-       14,
-       5,
-       2,
-       7,
-       18,
-       21,
-       17,
-       "Algeciras CF"
-      ],
-      [
        "atletico-madrileno",
        14,
        4,
@@ -24490,6 +24504,17 @@
        23,
        17,
        "Atlético Madrileño"
+      ],
+      [
+       "algeciras-cf",
+       14,
+       5,
+       2,
+       7,
+       18,
+       21,
+       17,
+       "Algeciras CF"
       ],
       [
        "ue-sant-andreu",
@@ -24975,9 +25000,41 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-29T13:07:46+01:00",
-  "cambio": "2026-11-29T09:44:29+01:00",
+  "comprobado": "2026-11-29T14:07:51+01:00",
+  "cambio": "2026-11-29T14:07:51+01:00",
   "historial": [
+   {
+    "hora": "2026-11-29T14:07:51+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 1,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Racing Ferrol 1-1 Mérida"
+    ],
+    "avisos": 14,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-14-racing-ferrol-merida",
+       "t": "Racing Ferrol 1-1 Mérida"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-29T13:07:46+01:00",
     "nuevos": 0,
@@ -25664,31 +25721,6 @@
     "tablas": [
      "Primera",
      "Segunda"
-    ],
-    "detalle": [],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-28T17:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
     ],
     "detalle": [],
     "avisos": 1,
