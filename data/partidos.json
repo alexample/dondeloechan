@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T22:07:47+01:00",
+ "actualizado": "2026-11-29T23:07:44+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22097,7 +22097,41 @@
    "provisional": false,
    "localAbbr": "MUR",
    "visitanteAbbr": "SAN",
-   "etiqueta": "Grupo 2"
+   "etiqueta": "Grupo 2",
+   "marcador": [
+    0,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "r",
+     "min": "14'",
+     "seg": 840,
+     "j": "Javi Moreno",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "63'",
+     "seg": 3780,
+     "j": "Pablo Agudín",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "76'",
+     "seg": 4560,
+     "j": "Alex Bermejo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-14-rso-sev",
@@ -22111,7 +22145,63 @@
    "canales": [
     "daznll"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "2'",
+     "seg": 81,
+     "j": "Felix Correia",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "37'",
+     "seg": 2203,
+     "j": "Rubén Vargas",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "49'",
+     "seg": 2910,
+     "j": "Luka Sucic",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "84'",
+     "seg": 5012,
+     "j": "Youssouf Fofana",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'",
+     "seg": 5376,
+     "j": "Daniel Díaz",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+6'",
+     "seg": 5400,
+     "j": "Isaac Romero",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-16-alm-spo",
@@ -22128,7 +22218,23 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "30'",
+     "seg": 1798,
+     "j": "Quim Junyent",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-16-ovi-clb",
@@ -23759,8 +23865,8 @@
      6,
      4,
      4,
-     20,
-     20,
+     22,
+     22,
      22
     ],
     [
@@ -23769,8 +23875,8 @@
      7,
      1,
      6,
-     23,
      25,
+     27,
      22
     ],
     [
@@ -24828,12 +24934,12 @@
       ],
       [
        "real-murcia",
-       13,
+       14,
        7,
        2,
-       4,
+       5,
        16,
-       11,
+       13,
        23,
        "Real Murcia"
       ],
@@ -24860,17 +24966,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -24882,6 +24977,28 @@
        "Real Madrid Castilla"
       ],
       [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
+      ],
+      [
+       "ue-sant-andreu",
+       14,
+       5,
+       4,
+       5,
+       19,
+       16,
+       19,
+       "UE Sant Andreu"
+      ],
+      [
        "sd-huesca",
        14,
        4,
@@ -24891,17 +25008,6 @@
        18,
        18,
        "SD Huesca"
-      ],
-      [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
       ],
       [
        "gimnastic-de-tarragona",
@@ -24926,15 +25032,15 @@
        "Algeciras CF"
       ],
       [
-       "ue-sant-andreu",
-       13,
-       4,
+       "atletico-madrileno",
+       14,
        4,
        5,
+       5,
+       23,
+       23,
        17,
-       16,
-       16,
-       "UE Sant Andreu"
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -25398,9 +25504,45 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-29T22:07:47+01:00",
-  "cambio": "2026-11-29T22:07:47+01:00",
+  "comprobado": "2026-11-29T23:07:44+01:00",
+  "cambio": "2026-11-29T23:07:44+01:00",
   "historial": [
+   {
+    "hora": "2026-11-29T23:07:44+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 2,
+    "tablas": [
+     "Primera",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: UD Almería 1-0 Real Sporting",
+     "Resultado: Real Murcia 0-2 UE Sant Andreu"
+    ],
+    "avisos": 1,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-2-16-alm-spo",
+       "t": "UD Almería 1-0 Real Sporting"
+      },
+      {
+       "id": "2627-5-14-real-murcia-ue-sant-andreu",
+       "t": "Real Murcia 0-2 UE Sant Andreu"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-29T22:07:47+01:00",
     "nuevos": 0,
@@ -26063,29 +26205,6 @@
     ],
     "detalle": [],
     "avisos": 14,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-29T01:35:56+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 1,
     "items": {
      "resultados": [],
      "canales": [
