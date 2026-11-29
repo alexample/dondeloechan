@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T16:07:40+01:00",
+ "actualizado": "2026-11-29T17:07:40+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -23385,13 +23385,13 @@
    "filas": [
     [
      "bar",
+     14,
      13,
-     12,
      0,
      1,
-     51,
-     15,
-     36
+     53,
+     16,
+     39
     ],
     [
      "atm",
@@ -23505,12 +23505,12 @@
     ],
     [
      "dep",
-     13,
+     14,
      3,
      6,
-     4,
-     16,
+     5,
      17,
+     19,
      15
     ],
     [
@@ -23600,13 +23600,13 @@
     ],
     [
      "cas",
-     14,
+     15,
      10,
-     3,
+     4,
      1,
      26,
      5,
-     33
+     34
     ],
     [
      "gra",
@@ -23660,13 +23660,13 @@
     ],
     [
      "mll",
-     14,
+     15,
      6,
-     6,
+     7,
      2,
      18,
      10,
-     24
+     25
     ],
     [
      "cor",
@@ -25068,9 +25068,33 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-29T16:07:40+01:00",
-  "cambio": "2026-11-29T16:07:40+01:00",
+  "comprobado": "2026-11-29T17:07:40+01:00",
+  "cambio": "2026-11-29T17:07:40+01:00",
   "historial": [
+   {
+    "hora": "2026-11-29T17:07:40+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Segunda"
+    ],
+    "detalle": [],
+    "avisos": 1,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-29T16:07:40+01:00",
     "nuevos": 0,
@@ -25723,30 +25747,6 @@
     "canales": 2,
     "resultados": 0,
     "tablas": [],
-    "detalle": [],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-28T19:55:40+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda"
-    ],
     "detalle": [],
     "avisos": 1,
     "items": {
