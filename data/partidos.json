@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T18:48:14+01:00",
+ "actualizado": "2026-11-29T19:07:45+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -23398,6 +23398,33 @@
    "visitanteAbbr": "SCP"
   },
   {
+   "id": "2627-4-fase-liga-j6-bet-como",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-09T18:45:00+01:00",
+   "local": "Real Betis",
+   "localId": "bet",
+   "visitante": "Como",
+   "visitanteId": "como",
+   "canales": [],
+   "provisional": true,
+   "visitanteAbbr": "COM"
+  },
+  {
+   "id": "2627-4-fase-liga-j6-slovan-bratislava-shakhtar-donetsk",
+   "liga": 4,
+   "jornada": "Fase liga · J6",
+   "inicio": "2026-12-09T18:45:00+01:00",
+   "local": "Slovan Bratislava",
+   "localId": "slovan-bratislava",
+   "visitante": "Shakhtar Donetsk",
+   "visitanteId": "shakhtar-donetsk",
+   "canales": [],
+   "provisional": true,
+   "localAbbr": "SLO",
+   "visitanteAbbr": "SHA"
+  },
+  {
    "id": "2627-2-13-and-mll",
    "liga": 2,
    "jornada": "13",
@@ -23564,12 +23591,12 @@
     [
      "vil",
      14,
-     5,
-     3,
+     4,
+     4,
      6,
      20,
-     18,
-     18
+     19,
+     16
     ],
     [
      "osa",
@@ -23615,11 +23642,11 @@
      "cel",
      14,
      2,
-     7,
-     5,
-     11,
+     8,
+     4,
+     12,
      13,
-     13
+     14
     ],
     [
      "val",
@@ -23760,11 +23787,11 @@
      "cor",
      16,
      7,
-     3,
-     6,
+     2,
+     7,
      28,
-     25,
-     24
+     26,
+     23
     ],
     [
      "spo",
@@ -23837,6 +23864,16 @@
      19
     ],
     [
+     "cad",
+     16,
+     4,
+     5,
+     7,
+     21,
+     19,
+     17
+    ],
+    [
      "alb",
      16,
      5,
@@ -23845,16 +23882,6 @@
      18,
      25,
      16
-    ],
-    [
-     "cad",
-     16,
-     3,
-     6,
-     7,
-     20,
-     19,
-     15
     ],
     [
      "clb",
@@ -24618,17 +24645,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -24640,6 +24656,17 @@
        "Real Madrid Castilla"
       ],
       [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
+      ],
+      [
        "sd-huesca",
        14,
        4,
@@ -24649,17 +24676,6 @@
        18,
        18,
        "SD Huesca"
-      ],
-      [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
       ],
       [
        "gimnastic-de-tarragona",
@@ -24682,6 +24698,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ue-sant-andreu",
@@ -25156,9 +25183,46 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-29T18:48:14+01:00",
-  "cambio": "2026-11-29T18:48:14+01:00",
+  "comprobado": "2026-11-29T19:07:45+01:00",
+  "cambio": "2026-11-29T19:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-11-29T19:07:45+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Real Betis – Como",
+     "Nuevo partido: Slovan Bratislava – Shakhtar Donetsk"
+    ],
+    "avisos": 1,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-4-fase-liga-j6-bet-como",
+       "t": "Real Betis – Como (Champions)"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-slovan-bratislava-shakhtar-donetsk",
+       "t": "Slovan Bratislava – Shakhtar Donetsk (Champions)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-11-29T18:48:14+01:00",
     "nuevos": 0,
@@ -25760,31 +25824,6 @@
        "t": "CD Extremadura 3-1 CP Cacereño"
       }
      ],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-28T22:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
      "canales": [
       {
        "id": "2627-1-15-sev-mal",
