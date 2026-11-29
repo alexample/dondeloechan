@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T15:07:41+01:00",
+ "actualizado": "2026-11-29T16:07:40+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -21645,7 +21645,32 @@
     "daznll",
     "daznll2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "63'",
+     "seg": 3779,
+     "j": "Rubén García",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "74'",
+     "seg": 4401,
+     "j": "Hugo Duro",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-16-gra-ceu",
@@ -21660,7 +21685,50 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    3,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "7'",
+     "seg": 372,
+     "j": "Jorge Pascual Medina",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "60'",
+     "seg": 3560,
+     "j": "Gerard Gumbau",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "68'",
+     "seg": 4021,
+     "j": "Diego Pampín",
+     "lado": "V",
+     "pen": false,
+     "pp": true
+    },
+    {
+     "t": "g",
+     "min": "90'+7'",
+     "seg": 5400,
+     "j": "José Arnaiz",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-14-gimnastic-de-tarragona-cd-teruel",
@@ -23411,8 +23479,8 @@
      4,
      4,
      6,
-     13,
-     23,
+     14,
+     24,
      16
     ],
     [
@@ -23471,8 +23539,8 @@
      3,
      4,
      7,
-     9,
-     20,
+     10,
+     21,
      13
     ],
     [
@@ -23546,8 +23614,8 @@
      9,
      3,
      3,
-     23,
-     15,
+     25,
+     16,
      30
     ],
     [
@@ -23736,8 +23804,8 @@
      1,
      2,
      13,
-     12,
-     36,
+     13,
+     38,
      5
     ]
    ]
@@ -25000,9 +25068,45 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-29T15:07:41+01:00",
-  "cambio": "2026-11-29T15:07:41+01:00",
+  "comprobado": "2026-11-29T16:07:40+01:00",
+  "cambio": "2026-11-29T16:07:40+01:00",
   "historial": [
+   {
+    "hora": "2026-11-29T16:07:40+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 2,
+    "tablas": [
+     "Primera",
+     "Segunda"
+    ],
+    "detalle": [
+     "Resultado: Valencia CF 1-1 CA Osasuna",
+     "Resultado: Granada CF 3-1 AD Ceuta FC"
+    ],
+    "avisos": 1,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-14-val-osa",
+       "t": "Valencia CF 1-1 CA Osasuna"
+      },
+      {
+       "id": "2627-2-16-gra-ceu",
+       "t": "Granada CF 3-1 AD Ceuta FC"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-29T15:07:41+01:00",
     "nuevos": 0,
@@ -25655,84 +25759,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-28T19:07:40+01:00",
-    "nuevos": 2,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 8,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Villarreal CF – Sabah",
-     "Nuevo partido: Viking – Feyenoord",
-     "Resultado: Málaga CF 3-4 Athletic Club",
-     "Resultado: Albacete BP 4-0 CD Tenerife",
-     "Resultado: CD Eldense 3-2 Girona FC",
-     "Resultado: UD Logroñés 0-1 Barakaldo CF",
-     "Resultado: Unionistas de Salamanca 2-1 Deportivo Fabril",
-     "Resultado: Algeciras CF 0-2 SD Huesca",
-     "Resultado: UD Ibiza 3-0 Atlético Madrileño",
-     "Resultado: Real Jaén 4-2 Águilas FC"
-    ],
-    "avisos": 1,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-14-mal-ath",
-       "t": "Málaga CF 3-4 Athletic Club"
-      },
-      {
-       "id": "2627-2-16-alb-ten",
-       "t": "Albacete BP 4-0 CD Tenerife"
-      },
-      {
-       "id": "2627-2-16-eld-gir",
-       "t": "CD Eldense 3-2 Girona FC"
-      },
-      {
-       "id": "2627-5-14-ud-logrones-barakaldo-cf",
-       "t": "UD Logroñés 0-1 Barakaldo CF"
-      },
-      {
-       "id": "2627-5-14-unionistas-de-salamanca-deportivo-fabril",
-       "t": "Unionistas de Salamanca 2-1 Deportivo Fabril"
-      },
-      {
-       "id": "2627-5-14-algeciras-cf-sd-huesca",
-       "t": "Algeciras CF 0-2 SD Huesca"
-      },
-      {
-       "id": "2627-5-14-ud-ibiza-atletico-madrileno",
-       "t": "UD Ibiza 3-0 Atlético Madrileño"
-      },
-      {
-       "id": "2627-5-14-real-jaen-aguilas-fc",
-       "t": "Real Jaén 4-2 Águilas FC"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-4-fase-liga-j6-vil-sabah",
-       "t": "Villarreal CF – Sabah (Champions)"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-viking-feyenoord",
-       "t": "Viking – Feyenoord (Champions)"
-      }
-     ]
     }
    }
   ]
