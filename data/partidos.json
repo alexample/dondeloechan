@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T03:07:43+01:00",
+ "actualizado": "2026-11-29T09:07:48+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24464,17 +24464,6 @@
        "SD Huesca"
       ],
       [
-       "algeciras-cf",
-       14,
-       5,
-       2,
-       7,
-       18,
-       21,
-       17,
-       "Algeciras CF"
-      ],
-      [
        "atletico-madrileno",
        14,
        4,
@@ -24484,6 +24473,17 @@
        23,
        17,
        "Atlético Madrileño"
+      ],
+      [
+       "algeciras-cf",
+       14,
+       5,
+       2,
+       7,
+       18,
+       21,
+       17,
+       "Algeciras CF"
       ],
       [
        "ue-sant-andreu",
@@ -24969,9 +24969,32 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-29T08:07:41+01:00",
-  "cambio": "2026-11-29T03:07:43+01:00",
+  "comprobado": "2026-11-29T09:07:48+01:00",
+  "cambio": "2026-11-29T09:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-11-29T09:07:48+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 14,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-29T08:07:41+01:00",
     "nuevos": 0,
@@ -25662,27 +25685,6 @@
     ],
     "detalle": [],
     "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-28T11:24:08+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 14,
     "items": {
      "resultados": [],
      "canales": [
