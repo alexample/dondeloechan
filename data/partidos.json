@@ -25509,9 +25509,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-30T11:07:42+01:00",
+  "comprobado": "2026-11-30T12:07:45+01:00",
   "cambio": "2026-11-30T05:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-11-30T12:07:45+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 1,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-30T11:07:42+01:00",
     "nuevos": 0,
@@ -26154,29 +26175,6 @@
        "t": "Granada CF 3-1 AD Ceuta FC"
       }
      ],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-29T15:07:41+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
      "canales": [
       {
        "id": "2627-1-15-sev-mal",
