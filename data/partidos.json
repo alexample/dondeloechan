@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T13:07:44+01:00",
+ "actualizado": "2026-11-30T14:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22803,7 +22803,7 @@
    "canales": [
     "mliga"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-17-rsb-leg",
@@ -22818,7 +22818,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-1-15-ray-lev",
@@ -25509,9 +25509,41 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-30T13:07:44+01:00",
-  "cambio": "2026-11-30T13:07:44+01:00",
+  "comprobado": "2026-11-30T14:07:46+01:00",
+  "cambio": "2026-11-30T14:07:46+01:00",
   "historial": [
+   {
+    "hora": "2026-11-30T14:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Real Racing Club – RC Deportivo",
+     "Canal confirmado: Real Sociedad B – CD Leganés"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      },
+      {
+       "id": "2627-1-15-rac-dep",
+       "t": "Real Racing Club – RC Deportivo · confirmado"
+      },
+      {
+       "id": "2627-2-17-rsb-leg",
+       "t": "Real Sociedad B – CD Leganés · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-30T13:07:44+01:00",
     "nuevos": 0,
@@ -26140,30 +26172,6 @@
        "t": "Gimnàstic de Tarragona 0-0 CD Teruel"
       }
      ],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-29T17:07:40+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda"
-    ],
-    "detalle": [],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
      "canales": [
       {
        "id": "2627-1-15-sev-mal",
