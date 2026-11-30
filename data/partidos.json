@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T21:07:43+01:00",
+ "actualizado": "2026-11-30T22:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24405,8 +24405,8 @@
      7,
      3,
      6,
-     21,
-     21,
+     22,
+     22,
      24
     ],
     [
@@ -24495,8 +24495,8 @@
      3,
      5,
      8,
-     20,
-     28,
+     21,
+     29,
      14
     ],
     [
@@ -25789,9 +25789,32 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-30T21:07:43+01:00",
-  "cambio": "2026-11-30T21:07:43+01:00",
+  "comprobado": "2026-11-30T22:07:43+01:00",
+  "cambio": "2026-11-30T22:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-11-30T22:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Segunda"
+    ],
+    "detalle": [],
+    "avisos": 1,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-30T21:07:43+01:00",
     "nuevos": 8,
@@ -26587,34 +26610,6 @@
     "avisos": 1,
     "items": {
      "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-30T00:07:40+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 1,
-    "tablas": [],
-    "detalle": [
-     "Resultado: Real Sociedad 2-4 Sevilla FC"
-    ],
-    "avisos": 1,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-14-rso-sev",
-       "t": "Real Sociedad 2-4 Sevilla FC"
-      }
-     ],
      "canales": [
       {
        "id": "2627-1-15-sev-mal",
