@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T05:07:42+01:00",
+ "actualizado": "2026-11-30T13:07:44+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22751,8 +22751,8 @@
    "visitante": "CA Osasuna",
    "visitanteId": "osa",
    "canales": [
-    "mliga2",
-    "mcopa"
+    "tdp",
+    "rtveplay"
    ],
    "provisional": false,
    "localAbbr": "AMO"
@@ -25509,9 +25509,34 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-30T12:07:45+01:00",
-  "cambio": "2026-11-30T05:07:42+01:00",
+  "comprobado": "2026-11-30T13:07:44+01:00",
+  "cambio": "2026-11-30T13:07:44+01:00",
   "historial": [
+   {
+    "hora": "2026-11-30T13:07:44+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      },
+      {
+       "id": "2627-3-segunda-ronda-sd-amorebieta-osa",
+       "t": "SD Amorebieta – CA Osasuna"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-11-30T12:07:45+01:00",
     "nuevos": 0,
@@ -26139,42 +26164,6 @@
     "avisos": 1,
     "items": {
      "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-29T16:07:40+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 2,
-    "tablas": [
-     "Primera",
-     "Segunda"
-    ],
-    "detalle": [
-     "Resultado: Valencia CF 1-1 CA Osasuna",
-     "Resultado: Granada CF 3-1 AD Ceuta FC"
-    ],
-    "avisos": 1,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-14-val-osa",
-       "t": "Valencia CF 1-1 CA Osasuna"
-      },
-      {
-       "id": "2627-2-16-gra-ceu",
-       "t": "Granada CF 3-1 AD Ceuta FC"
-      }
-     ],
      "canales": [
       {
        "id": "2627-1-15-sev-mal",
