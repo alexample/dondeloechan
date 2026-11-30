@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T16:07:43+01:00",
+ "actualizado": "2026-11-30T17:07:49+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22825,7 +22825,7 @@
    "canales": [
     "mliga"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-17-sab-eib",
@@ -22840,7 +22840,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-15-barakaldo-cf-bilbao-athletic",
@@ -22855,7 +22855,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "BAR",
    "visitanteAbbr": "BIL",
    "etiqueta": "Grupo 1",
@@ -22874,7 +22874,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "TER",
    "visitanteAbbr": "TOR",
    "etiqueta": "Grupo 2",
@@ -23811,6 +23811,22 @@
    "provisional": true,
    "localAbbr": "STU",
    "visitanteAbbr": "LIL"
+  },
+  {
+   "id": "2627-6-fase-liga-j5-fc-kairat-fcu-craiova-1948",
+   "liga": 6,
+   "jornada": "Fase liga · J5",
+   "inicio": "2026-12-10T16:30:00+01:00",
+   "local": "FC Kairat",
+   "localId": "fc-kairat",
+   "visitante": "FCU Craiova 1948",
+   "visitanteId": "fcu-craiova-1948",
+   "canales": [
+    "mconfpend"
+   ],
+   "provisional": true,
+   "localAbbr": "KAI",
+   "visitanteAbbr": "FCU"
   }
  ],
  "clasificacion": {
@@ -24964,17 +24980,6 @@
        "Hércules"
       ],
       [
-       "real-madrid-castilla",
-       14,
-       5,
-       5,
-       4,
-       16,
-       15,
-       20,
-       "Real Madrid Castilla"
-      ],
-      [
        "antequera",
        14,
        5,
@@ -24984,6 +24989,17 @@
        18,
        20,
        "Antequera"
+      ],
+      [
+       "real-madrid-castilla",
+       14,
+       5,
+       5,
+       4,
+       16,
+       15,
+       20,
+       "Real Madrid Castilla"
       ],
       [
        "ue-sant-andreu",
@@ -25008,6 +25024,17 @@
        "SD Huesca"
       ],
       [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
+      ],
+      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -25028,17 +25055,6 @@
        21,
        17,
        "Algeciras CF"
-      ],
-      [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -25502,9 +25518,63 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-30T16:07:43+01:00",
-  "cambio": "2026-11-30T16:07:43+01:00",
+  "comprobado": "2026-11-30T17:07:49+01:00",
+  "cambio": "2026-11-30T17:07:49+01:00",
   "historial": [
+   {
+    "hora": "2026-11-30T17:07:49+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 7,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: FC Kairat – FCU Craiova 1948",
+     "Canal confirmado: Rayo Vallecano – Levante UD",
+     "Canal confirmado: CE Sabadell – SD Eibar",
+     "Canal confirmado: Barakaldo CF – Bilbao Athletic",
+     "Canal confirmado: CD Teruel – Juventud Torremolinos"
+    ],
+    "avisos": 14,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      },
+      {
+       "id": "2627-1-15-ray-lev",
+       "t": "Rayo Vallecano – Levante UD · confirmado"
+      },
+      {
+       "id": "2627-2-17-sab-eib",
+       "t": "CE Sabadell – SD Eibar · confirmado"
+      },
+      {
+       "id": "2627-5-15-barakaldo-cf-bilbao-athletic",
+       "t": "Barakaldo CF – Bilbao Athletic · confirmado"
+      },
+      {
+       "id": "2627-5-15-cd-teruel-juventud-torremolinos",
+       "t": "CD Teruel – Juventud Torremolinos · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-fc-kairat-fcu-craiova-1948",
+       "t": "FC Kairat – FCU Craiova 1948"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-6-fase-liga-j5-fc-kairat-fcu-craiova-1948",
+       "t": "FC Kairat – FCU Craiova 1948 (Conference)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-11-30T16:07:43+01:00",
     "nuevos": 0,
@@ -26174,43 +26244,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-29T19:07:45+01:00",
-    "nuevos": 2,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Real Betis – Como",
-     "Nuevo partido: Slovan Bratislava – Shakhtar Donetsk"
-    ],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-4-fase-liga-j6-bet-como",
-       "t": "Real Betis – Como (Champions)"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-slovan-bratislava-shakhtar-donetsk",
-       "t": "Slovan Bratislava – Shakhtar Donetsk (Champions)"
-      }
-     ]
     }
    }
   ]
