@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T19:07:44+01:00",
+ "actualizado": "2026-11-30T21:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22969,7 +22969,7 @@
     "mplus7",
     "orange1"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-17-ten-eld",
@@ -22984,7 +22984,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-15-cartagena-hercules",
@@ -23001,7 +23001,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "CAR",
    "visitanteAbbr": "HER",
    "etiqueta": "Grupo 2"
@@ -23970,6 +23970,134 @@
    "provisional": true,
    "localAbbr": "TRA",
    "visitanteAbbr": "FKB"
+  },
+  {
+   "id": "2627-6-fase-liga-j5-agf-aarhus-twente",
+   "liga": 6,
+   "jornada": "Fase liga · J5",
+   "inicio": "2026-12-10T21:00:00+01:00",
+   "local": "AGF Aarhus",
+   "localId": "agf-aarhus",
+   "visitante": "Twente",
+   "visitanteId": "twente",
+   "canales": [
+    "mconfpend"
+   ],
+   "provisional": true,
+   "localAbbr": "AGF",
+   "visitanteAbbr": "TWE"
+  },
+  {
+   "id": "2627-6-fase-liga-j5-brighton-as-monaco",
+   "liga": 6,
+   "jornada": "Fase liga · J5",
+   "inicio": "2026-12-10T21:00:00+01:00",
+   "local": "Brighton",
+   "localId": "brighton",
+   "visitante": "AS Monaco",
+   "visitanteId": "as-monaco",
+   "canales": [
+    "mconfpend"
+   ],
+   "provisional": true,
+   "localAbbr": "BRI",
+   "visitanteAbbr": "MON"
+  },
+  {
+   "id": "2627-6-fase-liga-j5-fc-thun-gent",
+   "liga": 6,
+   "jornada": "Fase liga · J5",
+   "inicio": "2026-12-10T21:00:00+01:00",
+   "local": "FC Thun",
+   "localId": "fc-thun",
+   "visitante": "Gent",
+   "visitanteId": "gent",
+   "canales": [
+    "mconfpend"
+   ],
+   "provisional": true,
+   "localAbbr": "THU",
+   "visitanteAbbr": "GEN"
+  },
+  {
+   "id": "2627-6-fase-liga-j5-hajduk-split-nordsjaelland",
+   "liga": 6,
+   "jornada": "Fase liga · J5",
+   "inicio": "2026-12-10T21:00:00+01:00",
+   "local": "Hajduk Split",
+   "localId": "hajduk-split",
+   "visitante": "Nordsjælland",
+   "visitanteId": "nordsjaelland",
+   "canales": [
+    "mconfpend"
+   ],
+   "provisional": true,
+   "localAbbr": "HAJ",
+   "visitanteAbbr": "NOR"
+  },
+  {
+   "id": "2627-6-fase-liga-j5-hearts-borac-banja-luka",
+   "liga": 6,
+   "jornada": "Fase liga · J5",
+   "inicio": "2026-12-10T21:00:00+01:00",
+   "local": "Hearts",
+   "localId": "hearts",
+   "visitante": "Borac Banja Luka",
+   "visitanteId": "borac-banja-luka",
+   "canales": [
+    "mconfpend"
+   ],
+   "provisional": true,
+   "localAbbr": "HEA",
+   "visitanteAbbr": "BOR"
+  },
+  {
+   "id": "2627-6-fase-liga-j5-klubi-sportiv-egnatia-kauno-zalgiris",
+   "liga": 6,
+   "jornada": "Fase liga · J5",
+   "inicio": "2026-12-10T21:00:00+01:00",
+   "local": "Klubi Sportiv Egnatia",
+   "localId": "klubi-sportiv-egnatia",
+   "visitante": "Kauno Žalgiris",
+   "visitanteId": "kauno-zalgiris",
+   "canales": [
+    "mconfpend"
+   ],
+   "provisional": true,
+   "localAbbr": "KLU",
+   "visitanteAbbr": "KAU"
+  },
+  {
+   "id": "2627-6-fase-liga-j5-mjallby-aif-pafos-fc",
+   "liga": 6,
+   "jornada": "Fase liga · J5",
+   "inicio": "2026-12-10T21:00:00+01:00",
+   "local": "Mjällby AIF",
+   "localId": "mjallby-aif",
+   "visitante": "Pafos FC",
+   "visitanteId": "pafos-fc",
+   "canales": [
+    "mconfpend"
+   ],
+   "provisional": true,
+   "localAbbr": "MJA",
+   "visitanteAbbr": "PAF"
+  },
+  {
+   "id": "2627-6-fase-liga-j5-sint-truiden-vv-ajax",
+   "liga": 6,
+   "jornada": "Fase liga · J5",
+   "inicio": "2026-12-10T21:00:00+01:00",
+   "local": "Sint-Truiden VV",
+   "localId": "sint-truiden-vv",
+   "visitante": "Ajax",
+   "visitanteId": "ajax",
+   "canales": [
+    "mconfpend"
+   ],
+   "provisional": true,
+   "localAbbr": "SIN",
+   "visitanteAbbr": "AJA"
   }
  ],
  "clasificacion": {
@@ -24077,6 +24205,16 @@
      18
     ],
     [
+     "esp",
+     14,
+     4,
+     4,
+     6,
+     14,
+     14,
+     16
+    ],
+    [
      "osa",
      14,
      4,
@@ -24085,16 +24223,6 @@
      14,
      24,
      16
-    ],
-    [
-     "esp",
-     13,
-     4,
-     3,
-     6,
-     14,
-     14,
-     15
     ],
     [
      "dep",
@@ -24137,6 +24265,16 @@
      13
     ],
     [
+     "get",
+     14,
+     3,
+     4,
+     7,
+     8,
+     21,
+     13
+    ],
+    [
      "lev",
      14,
      2,
@@ -24144,16 +24282,6 @@
      6,
      18,
      25,
-     12
-    ],
-    [
-     "get",
-     13,
-     3,
-     3,
-     7,
-     8,
-     21,
      12
     ],
     [
@@ -24272,6 +24400,16 @@
      25
     ],
     [
+     "ovi",
+     16,
+     7,
+     3,
+     6,
+     21,
+     21,
+     24
+    ],
+    [
      "spo",
      16,
      7,
@@ -24290,16 +24428,6 @@
      26,
      23,
      22
-    ],
-    [
-     "ovi",
-     15,
-     6,
-     3,
-     6,
-     20,
-     21,
-     21
     ],
     [
      "sab",
@@ -24363,12 +24491,12 @@
     ],
     [
      "clb",
-     15,
+     16,
      3,
      5,
-     7,
+     8,
      20,
-     27,
+     28,
      14
     ],
     [
@@ -25661,9 +25789,122 @@
   }
  },
  "robot": {
-  "comprobado": "2026-11-30T20:07:44+01:00",
-  "cambio": "2026-11-30T19:07:44+01:00",
+  "comprobado": "2026-11-30T21:07:43+01:00",
+  "cambio": "2026-11-30T21:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-11-30T21:07:43+01:00",
+    "nuevos": 8,
+    "horas": 0,
+    "canales": 13,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Segunda"
+    ],
+    "detalle": [
+     "Nuevo partido: Brighton – AS Monaco",
+     "Nuevo partido: FC Thun – Gent",
+     "Nuevo partido: Hearts – Borac Banja Luka",
+     "Nuevo partido: Sint-Truiden VV – Ajax",
+     "Nuevo partido: Hajduk Split – Nordsjælland",
+     "Nuevo partido: AGF Aarhus – Twente",
+     "Nuevo partido: Mjällby AIF – Pafos FC",
+     "Nuevo partido: Klubi Sportiv Egnatia – Kauno Žalgiris",
+     "Canal confirmado: FC Barcelona – RC Celta",
+     "Canal confirmado: CD Tenerife – CD Eldense",
+     "Canal confirmado: Cartagena – Hércules"
+    ],
+    "avisos": 1,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      },
+      {
+       "id": "2627-1-15-bar-cel",
+       "t": "FC Barcelona – RC Celta · confirmado"
+      },
+      {
+       "id": "2627-2-17-ten-eld",
+       "t": "CD Tenerife – CD Eldense · confirmado"
+      },
+      {
+       "id": "2627-5-15-cartagena-hercules",
+       "t": "Cartagena – Hércules · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-brighton-as-monaco",
+       "t": "Brighton – AS Monaco"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-fc-thun-gent",
+       "t": "FC Thun – Gent"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-hearts-borac-banja-luka",
+       "t": "Hearts – Borac Banja Luka"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-sint-truiden-vv-ajax",
+       "t": "Sint-Truiden VV – Ajax"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-hajduk-split-nordsjaelland",
+       "t": "Hajduk Split – Nordsjælland"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-agf-aarhus-twente",
+       "t": "AGF Aarhus – Twente"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-mjallby-aif-pafos-fc",
+       "t": "Mjällby AIF – Pafos FC"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-klubi-sportiv-egnatia-kauno-zalgiris",
+       "t": "Klubi Sportiv Egnatia – Kauno Žalgiris"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-6-fase-liga-j5-brighton-as-monaco",
+       "t": "Brighton – AS Monaco (Conference)"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-fc-thun-gent",
+       "t": "FC Thun – Gent (Conference)"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-hearts-borac-banja-luka",
+       "t": "Hearts – Borac Banja Luka (Conference)"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-sint-truiden-vv-ajax",
+       "t": "Sint-Truiden VV – Ajax (Conference)"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-hajduk-split-nordsjaelland",
+       "t": "Hajduk Split – Nordsjælland (Conference)"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-agf-aarhus-twente",
+       "t": "AGF Aarhus – Twente (Conference)"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-mjallby-aif-pafos-fc",
+       "t": "Mjällby AIF – Pafos FC (Conference)"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-klubi-sportiv-egnatia-kauno-zalgiris",
+       "t": "Klubi Sportiv Egnatia – Kauno Žalgiris (Conference)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-11-30T20:07:44+01:00",
     "nuevos": 0,
@@ -26372,42 +26613,6 @@
       {
        "id": "2627-1-14-rso-sev",
        "t": "Real Sociedad 2-4 Sevilla FC"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-29T23:07:44+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 2,
-    "tablas": [
-     "Primera",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: UD Almería 1-0 Real Sporting",
-     "Resultado: Real Murcia 0-2 UE Sant Andreu"
-    ],
-    "avisos": 1,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-2-16-alm-spo",
-       "t": "UD Almería 1-0 Real Sporting"
-      },
-      {
-       "id": "2627-5-14-real-murcia-ue-sant-andreu",
-       "t": "Real Murcia 0-2 UE Sant Andreu"
       }
      ],
      "canales": [
