@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T17:07:44+01:00",
+ "actualizado": "2026-12-01T19:07:52+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22409,8 +22409,7 @@
      "op": "free",
      "dial": "TDT",
      "how": "Gratis en la TDT de Canarias y en la web de RTVC."
-    },
-    "rtveplay"
+    }
    ],
    "provisional": false
   },
@@ -23316,7 +23315,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "CAC",
    "visitanteAbbr": "RUN",
    "etiqueta": "Grupo 1",
@@ -23351,7 +23350,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "HUE",
    "visitanteAbbr": "MUR",
    "etiqueta": "Grupo 2"
@@ -23369,7 +23368,7 @@
     "mliga",
     "mliga2"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-17-ceu-alb",
@@ -23384,7 +23383,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-17-spo-gra",
@@ -23400,7 +23399,7 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-15-ud-ibiza-gimnastic-de-tarragona",
@@ -25360,17 +25359,6 @@
        "Hércules"
       ],
       [
-       "real-madrid-castilla",
-       14,
-       5,
-       5,
-       4,
-       16,
-       15,
-       20,
-       "Real Madrid Castilla"
-      ],
-      [
        "antequera",
        14,
        5,
@@ -25380,6 +25368,17 @@
        18,
        20,
        "Antequera"
+      ],
+      [
+       "real-madrid-castilla",
+       14,
+       5,
+       5,
+       4,
+       16,
+       15,
+       20,
+       "Real Madrid Castilla"
       ],
       [
        "ue-sant-andreu",
@@ -25404,6 +25403,17 @@
        "SD Huesca"
       ],
       [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
+      ],
+      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -25424,17 +25434,6 @@
        21,
        17,
        "Algeciras CF"
-      ],
-      [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -25898,9 +25897,58 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-01T18:07:44+01:00",
-  "cambio": "2026-12-01T17:07:44+01:00",
+  "comprobado": "2026-12-01T19:07:52+01:00",
+  "cambio": "2026-12-01T19:07:52+01:00",
   "historial": [
+   {
+    "hora": "2026-12-01T19:07:52+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 6,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Canal confirmado: Getafe CF – Valencia CF",
+     "Canal confirmado: Real Sporting – Granada CF",
+     "Canal confirmado: AD Ceuta FC – Albacete BP",
+     "Canal confirmado: SD Huesca – Real Murcia",
+     "Canal confirmado: CP Cacereño – Real Unión"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-get-val",
+       "t": "Getafe CF – Valencia CF · confirmado"
+      },
+      {
+       "id": "2627-2-17-spo-gra",
+       "t": "Real Sporting – Granada CF · confirmado"
+      },
+      {
+       "id": "2627-2-17-ceu-alb",
+       "t": "AD Ceuta FC – Albacete BP · confirmado"
+      },
+      {
+       "id": "2627-5-15-sd-huesca-real-murcia",
+       "t": "SD Huesca – Real Murcia · confirmado"
+      },
+      {
+       "id": "2627-5-15-cp-cacereno-real-union",
+       "t": "CP Cacereño – Real Unión · confirmado"
+      },
+      {
+       "id": "2627-3-segunda-ronda-alb-lpa",
+       "t": "Albacete BP – UD Las Palmas"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-01T18:07:44+01:00",
     "nuevos": 0,
@@ -26499,119 +26547,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-30T21:07:43+01:00",
-    "nuevos": 8,
-    "horas": 0,
-    "canales": 13,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda"
-    ],
-    "detalle": [
-     "Nuevo partido: Brighton – AS Monaco",
-     "Nuevo partido: FC Thun – Gent",
-     "Nuevo partido: Hearts – Borac Banja Luka",
-     "Nuevo partido: Sint-Truiden VV – Ajax",
-     "Nuevo partido: Hajduk Split – Nordsjælland",
-     "Nuevo partido: AGF Aarhus – Twente",
-     "Nuevo partido: Mjällby AIF – Pafos FC",
-     "Nuevo partido: Klubi Sportiv Egnatia – Kauno Žalgiris",
-     "Canal confirmado: FC Barcelona – RC Celta",
-     "Canal confirmado: CD Tenerife – CD Eldense",
-     "Canal confirmado: Cartagena – Hércules"
-    ],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      },
-      {
-       "id": "2627-1-15-bar-cel",
-       "t": "FC Barcelona – RC Celta · confirmado"
-      },
-      {
-       "id": "2627-2-17-ten-eld",
-       "t": "CD Tenerife – CD Eldense · confirmado"
-      },
-      {
-       "id": "2627-5-15-cartagena-hercules",
-       "t": "Cartagena – Hércules · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-brighton-as-monaco",
-       "t": "Brighton – AS Monaco"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-fc-thun-gent",
-       "t": "FC Thun – Gent"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-hearts-borac-banja-luka",
-       "t": "Hearts – Borac Banja Luka"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-sint-truiden-vv-ajax",
-       "t": "Sint-Truiden VV – Ajax"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-hajduk-split-nordsjaelland",
-       "t": "Hajduk Split – Nordsjælland"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-agf-aarhus-twente",
-       "t": "AGF Aarhus – Twente"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-mjallby-aif-pafos-fc",
-       "t": "Mjällby AIF – Pafos FC"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-klubi-sportiv-egnatia-kauno-zalgiris",
-       "t": "Klubi Sportiv Egnatia – Kauno Žalgiris"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-6-fase-liga-j5-brighton-as-monaco",
-       "t": "Brighton – AS Monaco (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-fc-thun-gent",
-       "t": "FC Thun – Gent (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-hearts-borac-banja-luka",
-       "t": "Hearts – Borac Banja Luka (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-sint-truiden-vv-ajax",
-       "t": "Sint-Truiden VV – Ajax (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-hajduk-split-nordsjaelland",
-       "t": "Hajduk Split – Nordsjælland (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-agf-aarhus-twente",
-       "t": "AGF Aarhus – Twente (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-mjallby-aif-pafos-fc",
-       "t": "Mjällby AIF – Pafos FC (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-klubi-sportiv-egnatia-kauno-zalgiris",
-       "t": "Klubi Sportiv Egnatia – Kauno Žalgiris (Conference)"
-      }
-     ]
     }
    }
   ]
