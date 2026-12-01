@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T22:07:43+01:00",
+ "actualizado": "2026-12-01T23:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22578,7 +22578,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    2,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-ponferradina-and",
@@ -22591,7 +22596,54 @@
    "visitanteId": "and",
    "canales": [],
    "provisional": true,
-   "localAbbr": "PFR"
+   "localAbbr": "PFR",
+   "goles": [
+    {
+     "t": "r",
+     "min": "59'",
+     "seg": 3540,
+     "j": "Fede San Emeterio",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "92'",
+     "seg": 5473,
+     "j": "Moró Sidibe",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "99'",
+     "seg": 5894,
+     "j": "Julian Rijkhoff",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "113'",
+     "seg": 6771,
+     "j": "David Andújar",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "120'+1'",
+     "seg": 7200,
+     "j": "Lucas Macazaga",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-cartagena-elc",
@@ -22629,7 +22681,45 @@
     "rtveplay"
    ],
    "provisional": false,
-   "localAbbr": "EXT"
+   "localAbbr": "EXT",
+   "goles": [
+    {
+     "t": "g",
+     "min": "14'",
+     "seg": 836,
+     "j": "Rodrigo Riquelme",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "22'",
+     "seg": 1289,
+     "j": "Jorge Giovanni Zarfino",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "78'",
+     "seg": 4667,
+     "j": "Junior Firpo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "87'",
+     "seg": 5194,
+     "j": "Nelson Deossa",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-cd-numancia-ath",
@@ -22644,7 +22734,27 @@
     "mliga"
    ],
    "provisional": false,
-   "localAbbr": "NUM"
+   "localAbbr": "NUM",
+   "goles": [
+    {
+     "t": "g",
+     "min": "41'",
+     "seg": 2417,
+     "j": "Nico Serrano",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "81'",
+     "seg": 4809,
+     "j": "Mikel Jauregizar",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-ce-europa-ray",
@@ -22675,7 +22785,27 @@
     "mliga4"
    ],
    "provisional": false,
-   "localAbbr": "GIM"
+   "localAbbr": "GIM",
+   "goles": [
+    {
+     "t": "g",
+     "min": "35'",
+     "seg": 2093,
+     "j": "Denis Suárez",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "66'",
+     "seg": 3913,
+     "j": "Lucas Boyé",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-ceu-cad",
@@ -26119,9 +26249,32 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-01T22:07:43+01:00",
-  "cambio": "2026-12-01T22:07:43+01:00",
+  "comprobado": "2026-12-01T23:07:46+01:00",
+  "cambio": "2026-12-01T23:07:46+01:00",
   "historial": [
+   {
+    "hora": "2026-12-01T23:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 1,
+    "tablas": [],
+    "detalle": [
+     "Resultado: Albacete BP 2-1 UD Las Palmas"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-3-segunda-ronda-alb-lpa",
+       "t": "Albacete BP 2-1 UD Las Palmas"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-01T22:07:43+01:00",
     "nuevos": 1,
@@ -26787,29 +26940,6 @@
       {
        "id": "2627-3-segunda-ronda-sd-amorebieta-osa",
        "t": "SD Amorebieta – CA Osasuna"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-01T00:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
       }
      ],
      "horas": [],
