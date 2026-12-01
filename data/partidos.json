@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T21:07:50+01:00",
+ "actualizado": "2026-12-01T22:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22353,7 +22353,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-reus-fc-reddis-rac",
@@ -22406,7 +22411,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    3,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-sd-huesca-gir",
@@ -22434,7 +22444,59 @@
     }
    ],
    "provisional": false,
-   "localAbbr": "HUE"
+   "localAbbr": "HUE",
+   "marcador": [
+    2,
+    3
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "26'",
+     "seg": 1560,
+     "j": "Yáser Asprilla",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "28'",
+     "seg": 1680,
+     "j": "Mohamed Djetei",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "41'",
+     "seg": 2460,
+     "j": "Donny van de Beek",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "57'",
+     "seg": 3420,
+     "j": "Diego Collado",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+4'",
+     "seg": 5400,
+     "j": "Oleksandr Pishchur",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-alb-lpa",
@@ -22469,7 +22531,54 @@
      "how": "Gratis en la TDT de Canarias y en la web de RTVC."
     }
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "23'",
+     "seg": 1380,
+     "j": "Agustín Albarracín",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "44'",
+     "seg": 2640,
+     "j": "Álex Rubio",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "52'",
+     "seg": 3120,
+     "j": "Daniel Bernabeu",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "84'",
+     "seg": 5040,
+     "j": "Sergio Ruiz",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "90'+6'",
+     "seg": 5400,
+     "j": "Jeremía Recoba",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-ponferradina-and",
@@ -24299,6 +24408,26 @@
     "daznhm"
    ],
    "provisional": true
+  },
+  {
+   "id": "2627-5-16-ue-sant-andreu-alcorcon",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-11T21:15:00+01:00",
+   "local": "UE Sant Andreu",
+   "localId": "ue-sant-andreu",
+   "visitante": "Alcorcón",
+   "visitanteId": "alcorcon",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "SAN",
+   "visitanteAbbr": "ALC",
+   "etiqueta": "Grupo 2"
   }
  ],
  "clasificacion": {
@@ -25452,17 +25581,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -25472,6 +25590,17 @@
        15,
        20,
        "Real Madrid Castilla"
+      ],
+      [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
       ],
       [
        "ue-sant-andreu",
@@ -25496,17 +25625,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -25527,6 +25645,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -25990,9 +26119,55 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-01T21:07:50+01:00",
-  "cambio": "2026-12-01T21:07:50+01:00",
+  "comprobado": "2026-12-01T22:07:43+01:00",
+  "cambio": "2026-12-01T22:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-01T22:07:43+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 1,
+    "resultados": 3,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: UE Sant Andreu – Alcorcón",
+     "Resultado: SD Huesca 2-3 Girona FC",
+     "Resultado: Reus FC Reddis 3-1 Real Racing Club",
+     "Resultado: Antequera 2-0 Levante UD"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-3-segunda-ronda-sd-huesca-gir",
+       "t": "SD Huesca 2-3 Girona FC"
+      },
+      {
+       "id": "2627-3-segunda-ronda-reus-fc-reddis-rac",
+       "t": "Reus FC Reddis 3-1 Real Racing Club"
+      },
+      {
+       "id": "2627-3-segunda-ronda-antequera-lev",
+       "t": "Antequera 2-0 Levante UD"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-5-16-ue-sant-andreu-alcorcon",
+       "t": "UE Sant Andreu – Alcorcón"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-5-16-ue-sant-andreu-alcorcon",
+       "t": "UE Sant Andreu – Alcorcón (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-01T21:07:50+01:00",
     "nuevos": 1,
@@ -26629,29 +26804,6 @@
     ],
     "detalle": [],
     "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-30T23:30:17+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 14,
     "items": {
      "resultados": [],
      "canales": [
