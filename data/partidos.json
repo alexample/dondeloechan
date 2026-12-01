@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T16:07:47+01:00",
+ "actualizado": "2026-12-01T17:07:44+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -23285,7 +23285,7 @@
    "canales": [
     "mliga"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-17-cas-alm",
@@ -23301,7 +23301,7 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-15-cp-cacereno-real-union",
@@ -25898,9 +25898,37 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-01T16:07:47+01:00",
-  "cambio": "2026-12-01T16:07:47+01:00",
+  "comprobado": "2026-12-01T17:07:44+01:00",
+  "cambio": "2026-12-01T17:07:44+01:00",
   "historial": [
+   {
+    "hora": "2026-12-01T17:07:44+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Athletic Club – Real Madrid",
+     "Canal confirmado: CD Castellón – UD Almería"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-ath-rma",
+       "t": "Athletic Club – Real Madrid · confirmado"
+      },
+      {
+       "id": "2627-2-17-cas-alm",
+       "t": "CD Castellón – UD Almería · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-01T16:07:47+01:00",
     "nuevos": 0,
@@ -26589,130 +26617,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-30T19:07:44+01:00",
-    "nuevos": 9,
-    "horas": 0,
-    "canales": 15,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: Getafe CF – Inter Club d'Escaldes",
-     "Nuevo partido: Freiburg – Panathinaikos",
-     "Nuevo partido: Trabzonspor – FKB Jablonec",
-     "Nuevo partido: København – Lugano",
-     "Nuevo partido: Lincoln Red Imps – FC Midtjylland",
-     "Nuevo partido: KuPS – CSKA Sofia",
-     "Nuevo partido: SK Brann – SC Braga",
-     "Nuevo partido: Riga FC – Atalanta",
-     "Nuevo partido: FC Iberia 1999 – Crvena Zvezda",
-     "Canal confirmado: Villarreal CF – Real Sociedad",
-     "Canal confirmado: FC Andorra – Real Oviedo",
-     "Canal confirmado: UE Sant Andreu – Algeciras CF",
-     "Canal confirmado: Cultural Leonesa – Racing Ferrol"
-    ],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      },
-      {
-       "id": "2627-1-15-vil-rso",
-       "t": "Villarreal CF – Real Sociedad · confirmado"
-      },
-      {
-       "id": "2627-2-17-and-ovi",
-       "t": "FC Andorra – Real Oviedo · confirmado"
-      },
-      {
-       "id": "2627-5-15-ue-sant-andreu-algeciras-cf",
-       "t": "UE Sant Andreu – Algeciras CF · confirmado"
-      },
-      {
-       "id": "2627-5-15-cultural-leonesa-racing-ferrol",
-       "t": "Cultural Leonesa – Racing Ferrol · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-get-inter-club-d-escaldes",
-       "t": "Getafe CF – Inter Club d'Escaldes"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-freiburg-panathinaikos",
-       "t": "Freiburg – Panathinaikos"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-trabzonspor-fkb-jablonec",
-       "t": "Trabzonspor – FKB Jablonec"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-kobenhavn-lugano",
-       "t": "København – Lugano"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-lincoln-red-imps-fc-midtjylland",
-       "t": "Lincoln Red Imps – FC Midtjylland"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-kups-cska-sofia",
-       "t": "KuPS – CSKA Sofia"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-sk-brann-sc-braga",
-       "t": "SK Brann – SC Braga"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-riga-fc-atalanta",
-       "t": "Riga FC – Atalanta"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-fc-iberia-1999-crvena-zvezda",
-       "t": "FC Iberia 1999 – Crvena Zvezda"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-6-fase-liga-j5-get-inter-club-d-escaldes",
-       "t": "Getafe CF – Inter Club d'Escaldes (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-freiburg-panathinaikos",
-       "t": "Freiburg – Panathinaikos (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-trabzonspor-fkb-jablonec",
-       "t": "Trabzonspor – FKB Jablonec (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-kobenhavn-lugano",
-       "t": "København – Lugano (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-lincoln-red-imps-fc-midtjylland",
-       "t": "Lincoln Red Imps – FC Midtjylland (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-kups-cska-sofia",
-       "t": "KuPS – CSKA Sofia (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-sk-brann-sc-braga",
-       "t": "SK Brann – SC Braga (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-riga-fc-atalanta",
-       "t": "Riga FC – Atalanta (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-fc-iberia-1999-crvena-zvezda",
-       "t": "FC Iberia 1999 – Crvena Zvezda (Conference)"
-      }
-     ]
     }
    }
   ]
