@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T23:07:46+01:00",
+ "actualizado": "2026-12-02T00:07:51+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22658,7 +22658,99 @@
     "mliga3"
    ],
    "provisional": false,
-   "localAbbr": "CAR"
+   "localAbbr": "CAR",
+   "goles": [
+    {
+     "t": "g",
+     "min": "9'",
+     "seg": 535,
+     "j": "José Antonio Morente",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "35'",
+     "seg": 2051,
+     "j": "Ezequiel Ponce",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "40'",
+     "seg": 2368,
+     "j": "Grady Diangana",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "42'",
+     "seg": 2476,
+     "j": "Marcelo dos Santos",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "79'",
+     "seg": 4711,
+     "j": "Ibán",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "89'",
+     "seg": 5310,
+     "j": "Facundo Buonanotte",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+6'",
+     "seg": 5400,
+     "j": "Imanol Baz",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "108'",
+     "seg": 6451,
+     "j": "Ibán",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "117'",
+     "seg": 7010,
+     "j": "",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "118'",
+     "seg": 7040,
+     "j": "Rubén Serrano",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-cd-extremadura-bet",
@@ -22770,7 +22862,81 @@
     "mlc2"
    ],
    "provisional": false,
-   "localAbbr": "EUR"
+   "localAbbr": "EUR",
+   "goles": [
+    {
+     "t": "g",
+     "min": "20'",
+     "seg": 1191,
+     "j": "Randy Nteka",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "32'",
+     "seg": 1888,
+     "j": "Alexandre Alemão",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "34'",
+     "seg": 1992,
+     "j": "Teto",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "57'",
+     "seg": 3366,
+     "j": "Mujaid Sadick",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "60'",
+     "seg": 3543,
+     "j": "Khalid Noureddine",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "77'",
+     "seg": 4614,
+     "j": "Khalid Noureddine",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "88'",
+     "seg": 5258,
+     "j": "Khalid Noureddine",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+1'",
+     "seg": 5400,
+     "j": "Marash Kumbulla",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-gimnastica-torrelavega-ala",
@@ -25711,17 +25877,6 @@
        "Hércules"
       ],
       [
-       "real-madrid-castilla",
-       14,
-       5,
-       5,
-       4,
-       16,
-       15,
-       20,
-       "Real Madrid Castilla"
-      ],
-      [
        "antequera",
        14,
        5,
@@ -25731,6 +25886,17 @@
        18,
        20,
        "Antequera"
+      ],
+      [
+       "real-madrid-castilla",
+       14,
+       5,
+       5,
+       4,
+       16,
+       15,
+       20,
+       "Real Madrid Castilla"
       ],
       [
        "ue-sant-andreu",
@@ -25755,6 +25921,17 @@
        "SD Huesca"
       ],
       [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
+      ],
+      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -25775,17 +25952,6 @@
        21,
        17,
        "Algeciras CF"
-      ],
-      [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -26249,9 +26415,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-01T23:07:46+01:00",
-  "cambio": "2026-12-01T23:07:46+01:00",
+  "comprobado": "2026-12-02T00:07:51+01:00",
+  "cambio": "2026-12-02T00:07:51+01:00",
   "historial": [
+   {
+    "hora": "2026-12-02T00:07:51+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-01T23:07:46+01:00",
     "nuevos": 0,
@@ -26915,31 +27099,6 @@
       {
        "id": "2627-1-15-sev-mal",
        "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-01T01:07:44+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      },
-      {
-       "id": "2627-3-segunda-ronda-sd-amorebieta-osa",
-       "t": "SD Amorebieta – CA Osasuna"
       }
      ],
      "horas": [],
