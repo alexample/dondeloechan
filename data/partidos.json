@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T01:07:44+01:00",
+ "actualizado": "2026-12-01T04:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -25301,17 +25301,6 @@
        "Hércules"
       ],
       [
-       "real-madrid-castilla",
-       14,
-       5,
-       5,
-       4,
-       16,
-       15,
-       20,
-       "Real Madrid Castilla"
-      ],
-      [
        "antequera",
        14,
        5,
@@ -25321,6 +25310,17 @@
        18,
        20,
        "Antequera"
+      ],
+      [
+       "real-madrid-castilla",
+       14,
+       5,
+       5,
+       4,
+       16,
+       15,
+       20,
+       "Real Madrid Castilla"
       ],
       [
        "ue-sant-andreu",
@@ -25345,6 +25345,17 @@
        "SD Huesca"
       ],
       [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
+      ],
+      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -25365,17 +25376,6 @@
        21,
        17,
        "Algeciras CF"
-      ],
-      [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -25839,9 +25839,32 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-01T03:07:40+01:00",
-  "cambio": "2026-12-01T01:07:44+01:00",
+  "comprobado": "2026-12-01T04:07:47+01:00",
+  "cambio": "2026-12-01T04:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-01T04:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 14,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-01T03:07:40+01:00",
     "nuevos": 0,
@@ -26644,27 +26667,6 @@
    },
    {
     "hora": "2026-11-30T07:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-30T06:07:41+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 2,
