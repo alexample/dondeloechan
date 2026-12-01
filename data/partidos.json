@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T09:07:50+01:00",
+ "actualizado": "2026-12-01T10:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22388,6 +22388,7 @@
    "visitante": "UD Las Palmas",
    "visitanteId": "lpa",
    "canales": [
+    "tdp",
     {
      "name": "CMM",
      "short": "CMM",
@@ -22396,12 +22397,20 @@
      "how": "Castilla-La Mancha Media: gratis en la TDT de Castilla-La Mancha y en CMMPlay."
     },
     {
+     "name": "Esport3",
+     "short": "E3",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Cataluña y en 3Cat."
+    },
+    {
      "name": "Televisión Canaria",
      "short": "TVC",
      "op": "free",
      "dial": "TDT",
      "how": "Gratis en la TDT de Canarias y en la web de RTVC."
-    }
+    },
+    "rtveplay"
    ],
    "provisional": false
   },
@@ -22604,6 +22613,13 @@
    "visitanteId": "ten",
    "canales": [
     {
+     "name": "Esport3",
+     "short": "E3",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Cataluña y en 3Cat."
+    },
+    {
      "name": "Televisión Canaria",
      "short": "TVC",
      "op": "free",
@@ -22719,8 +22735,10 @@
    "localId": "cd-atletico-paso",
    "visitante": "Sevilla FC",
    "visitanteId": "sev",
-   "canales": [],
-   "provisional": true,
+   "canales": [
+    "mliga2"
+   ],
+   "provisional": false,
    "localAbbr": "PAS"
   },
   {
@@ -22794,6 +22812,7 @@
    "visitanteId": "osa",
    "canales": [
     "mliga2",
+    "mlc2",
     "tdp",
     "rtveplay"
    ],
@@ -22940,7 +22959,8 @@
    "visitante": "Real Sociedad",
    "visitanteId": "rso",
    "canales": [
-    "mliga"
+    "mliga",
+    "mliga2"
    ],
    "provisional": false
   },
@@ -23124,7 +23144,8 @@
    "visitante": "Elche CF",
    "visitanteId": "elc",
    "canales": [
-    "mliga"
+    "mliga",
+    "mliga2"
    ],
    "provisional": true
   },
@@ -23146,6 +23167,13 @@
      "op": "free",
      "dial": "TDT",
      "how": "Gratis en la TDT de las Illes Balears y en ib3.org."
+    },
+    {
+     "name": "Replay",
+     "short": "REP",
+     "op": "free",
+     "dial": "",
+     "how": "Gratis por internet, en su web o aplicación."
     }
    ],
    "provisional": true
@@ -23308,7 +23336,8 @@
    "visitante": "Valencia CF",
    "visitanteId": "val",
    "canales": [
-    "mliga"
+    "mliga",
+    "mliga2"
    ],
    "provisional": true
   },
@@ -25301,17 +25330,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -25321,6 +25339,17 @@
        15,
        20,
        "Real Madrid Castilla"
+      ],
+      [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
       ],
       [
        "ue-sant-andreu",
@@ -25345,17 +25374,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -25376,6 +25394,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -25839,9 +25868,66 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-01T09:07:50+01:00",
-  "cambio": "2026-12-01T09:07:50+01:00",
+  "comprobado": "2026-12-01T10:07:43+01:00",
+  "cambio": "2026-12-01T10:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-01T10:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 10,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Canal confirmado: CD Atlético Paso – Sevilla FC"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      },
+      {
+       "id": "2627-1-15-vil-rso",
+       "t": "Villarreal CF – Real Sociedad"
+      },
+      {
+       "id": "2627-1-15-osa-elc",
+       "t": "CA Osasuna – Elche CF"
+      },
+      {
+       "id": "2627-1-15-get-val",
+       "t": "Getafe CF – Valencia CF"
+      },
+      {
+       "id": "2627-2-17-clb-mll",
+       "t": "Celta Fortuna – RCD Mallorca"
+      },
+      {
+       "id": "2627-3-segunda-ronda-alb-lpa",
+       "t": "Albacete BP – UD Las Palmas"
+      },
+      {
+       "id": "2627-3-segunda-ronda-eld-ten",
+       "t": "CD Eldense – CD Tenerife"
+      },
+      {
+       "id": "2627-3-segunda-ronda-cd-atletico-paso-sev",
+       "t": "CD Atlético Paso – Sevilla FC · confirmado"
+      },
+      {
+       "id": "2627-3-segunda-ronda-sd-amorebieta-osa",
+       "t": "SD Amorebieta – CA Osasuna"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-01T09:07:50+01:00",
     "nuevos": 0,
@@ -26650,27 +26736,6 @@
    },
    {
     "hora": "2026-11-30T12:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-30T11:07:42+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 2,
