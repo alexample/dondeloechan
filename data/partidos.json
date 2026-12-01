@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T10:07:43+01:00",
+ "actualizado": "2026-12-01T12:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22526,6 +22526,22 @@
    "provisional": true
   },
   {
+   "id": "2627-1-23-rso-rma",
+   "liga": 1,
+   "jornada": "23",
+   "inicio": "2026-12-02T19:00:00+01:00",
+   "local": "Real Sociedad",
+   "localId": "rso",
+   "visitante": "Real Madrid",
+   "visitanteId": "rma",
+   "canales": [
+    "mliga",
+    "mplus7",
+    "orange1"
+   ],
+   "provisional": false
+  },
+  {
    "id": "2627-3-segunda-ronda-portugalete-dep",
    "liga": 3,
    "jornada": "Segunda ronda",
@@ -22725,6 +22741,20 @@
    ],
    "provisional": false,
    "localAbbr": "SES"
+  },
+  {
+   "id": "2627-1-23-bar-atm",
+   "liga": 1,
+   "jornada": "23",
+   "inicio": "2026-12-02T21:30:00+01:00",
+   "local": "FC Barcelona",
+   "localId": "bar",
+   "visitante": "Atlético de Madrid",
+   "visitanteId": "atm",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": false
   },
   {
    "id": "2627-3-segunda-ronda-cd-atletico-paso-sev",
@@ -23089,7 +23119,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ARE",
    "visitanteAbbr": "LUG",
    "etiqueta": "Grupo 1",
@@ -23110,7 +23140,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "RMC",
    "visitanteAbbr": "JAE",
    "etiqueta": "Grupo 2"
@@ -23128,7 +23158,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "OUR",
    "visitanteAbbr": "COR",
    "etiqueta": "Grupo 1",
@@ -25868,9 +25898,63 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-01T11:07:44+01:00",
-  "cambio": "2026-12-01T10:07:43+01:00",
+  "comprobado": "2026-12-01T12:07:43+01:00",
+  "cambio": "2026-12-01T12:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-01T12:07:43+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 6,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: Real Sociedad – Real Madrid",
+     "Nuevo partido: FC Barcelona – Atlético de Madrid",
+     "Canal confirmado: Real Sociedad – Real Madrid",
+     "Canal confirmado: FC Barcelona – Atlético de Madrid",
+     "Canal confirmado: Real Madrid Castilla – Real Jaén",
+     "Canal confirmado: Arenas Club – CD Lugo",
+     "Canal confirmado: UD Ourense – CD Coria"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-23-rso-rma",
+       "t": "Real Sociedad – Real Madrid"
+      },
+      {
+       "id": "2627-1-23-bar-atm",
+       "t": "FC Barcelona – Atlético de Madrid · confirmado"
+      },
+      {
+       "id": "2627-5-15-real-madrid-castilla-real-jaen",
+       "t": "Real Madrid Castilla – Real Jaén · confirmado"
+      },
+      {
+       "id": "2627-5-15-arenas-club-cd-lugo",
+       "t": "Arenas Club – CD Lugo · confirmado"
+      },
+      {
+       "id": "2627-5-15-ud-ourense-cd-coria",
+       "t": "UD Ourense – CD Coria · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-23-rso-rma",
+       "t": "Real Sociedad – Real Madrid (Primera)"
+      },
+      {
+       "id": "2627-1-23-bar-atm",
+       "t": "FC Barcelona – Atlético de Madrid (Primera)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-01T11:07:44+01:00",
     "nuevos": 0,
@@ -26732,31 +26816,6 @@
       {
        "id": "2627-2-17-rsb-leg",
        "t": "Real Sociedad B – CD Leganés · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-30T13:07:44+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      },
-      {
-       "id": "2627-3-segunda-ronda-sd-amorebieta-osa",
-       "t": "SD Amorebieta – CA Osasuna"
       }
      ],
      "horas": [],
