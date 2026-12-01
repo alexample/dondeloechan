@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T19:07:52+01:00",
+ "actualizado": "2026-12-01T20:07:49+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -23421,7 +23421,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "IBI",
    "visitanteAbbr": "NAS",
    "etiqueta": "Grupo 2",
@@ -24206,6 +24206,26 @@
    "provisional": true,
    "localAbbr": "SIN",
    "visitanteAbbr": "AJA"
+  },
+  {
+   "id": "2627-5-16-rayo-majadahonda-sd-huesca",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-11T19:00:00+01:00",
+   "local": "Rayo Majadahonda",
+   "localId": "rayo-majadahonda",
+   "visitante": "SD Huesca",
+   "visitanteId": "sd-huesca",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "MAJ",
+   "visitanteAbbr": "HUE",
+   "etiqueta": "Grupo 2"
   }
  ],
  "clasificacion": {
@@ -25359,17 +25379,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -25379,6 +25388,17 @@
        15,
        20,
        "Real Madrid Castilla"
+      ],
+      [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
       ],
       [
        "ue-sant-andreu",
@@ -25403,17 +25423,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -25434,6 +25443,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -25897,9 +25917,44 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-01T19:07:52+01:00",
-  "cambio": "2026-12-01T19:07:52+01:00",
+  "comprobado": "2026-12-01T20:07:49+01:00",
+  "cambio": "2026-12-01T20:07:49+01:00",
   "historial": [
+   {
+    "hora": "2026-12-01T20:07:49+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Rayo Majadahonda – SD Huesca",
+     "Canal confirmado: UD Ibiza – Gimnàstic de Tarragona"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-5-15-ud-ibiza-gimnastic-de-tarragona",
+       "t": "UD Ibiza – Gimnàstic de Tarragona · confirmado"
+      },
+      {
+       "id": "2627-5-16-rayo-majadahonda-sd-huesca",
+       "t": "Rayo Majadahonda – SD Huesca"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-5-16-rayo-majadahonda-sd-huesca",
+       "t": "Rayo Majadahonda – SD Huesca (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-01T19:07:52+01:00",
     "nuevos": 0,
@@ -26516,29 +26571,6 @@
        "t": "Real Oviedo 2-2 Celta Fortuna"
       }
      ],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-30T22:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Segunda"
-    ],
-    "detalle": [],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
      "canales": [
       {
        "id": "2627-1-15-sev-mal",
