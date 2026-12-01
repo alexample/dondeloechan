@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T00:07:43+01:00",
+ "actualizado": "2026-12-01T01:07:44+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22794,7 +22794,8 @@
    "visitanteId": "osa",
    "canales": [
     "mliga2",
-    "tdp"
+    "tdp",
+    "rtveplay"
    ],
    "provisional": false,
    "localAbbr": "AMO"
@@ -25838,9 +25839,34 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-01T00:07:43+01:00",
-  "cambio": "2026-12-01T00:07:43+01:00",
+  "comprobado": "2026-12-01T01:07:44+01:00",
+  "cambio": "2026-12-01T01:07:44+01:00",
   "historial": [
+   {
+    "hora": "2026-12-01T01:07:44+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 1,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      },
+      {
+       "id": "2627-3-segunda-ronda-sd-amorebieta-osa",
+       "t": "SD Amorebieta – CA Osasuna"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-01T00:07:43+01:00",
     "nuevos": 0,
@@ -26650,29 +26676,6 @@
     ],
     "detalle": [],
     "avisos": 14,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-30T03:07:41+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 1,
     "items": {
      "resultados": [],
      "canales": [
