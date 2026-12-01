@@ -25898,9 +25898,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-01T14:07:47+01:00",
+  "comprobado": "2026-12-01T15:07:43+01:00",
   "cambio": "2026-12-01T14:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-01T15:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-01T14:07:47+01:00",
     "nuevos": 0,
@@ -26687,60 +26703,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-11-30T17:07:49+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 7,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: FC Kairat – FCU Craiova 1948",
-     "Canal confirmado: Rayo Vallecano – Levante UD",
-     "Canal confirmado: CE Sabadell – SD Eibar",
-     "Canal confirmado: Barakaldo CF – Bilbao Athletic",
-     "Canal confirmado: CD Teruel – Juventud Torremolinos"
-    ],
-    "avisos": 14,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      },
-      {
-       "id": "2627-1-15-ray-lev",
-       "t": "Rayo Vallecano – Levante UD · confirmado"
-      },
-      {
-       "id": "2627-2-17-sab-eib",
-       "t": "CE Sabadell – SD Eibar · confirmado"
-      },
-      {
-       "id": "2627-5-15-barakaldo-cf-bilbao-athletic",
-       "t": "Barakaldo CF – Bilbao Athletic · confirmado"
-      },
-      {
-       "id": "2627-5-15-cd-teruel-juventud-torremolinos",
-       "t": "CD Teruel – Juventud Torremolinos · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-fc-kairat-fcu-craiova-1948",
-       "t": "FC Kairat – FCU Craiova 1948"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-6-fase-liga-j5-fc-kairat-fcu-craiova-1948",
-       "t": "FC Kairat – FCU Craiova 1948 (Conference)"
-      }
-     ]
     }
    }
   ]
