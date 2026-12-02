@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T14:07:48+01:00",
+ "actualizado": "2026-12-02T15:07:48+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -23471,7 +23471,6 @@
    "visitante": "Real Sociedad",
    "visitanteId": "rso",
    "canales": [
-    "mliga",
     "mliga2"
    ],
    "provisional": false
@@ -23656,7 +23655,6 @@
    "visitante": "Elche CF",
    "visitanteId": "elc",
    "canales": [
-    "mliga",
     "mliga2"
    ],
    "provisional": false
@@ -23848,7 +23846,6 @@
    "visitante": "Valencia CF",
    "visitanteId": "val",
    "canales": [
-    "mliga",
     "mliga2"
    ],
    "provisional": false
@@ -23863,7 +23860,7 @@
    "visitante": "Albacete BP",
    "visitanteId": "alb",
    "canales": [
-    "hyper",
+    "hyper2",
     "daznhm"
    ],
    "provisional": false
@@ -23955,6 +23952,7 @@
    "visitanteId": "vll",
    "canales": [
     "hyper",
+    "hyper2",
     "daznhm"
    ],
    "provisional": false
@@ -24044,6 +24042,7 @@
    "visitanteId": "lpa",
    "canales": [
     "hyper",
+    "hyper2",
     "daznhm",
     "orange2"
    ],
@@ -26470,9 +26469,50 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-02T14:07:48+01:00",
-  "cambio": "2026-12-02T14:07:48+01:00",
+  "comprobado": "2026-12-02T15:07:48+01:00",
+  "cambio": "2026-12-02T15:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-02T15:07:48+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 6,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-vil-rso",
+       "t": "Villarreal CF – Real Sociedad"
+      },
+      {
+       "id": "2627-1-15-osa-elc",
+       "t": "CA Osasuna – Elche CF"
+      },
+      {
+       "id": "2627-1-15-get-val",
+       "t": "Getafe CF – Valencia CF"
+      },
+      {
+       "id": "2627-2-17-ceu-alb",
+       "t": "AD Ceuta FC – Albacete BP"
+      },
+      {
+       "id": "2627-2-17-gir-vll",
+       "t": "Girona FC – Real Valladolid"
+      },
+      {
+       "id": "2627-2-17-cor-lpa",
+       "t": "Córdoba CF – UD Las Palmas"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-02T14:07:48+01:00",
     "nuevos": 2,
@@ -27035,39 +27075,6 @@
       {
        "id": "2627-2-17-cas-alm",
        "t": "CD Castellón – UD Almería · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-01T16:07:47+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: Ponferradina – UD Logroñés",
-     "Canal confirmado: Deportivo Fabril – Real Avilés Industrial",
-     "Canal confirmado: Antequera – CE Europa"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-15-ponferradina-ud-logrones",
-       "t": "Ponferradina – UD Logroñés · confirmado"
-      },
-      {
-       "id": "2627-5-15-deportivo-fabril-real-aviles-industrial",
-       "t": "Deportivo Fabril – Real Avilés Industrial · confirmado"
-      },
-      {
-       "id": "2627-5-15-antequera-ce-europa",
-       "t": "Antequera – CE Europa · confirmado"
       }
      ],
      "horas": [],
