@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T17:09:42+01:00",
+ "actualizado": "2026-12-02T19:14:01+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24026,7 +24026,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "MIR",
    "visitanteAbbr": "EXT",
    "etiqueta": "Grupo 1"
@@ -24046,7 +24046,7 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-15-real-zaragoza-aguilas-fc",
@@ -24794,11 +24794,26 @@
     "orange2"
    ],
    "provisional": true
+  },
+  {
+   "id": "2627-2-18-ovi-rsb",
+   "liga": 2,
+   "jornada": "18",
+   "inicio": "2026-12-12T18:30:00+01:00",
+   "local": "Real Oviedo",
+   "localId": "ovi",
+   "visitante": "Real Sociedad B",
+   "visitanteId": "rsb",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
   "1": {
-   "tras": "Jornada 14",
+   "tras": "Jornada 15",
    "filas": [
     [
      "bar",
@@ -24811,6 +24826,16 @@
      39
     ],
     [
+     "rma",
+     15,
+     11,
+     1,
+     3,
+     34,
+     13,
+     34
+    ],
+    [
      "atm",
      14,
      11,
@@ -24819,16 +24844,6 @@
      29,
      12,
      34
-    ],
-    [
-     "rma",
-     14,
-     11,
-     0,
-     3,
-     34,
-     13,
-     33
     ],
     [
      "bet",
@@ -24841,6 +24856,16 @@
      27
     ],
     [
+     "rso",
+     15,
+     7,
+     2,
+     6,
+     25,
+     27,
+     23
+    ],
+    [
      "sev",
      14,
      6,
@@ -24848,16 +24873,6 @@
      4,
      22,
      22,
-     22
-    ],
-    [
-     "rso",
-     14,
-     7,
-     1,
-     6,
-     25,
-     27,
      22
     ],
     [
@@ -26485,9 +26500,49 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-02T17:09:42+01:00",
-  "cambio": "2026-12-02T17:09:42+01:00",
+  "comprobado": "2026-12-02T19:14:01+01:00",
+  "cambio": "2026-12-02T19:14:01+01:00",
   "historial": [
+   {
+    "hora": "2026-12-02T19:14:01+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [
+     "Primera"
+    ],
+    "detalle": [
+     "Nuevo partido: Real Oviedo – Real Sociedad B",
+     "Canal confirmado: Córdoba CF – UD Las Palmas",
+     "Canal confirmado: Mirandés – CD Extremadura"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-2-17-cor-lpa",
+       "t": "Córdoba CF – UD Las Palmas"
+      },
+      {
+       "id": "2627-2-18-ovi-rsb",
+       "t": "Real Oviedo – Real Sociedad B"
+      },
+      {
+       "id": "2627-5-15-mirandes-cd-extremadura",
+       "t": "Mirandés – CD Extremadura · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-2-18-ovi-rsb",
+       "t": "Real Oviedo – Real Sociedad B (Segunda)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-02T17:09:42+01:00",
     "nuevos": 1,
@@ -27068,55 +27123,6 @@
        "t": "Rayo Majadahonda – SD Huesca (1ª RFEF)"
       }
      ]
-    }
-   },
-   {
-    "hora": "2026-12-01T19:07:52+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 6,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Canal confirmado: Getafe CF – Valencia CF",
-     "Canal confirmado: Real Sporting – Granada CF",
-     "Canal confirmado: AD Ceuta FC – Albacete BP",
-     "Canal confirmado: SD Huesca – Real Murcia",
-     "Canal confirmado: CP Cacereño – Real Unión"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-get-val",
-       "t": "Getafe CF – Valencia CF · confirmado"
-      },
-      {
-       "id": "2627-2-17-spo-gra",
-       "t": "Real Sporting – Granada CF · confirmado"
-      },
-      {
-       "id": "2627-2-17-ceu-alb",
-       "t": "AD Ceuta FC – Albacete BP · confirmado"
-      },
-      {
-       "id": "2627-5-15-sd-huesca-real-murcia",
-       "t": "SD Huesca – Real Murcia · confirmado"
-      },
-      {
-       "id": "2627-5-15-cp-cacereno-real-union",
-       "t": "CP Cacereño – Real Unión · confirmado"
-      },
-      {
-       "id": "2627-3-segunda-ronda-alb-lpa",
-       "t": "Albacete BP – UD Las Palmas"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
     }
    }
   ]
