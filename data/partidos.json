@@ -26435,9 +26435,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-02T12:07:51+01:00",
+  "comprobado": "2026-12-02T13:07:50+01:00",
   "cambio": "2026-12-02T12:07:51+01:00",
   "historial": [
+   {
+    "hora": "2026-12-02T13:07:50+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-02T12:07:51+01:00",
     "nuevos": 0,
@@ -26996,34 +27012,6 @@
     "items": {
      "resultados": [],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-01T14:07:47+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: CA Osasuna – Elche CF",
-     "Canal confirmado: Celta Fortuna – RCD Mallorca"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-osa-elc",
-       "t": "CA Osasuna – Elche CF · confirmado"
-      },
-      {
-       "id": "2627-2-17-clb-mll",
-       "t": "Celta Fortuna – RCD Mallorca · confirmado"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
