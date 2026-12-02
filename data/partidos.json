@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T19:14:01+01:00",
+ "actualizado": "2026-12-02T20:13:50+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24796,6 +24796,83 @@
    "provisional": true
   },
   {
+   "id": "2627-5-16-algeciras-cf-cd-teruel",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-12T16:30:00+01:00",
+   "local": "Algeciras CF",
+   "localId": "algeciras-cf",
+   "visitante": "CD Teruel",
+   "visitanteId": "cd-teruel",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "ALG",
+   "visitanteAbbr": "TER",
+   "etiqueta": "Grupo 2",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-16-cd-lugo-cultural-leonesa",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-12T16:30:00+01:00",
+   "local": "CD Lugo",
+   "localId": "cd-lugo",
+   "visitante": "Cultural Leonesa",
+   "visitanteId": "cultural-leonesa",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "LUG",
+   "visitanteAbbr": "CUL",
+   "etiqueta": "Grupo 1"
+  },
+  {
+   "id": "2627-5-16-mirandes-deportivo-fabril",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-12T16:30:00+01:00",
+   "local": "Mirandés",
+   "localId": "mirandes",
+   "visitante": "Deportivo Fabril",
+   "visitanteId": "deportivo-fabril",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "MIR",
+   "visitanteAbbr": "FAB",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-16-zamora-barakaldo-cf",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-12T16:30:00+01:00",
+   "local": "Zamora",
+   "localId": "zamora",
+   "visitante": "Barakaldo CF",
+   "visitanteId": "barakaldo-cf",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "ZAM",
+   "visitanteAbbr": "BAR",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
    "id": "2627-2-18-ovi-rsb",
    "liga": 2,
    "jornada": "18",
@@ -24809,6 +24886,90 @@
     "daznhm"
    ],
    "provisional": true
+  },
+  {
+   "id": "2627-5-16-aguilas-fc-villarreal-b",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-12T18:45:00+01:00",
+   "local": "Águilas FC",
+   "localId": "aguilas-fc",
+   "visitante": "Villarreal B",
+   "visitanteId": "villarreal-b",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "AGU",
+   "visitanteAbbr": "VIB",
+   "etiqueta": "Grupo 2",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-16-cd-coria-ud-logrones",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-12T18:45:00+01:00",
+   "local": "CD Coria",
+   "localId": "cd-coria",
+   "visitante": "UD Logroñés",
+   "visitanteId": "ud-logrones",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "COR",
+   "visitanteAbbr": "LOG",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-16-real-union-pontevedra",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-12T18:45:00+01:00",
+   "local": "Real Unión",
+   "localId": "real-union",
+   "visitante": "Pontevedra",
+   "visitanteId": "pontevedra",
+   "canales": [
+    {
+     "name": "TVG",
+     "short": "TVG",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Galicia y en la web de la CRTVG."
+    },
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "RUN",
+   "visitanteAbbr": "PON",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite TVG; completo, en FANPLAY TV y FootballClub."
+  },
+  {
+   "id": "2627-5-16-unionistas-de-salamanca-ponferradina",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-12T18:45:00+01:00",
+   "local": "Unionistas de Salamanca",
+   "localId": "unionistas-de-salamanca",
+   "visitante": "Ponferradina",
+   "visitanteId": "ponferradina",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "UNI",
+   "visitanteAbbr": "PFR",
+   "etiqueta": "Grupo 1"
   }
  ],
  "clasificacion": {
@@ -25962,17 +26123,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -25982,6 +26132,17 @@
        15,
        20,
        "Real Madrid Castilla"
+      ],
+      [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
       ],
       [
        "ue-sant-andreu",
@@ -26006,17 +26167,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -26037,6 +26187,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -26500,9 +26661,102 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-02T19:14:01+01:00",
-  "cambio": "2026-12-02T19:14:01+01:00",
+  "comprobado": "2026-12-02T20:13:50+01:00",
+  "cambio": "2026-12-02T20:13:50+01:00",
   "historial": [
+   {
+    "hora": "2026-12-02T20:13:50+01:00",
+    "nuevos": 8,
+    "horas": 0,
+    "canales": 8,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: CD Lugo – Cultural Leonesa",
+     "Nuevo partido: Mirandés – Deportivo Fabril",
+     "Nuevo partido: Zamora – Barakaldo CF",
+     "Nuevo partido: Algeciras CF – CD Teruel",
+     "Nuevo partido: Real Unión – Pontevedra",
+     "Nuevo partido: Unionistas de Salamanca – Ponferradina",
+     "Nuevo partido: Águilas FC – Villarreal B",
+     "Nuevo partido: CD Coria – UD Logroñés"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-5-16-cd-lugo-cultural-leonesa",
+       "t": "CD Lugo – Cultural Leonesa"
+      },
+      {
+       "id": "2627-5-16-mirandes-deportivo-fabril",
+       "t": "Mirandés – Deportivo Fabril"
+      },
+      {
+       "id": "2627-5-16-zamora-barakaldo-cf",
+       "t": "Zamora – Barakaldo CF"
+      },
+      {
+       "id": "2627-5-16-algeciras-cf-cd-teruel",
+       "t": "Algeciras CF – CD Teruel"
+      },
+      {
+       "id": "2627-5-16-real-union-pontevedra",
+       "t": "Real Unión – Pontevedra"
+      },
+      {
+       "id": "2627-5-16-unionistas-de-salamanca-ponferradina",
+       "t": "Unionistas de Salamanca – Ponferradina"
+      },
+      {
+       "id": "2627-5-16-aguilas-fc-villarreal-b",
+       "t": "Águilas FC – Villarreal B"
+      },
+      {
+       "id": "2627-5-16-cd-coria-ud-logrones",
+       "t": "CD Coria – UD Logroñés"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-5-16-cd-lugo-cultural-leonesa",
+       "t": "CD Lugo – Cultural Leonesa (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-mirandes-deportivo-fabril",
+       "t": "Mirandés – Deportivo Fabril (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-zamora-barakaldo-cf",
+       "t": "Zamora – Barakaldo CF (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-algeciras-cf-cd-teruel",
+       "t": "Algeciras CF – CD Teruel (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-real-union-pontevedra",
+       "t": "Real Unión – Pontevedra (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-unionistas-de-salamanca-ponferradina",
+       "t": "Unionistas de Salamanca – Ponferradina (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-aguilas-fc-villarreal-b",
+       "t": "Águilas FC – Villarreal B (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-cd-coria-ud-logrones",
+       "t": "CD Coria – UD Logroñés (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-02T19:14:01+01:00",
     "nuevos": 1,
@@ -27086,41 +27340,6 @@
       {
        "id": "2627-2-18-alm-alb",
        "t": "UD Almería – Albacete BP (Segunda)"
-      }
-     ]
-    }
-   },
-   {
-    "hora": "2026-12-01T20:07:49+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Rayo Majadahonda – SD Huesca",
-     "Canal confirmado: UD Ibiza – Gimnàstic de Tarragona"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-15-ud-ibiza-gimnastic-de-tarragona",
-       "t": "UD Ibiza – Gimnàstic de Tarragona · confirmado"
-      },
-      {
-       "id": "2627-5-16-rayo-majadahonda-sd-huesca",
-       "t": "Rayo Majadahonda – SD Huesca"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-16-rayo-majadahonda-sd-huesca",
-       "t": "Rayo Majadahonda – SD Huesca (1ª RFEF)"
       }
      ]
     }
