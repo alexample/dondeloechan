@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T15:07:48+01:00",
+ "actualizado": "2026-12-02T16:07:48+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -23991,7 +23991,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "MER",
    "visitanteAbbr": "ZAM",
    "etiqueta": "Grupo 1"
@@ -26469,9 +26469,36 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-02T15:07:48+01:00",
-  "cambio": "2026-12-02T15:07:48+01:00",
+  "comprobado": "2026-12-02T16:07:48+01:00",
+  "cambio": "2026-12-02T16:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-02T16:07:48+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Mérida – Zamora"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-2-17-cor-lpa",
+       "t": "Córdoba CF – UD Las Palmas"
+      },
+      {
+       "id": "2627-5-15-merida-zamora",
+       "t": "Mérida – Zamora · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-02T15:07:48+01:00",
     "nuevos": 0,
@@ -27049,34 +27076,6 @@
     "items": {
      "resultados": [],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-01T17:07:44+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: Athletic Club – Real Madrid",
-     "Canal confirmado: CD Castellón – UD Almería"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-ath-rma",
-       "t": "Athletic Club – Real Madrid · confirmado"
-      },
-      {
-       "id": "2627-2-17-cas-alm",
-       "t": "CD Castellón – UD Almería · confirmado"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
