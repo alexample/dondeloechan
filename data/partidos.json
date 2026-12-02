@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T00:07:51+01:00",
+ "actualizado": "2026-12-02T01:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22643,7 +22643,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-cartagena-elc",
@@ -22811,7 +22816,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    1,
+    3
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-cd-numancia-ath",
@@ -22846,7 +22856,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    0,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-ce-europa-ray",
@@ -22971,7 +22986,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    0,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-ceu-cad",
@@ -25877,17 +25897,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -25897,6 +25906,17 @@
        15,
        20,
        "Real Madrid Castilla"
+      ],
+      [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
       ],
       [
        "ue-sant-andreu",
@@ -25921,17 +25941,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -25952,6 +25961,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -26415,9 +26435,49 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-02T00:07:51+01:00",
-  "cambio": "2026-12-02T00:07:51+01:00",
+  "comprobado": "2026-12-02T01:07:43+01:00",
+  "cambio": "2026-12-02T01:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-02T01:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 4,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Gimnástica Torrelavega 0-2 Deportivo Alavés",
+     "Resultado: CD Extremadura 1-3 Real Betis",
+     "Resultado: CD Numancia 0-2 Athletic Club",
+     "Resultado: Ponferradina 1-2 FC Andorra"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-3-segunda-ronda-gimnastica-torrelavega-ala",
+       "t": "Gimnástica Torrelavega 0-2 Deportivo Alavés"
+      },
+      {
+       "id": "2627-3-segunda-ronda-cd-extremadura-bet",
+       "t": "CD Extremadura 1-3 Real Betis"
+      },
+      {
+       "id": "2627-3-segunda-ronda-cd-numancia-ath",
+       "t": "CD Numancia 0-2 Athletic Club"
+      },
+      {
+       "id": "2627-3-segunda-ronda-ponferradina-and",
+       "t": "Ponferradina 1-2 FC Andorra"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-02T00:07:51+01:00",
     "nuevos": 0,
@@ -27065,27 +27125,6 @@
    },
    {
     "hora": "2026-12-01T03:07:40+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-01T02:07:48+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 2,
