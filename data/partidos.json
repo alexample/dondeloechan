@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T22:07:44+01:00",
+ "actualizado": "2026-12-02T23:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -23053,7 +23053,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-1-23-rso-rma",
@@ -23274,7 +23279,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    0,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-cultural-leonesa-cas",
@@ -23333,7 +23343,12 @@
      "pen": false,
      "pp": true
     }
-   ]
+   ],
+   "marcador": [
+    0,
+    4
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-eld-ten",
@@ -23398,7 +23413,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-mirandes-leg",
@@ -23411,7 +23431,95 @@
    "visitanteId": "leg",
    "canales": [],
    "provisional": true,
-   "localAbbr": "MIR"
+   "localAbbr": "MIR",
+   "marcador": [
+    5,
+    4
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "4'",
+     "seg": 223,
+     "j": "Naim García",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "23'",
+     "seg": 1340,
+     "j": "Ismaël Gharbi",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "28'",
+     "seg": 1630,
+     "j": "Álvaro Tejero",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "36'",
+     "seg": 2136,
+     "j": "Peru Rodríguez",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "46'",
+     "seg": 2749,
+     "j": "David De La Iglesia Rey",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "58'",
+     "seg": 3463,
+     "j": "Iker Pedernales",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "64'",
+     "seg": 3829,
+     "j": "Josué Dorrio",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "86'",
+     "seg": 5121,
+     "j": "Álvaro Morata",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "103'",
+     "seg": 6170,
+     "j": "Marcos Gracia",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-sab-spo",
@@ -23460,7 +23568,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    0,
+    3
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-zamora-vll",
@@ -23473,7 +23586,23 @@
    "visitanteId": "vll",
    "canales": [],
    "provisional": true,
-   "localAbbr": "ZAM"
+   "localAbbr": "ZAM",
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "104'",
+     "seg": 6181,
+     "j": "Juanje",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-arosa-sc-cel",
@@ -23488,7 +23617,27 @@
     "mliga4"
    ],
    "provisional": false,
-   "localAbbr": "ARO"
+   "localAbbr": "ARO",
+   "goles": [
+    {
+     "t": "r",
+     "min": "63'",
+     "seg": 3770,
+     "j": "Altay Bayindir",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+4'",
+     "seg": 5400,
+     "j": "Lucas Castro Vilas",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-rayo-majadahonda-mll",
@@ -23524,7 +23673,41 @@
     "mliga3"
    ],
    "provisional": false,
-   "localAbbr": "SES"
+   "localAbbr": "SES",
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "29'",
+     "seg": 1729,
+     "j": "Ayoze Pérez",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45'",
+     "seg": 2674,
+     "j": "Ayoze Pérez",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "89'",
+     "seg": 5329,
+     "j": "Paulino Miguélez",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-23-bar-atm",
@@ -25361,7 +25544,7 @@
      14,
      0,
      1,
-     57,
+     58,
      16,
      42
     ],
@@ -25382,7 +25565,7 @@
      1,
      3,
      29,
-     13,
+     14,
      34
     ],
     [
@@ -27040,9 +27223,69 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-02T22:07:44+01:00",
-  "cambio": "2026-12-02T22:07:44+01:00",
+  "comprobado": "2026-12-02T23:07:46+01:00",
+  "cambio": "2026-12-02T23:07:46+01:00",
   "historial": [
+   {
+    "hora": "2026-12-02T23:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 8,
+    "tablas": [
+     "Primera"
+    ],
+    "detalle": [
+     "Resultado: Sestao River 1-2 Villarreal CF",
+     "Resultado: CD Eldense 1-2 CD Tenerife",
+     "Resultado: UD Almería 0-2 Granada CF",
+     "Resultado: Mirandés 5-4 CD Leganés",
+     "Resultado: CE Sabadell 0-3 Real Sporting",
+     "Resultado: Cultural Leonesa 0-4 CD Castellón",
+     "Resultado: Zamora 1-0 Real Valladolid",
+     "Resultado: AD Ceuta FC 1-2 Cádiz CF"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-3-segunda-ronda-sestao-river-vil",
+       "t": "Sestao River 1-2 Villarreal CF"
+      },
+      {
+       "id": "2627-3-segunda-ronda-eld-ten",
+       "t": "CD Eldense 1-2 CD Tenerife"
+      },
+      {
+       "id": "2627-3-segunda-ronda-alm-gra",
+       "t": "UD Almería 0-2 Granada CF"
+      },
+      {
+       "id": "2627-3-segunda-ronda-mirandes-leg",
+       "t": "Mirandés 5-4 CD Leganés"
+      },
+      {
+       "id": "2627-3-segunda-ronda-sab-spo",
+       "t": "CE Sabadell 0-3 Real Sporting"
+      },
+      {
+       "id": "2627-3-segunda-ronda-cultural-leonesa-cas",
+       "t": "Cultural Leonesa 0-4 CD Castellón"
+      },
+      {
+       "id": "2627-3-segunda-ronda-zamora-vll",
+       "t": "Zamora 1-0 Real Valladolid"
+      },
+      {
+       "id": "2627-3-segunda-ronda-ceu-cad",
+       "t": "AD Ceuta FC 1-2 Cádiz CF"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-02T22:07:44+01:00",
     "nuevos": 0,
@@ -27699,29 +27942,6 @@
     "avisos": 23,
     "items": {
      "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-01T23:07:46+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 1,
-    "tablas": [],
-    "detalle": [
-     "Resultado: Albacete BP 2-1 UD Las Palmas"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-3-segunda-ronda-alb-lpa",
-       "t": "Albacete BP 2-1 UD Las Palmas"
-      }
-     ],
      "canales": [],
      "horas": [],
      "nuevos": []
