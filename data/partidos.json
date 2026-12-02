@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T20:13:50+01:00",
+ "actualizado": "2026-12-02T21:07:48+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -22755,7 +22755,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    4,
+    3
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-cd-extremadura-bet",
@@ -22951,7 +22956,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    4,
+    4
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-gimnastica-torrelavega-ala",
@@ -23005,7 +23015,45 @@
    "canales": [
     "fanplay"
    ],
-   "provisional": true
+   "provisional": true,
+   "goles": [
+    {
+     "t": "g",
+     "min": "20'",
+     "seg": 1200,
+     "j": "Omar Sadik",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "76'",
+     "seg": 4560,
+     "j": "Urko Izeta",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "97'",
+     "seg": 5820,
+     "j": "Umaru",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "119'",
+     "seg": 7140,
+     "j": "Vladyslav Kopotun",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-23-rso-rma",
@@ -23021,7 +23069,50 @@
     "mplus7",
     "orange1"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    0,
+    4
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "51'",
+     "seg": 3030,
+     "j": "Eduardo Camavinga",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "65'",
+     "seg": 3865,
+     "j": "Antonio Rüdiger",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "71'",
+     "seg": 4223,
+     "j": "Arda Güler",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "76'",
+     "seg": 4560,
+     "j": "Vinícius Júnior",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-portugalete-dep",
@@ -23036,7 +23127,54 @@
     "mliga2"
    ],
    "provisional": false,
-   "localAbbr": "POR"
+   "localAbbr": "POR",
+   "goles": [
+    {
+     "t": "g",
+     "min": "2'",
+     "seg": 78,
+     "j": "Riki Rodríguez",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "3'",
+     "seg": 137,
+     "j": "Aimar Barrera",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "14'",
+     "seg": 836,
+     "j": "Lucas Noubi",
+     "lado": "L",
+     "pen": false,
+     "pp": true
+    },
+    {
+     "t": "g",
+     "min": "36'",
+     "seg": 2154,
+     "j": "Angeliño",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45'+7'",
+     "seg": 2700,
+     "j": "Zakaria Eddahchouri",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-ue-sant-andreu-eib",
@@ -23057,7 +23195,36 @@
     }
    ],
    "provisional": false,
-   "localAbbr": "SAN"
+   "localAbbr": "SAN",
+   "goles": [
+    {
+     "t": "g",
+     "min": "35'",
+     "seg": 2100,
+     "j": "Pablo Agudín",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45'+1'",
+     "seg": 2700,
+     "j": "Carles Garrido",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "84'",
+     "seg": 5040,
+     "j": "Alexis García",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-alm-gra",
@@ -24063,7 +24230,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ZAR",
    "visitanteAbbr": "AGU",
    "etiqueta": "Grupo 2"
@@ -24082,7 +24249,7 @@
     "daznll",
     "daznfree"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-4-fase-liga-j6-viking-feyenoord",
@@ -24970,6 +25137,83 @@
    "localAbbr": "UNI",
    "visitanteAbbr": "PFR",
    "etiqueta": "Grupo 1"
+  },
+  {
+   "id": "2627-2-18-lpa-clb",
+   "liga": 2,
+   "jornada": "18",
+   "inicio": "2026-12-12T21:00:00+01:00",
+   "local": "UD Las Palmas",
+   "localId": "lpa",
+   "visitante": "Celta Fortuna",
+   "visitanteId": "clb",
+   "canales": [
+    "hyper",
+    "daznhm",
+    {
+     "name": "Replay YouTube",
+     "short": "REP",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de ver en directo y en su web."
+    },
+    {
+     "name": "Televisión Canaria",
+     "short": "TVC",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Canarias y en la web de RTVC."
+    },
+    {
+     "name": "TVG",
+     "short": "TVG",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Galicia y en la web de la CRTVG."
+    },
+    {
+     "name": "Replay",
+     "short": "REP",
+     "op": "free",
+     "dial": "",
+     "how": "Gratis por internet, en su web o aplicación."
+    }
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-5-16-real-madrid-castilla-real-zaragoza",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-12T21:00:00+01:00",
+   "local": "Real Madrid Castilla",
+   "localId": "real-madrid-castilla",
+   "visitante": "Real Zaragoza",
+   "visitanteId": "real-zaragoza",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    {
+     "name": "Aragón TV",
+     "short": "ARA",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Aragón y en Aragón Play."
+    },
+    {
+     "name": "Aragón Play",
+     "short": "ARP",
+     "op": "free",
+     "dial": "Web",
+     "how": "Gratis en la web y la app de Aragón Play (sin emisión en la TDT)."
+    },
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "RMC",
+   "visitanteAbbr": "ZAR",
+   "etiqueta": "Grupo 2"
   }
  ],
  "clasificacion": {
@@ -24989,12 +25233,12 @@
     [
      "rma",
      15,
-     11,
-     1,
+     12,
+     0,
      3,
-     34,
+     38,
      13,
-     34
+     36
     ],
     [
      "atm",
@@ -25017,16 +25261,6 @@
      27
     ],
     [
-     "rso",
-     15,
-     7,
-     2,
-     6,
-     25,
-     27,
-     23
-    ],
-    [
      "sev",
      14,
      6,
@@ -25034,6 +25268,16 @@
      4,
      22,
      22,
+     22
+    ],
+    [
+     "rso",
+     15,
+     7,
+     1,
+     7,
+     25,
+     31,
      22
     ],
     [
@@ -26661,9 +26905,74 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-02T20:13:50+01:00",
-  "cambio": "2026-12-02T20:13:50+01:00",
+  "comprobado": "2026-12-02T21:07:48+01:00",
+  "cambio": "2026-12-02T21:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-02T21:07:48+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 5,
+    "resultados": 3,
+    "tablas": [
+     "Primera"
+    ],
+    "detalle": [
+     "Nuevo partido: UD Las Palmas – Celta Fortuna",
+     "Nuevo partido: Real Madrid Castilla – Real Zaragoza",
+     "Resultado: Real Sociedad 0-4 Real Madrid",
+     "Canal confirmado: Sevilla FC – Málaga CF",
+     "Canal confirmado: Real Zaragoza – Águilas FC",
+     "Resultado: Cartagena 4-3 Elche CF",
+     "Resultado: CE Europa 4-4 Rayo Vallecano"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-23-rso-rma",
+       "t": "Real Sociedad 0-4 Real Madrid"
+      },
+      {
+       "id": "2627-3-segunda-ronda-cartagena-elc",
+       "t": "Cartagena 4-3 Elche CF"
+      },
+      {
+       "id": "2627-3-segunda-ronda-ce-europa-ray",
+       "t": "CE Europa 4-4 Rayo Vallecano"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-2-18-lpa-clb",
+       "t": "UD Las Palmas – Celta Fortuna"
+      },
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF · confirmado"
+      },
+      {
+       "id": "2627-5-15-real-zaragoza-aguilas-fc",
+       "t": "Real Zaragoza – Águilas FC · confirmado"
+      },
+      {
+       "id": "2627-5-16-real-madrid-castilla-real-zaragoza",
+       "t": "Real Madrid Castilla – Real Zaragoza"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-2-18-lpa-clb",
+       "t": "UD Las Palmas – Celta Fortuna (Segunda)"
+      },
+      {
+       "id": "2627-5-16-real-madrid-castilla-real-zaragoza",
+       "t": "Real Madrid Castilla – Real Zaragoza (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-02T20:13:50+01:00",
     "nuevos": 8,
@@ -27295,51 +27604,6 @@
       {
        "id": "2627-5-16-ue-sant-andreu-alcorcon",
        "t": "UE Sant Andreu – Alcorcón (1ª RFEF)"
-      }
-     ]
-    }
-   },
-   {
-    "hora": "2026-12-01T21:07:50+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 4,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: UD Almería – Albacete BP",
-     "Canal confirmado: Atlético de Madrid – Real Betis",
-     "Canal confirmado: Girona FC – Real Valladolid",
-     "Canal confirmado: Pontevedra – Unionistas de Salamanca"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-2-18-alm-alb",
-       "t": "UD Almería – Albacete BP"
-      },
-      {
-       "id": "2627-1-15-atm-bet",
-       "t": "Atlético de Madrid – Real Betis · confirmado"
-      },
-      {
-       "id": "2627-2-17-gir-vll",
-       "t": "Girona FC – Real Valladolid · confirmado"
-      },
-      {
-       "id": "2627-5-15-pontevedra-unionistas-de-salamanca",
-       "t": "Pontevedra – Unionistas de Salamanca · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-2-18-alm-alb",
-       "t": "UD Almería – Albacete BP (Segunda)"
       }
      ]
     }
