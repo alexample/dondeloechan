@@ -26435,9 +26435,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-02T04:07:41+01:00",
+  "comprobado": "2026-12-02T05:07:43+01:00",
   "cambio": "2026-12-02T03:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-02T05:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-02T04:07:41+01:00",
     "nuevos": 0,
@@ -27089,27 +27105,6 @@
    },
    {
     "hora": "2026-12-01T07:07:46+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 1,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-01T06:07:43+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 2,
