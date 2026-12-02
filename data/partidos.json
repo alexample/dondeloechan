@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T16:07:48+01:00",
+ "actualizado": "2026-12-02T17:09:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24009,7 +24009,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-15-mirandes-cd-extremadura",
@@ -24776,6 +24776,22 @@
    "canales": [
     "hyper",
     "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-18-cad-sab",
+   "liga": 2,
+   "jornada": "18",
+   "inicio": "2026-12-12T16:15:00+01:00",
+   "local": "Cádiz CF",
+   "localId": "cad",
+   "visitante": "CE Sabadell",
+   "visitanteId": "sab",
+   "canales": [
+    "hyper",
+    "daznhm",
+    "orange2"
    ],
    "provisional": true
   }
@@ -25931,17 +25947,6 @@
        "Hércules"
       ],
       [
-       "real-madrid-castilla",
-       14,
-       5,
-       5,
-       4,
-       16,
-       15,
-       20,
-       "Real Madrid Castilla"
-      ],
-      [
        "antequera",
        14,
        5,
@@ -25951,6 +25956,17 @@
        18,
        20,
        "Antequera"
+      ],
+      [
+       "real-madrid-castilla",
+       14,
+       5,
+       5,
+       4,
+       16,
+       15,
+       20,
+       "Real Madrid Castilla"
       ],
       [
        "ue-sant-andreu",
@@ -25975,6 +25991,17 @@
        "SD Huesca"
       ],
       [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
+      ],
+      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -25995,17 +26022,6 @@
        21,
        17,
        "Algeciras CF"
-      ],
-      [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -26469,9 +26485,48 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-02T16:07:48+01:00",
-  "cambio": "2026-12-02T16:07:48+01:00",
+  "comprobado": "2026-12-02T17:09:42+01:00",
+  "cambio": "2026-12-02T17:09:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-02T17:09:42+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Cádiz CF – CE Sabadell",
+     "Canal confirmado: Burgos CF – Cádiz CF"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-2-17-cor-lpa",
+       "t": "Córdoba CF – UD Las Palmas"
+      },
+      {
+       "id": "2627-2-18-cad-sab",
+       "t": "Cádiz CF – CE Sabadell"
+      },
+      {
+       "id": "2627-2-17-bur-cad",
+       "t": "Burgos CF – Cádiz CF · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-2-18-cad-sab",
+       "t": "Cádiz CF – CE Sabadell (Segunda)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-02T16:07:48+01:00",
     "nuevos": 0,
@@ -27060,22 +27115,6 @@
        "t": "Albacete BP – UD Las Palmas"
       }
      ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-01T18:07:44+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
      "horas": [],
      "nuevos": []
     }
