@@ -27277,9 +27277,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-03T05:07:48+01:00",
+  "comprobado": "2026-12-03T06:07:42+01:00",
   "cambio": "2026-12-03T05:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-03T06:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-03T05:07:48+01:00",
     "nuevos": 0,
@@ -27964,22 +27980,6 @@
     ],
     "detalle": [],
     "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-02T06:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
     "items": {
      "resultados": [],
      "canales": [],
