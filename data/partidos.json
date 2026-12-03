@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T04:07:49+01:00",
+ "actualizado": "2026-12-03T05:07:48+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -26739,17 +26739,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -26759,6 +26748,17 @@
        15,
        20,
        "Real Madrid Castilla"
+      ],
+      [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
       ],
       [
        "ue-sant-andreu",
@@ -26783,17 +26783,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -26814,6 +26803,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -27277,9 +27277,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-03T04:07:49+01:00",
-  "cambio": "2026-12-03T04:07:49+01:00",
+  "comprobado": "2026-12-03T05:07:48+01:00",
+  "cambio": "2026-12-03T05:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-03T05:07:48+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-03T04:07:49+01:00",
     "nuevos": 0,
@@ -27955,22 +27973,6 @@
    },
    {
     "hora": "2026-12-02T06:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-02T05:07:43+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
