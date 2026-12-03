@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T05:07:48+01:00",
+ "actualizado": "2026-12-03T09:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -23943,7 +23943,8 @@
    "visitante": "Levante UD",
    "visitanteId": "lev",
    "canales": [
-    "mliga"
+    "mliga",
+    "mliga3"
    ],
    "provisional": false
   },
@@ -24302,7 +24303,8 @@
    "visitante": "Real Madrid",
    "visitanteId": "rma",
    "canales": [
-    "mliga"
+    "mliga",
+    "mliga3"
    ],
    "provisional": false
   },
@@ -24476,7 +24478,8 @@
    "visitante": "Real Betis",
    "visitanteId": "bet",
    "canales": [
-    "mliga"
+    "mliga",
+    "mliga3"
    ],
    "provisional": false
   },
@@ -24618,6 +24621,7 @@
    "visitanteId": "mal",
    "canales": [
     "mliga",
+    "mliga2",
     "daznll",
     "daznfree"
    ],
@@ -24632,7 +24636,9 @@
    "localId": "viking",
    "visitante": "Feyenoord",
    "visitanteId": "feyenoord",
-   "canales": [],
+   "canales": [
+    "mlc3"
+   ],
    "provisional": true,
    "localAbbr": "VIK",
    "visitanteAbbr": "FEY"
@@ -24646,7 +24652,9 @@
    "localId": "vil",
    "visitante": "Sabah",
    "visitanteId": "sabah",
-   "canales": [],
+   "canales": [
+    "mlc2"
+   ],
    "provisional": true,
    "visitanteAbbr": "SBH"
   },
@@ -24659,7 +24667,9 @@
    "localId": "aek-atenas",
    "visitante": "Galatasaray",
    "visitanteId": "galatasaray",
-   "canales": [],
+   "canales": [
+    "mlc9"
+   ],
    "provisional": true,
    "localAbbr": "AEK",
    "visitanteAbbr": "GAL"
@@ -24673,7 +24683,9 @@
    "localId": "aston-villa",
    "visitante": "PSG",
    "visitanteId": "psg",
-   "canales": [],
+   "canales": [
+    "mlc3"
+   ],
    "provisional": true,
    "localAbbr": "AVL"
   },
@@ -24703,7 +24715,9 @@
    "localId": "bayern-munich",
    "visitante": "Slavia Praga",
    "visitanteId": "slavia-praga",
-   "canales": [],
+   "canales": [
+    "mlc6"
+   ],
    "provisional": true,
    "localAbbr": "BAY",
    "visitanteAbbr": "SLA"
@@ -24717,7 +24731,9 @@
    "localId": "manchester-united",
    "visitante": "RB Leipzig",
    "visitanteId": "rb-leipzig",
-   "canales": [],
+   "canales": [
+    "mlc5"
+   ],
    "provisional": true,
    "localAbbr": "MUN",
    "visitanteAbbr": "RBL"
@@ -24731,7 +24747,9 @@
    "localId": "napoli",
    "visitante": "Club Brugge",
    "visitanteId": "club-brugge",
-   "canales": [],
+   "canales": [
+    "mlc8"
+   ],
    "provisional": true,
    "localAbbr": "NAP",
    "visitanteAbbr": "BRU"
@@ -24745,7 +24763,9 @@
    "localId": "roma",
    "visitante": "Sporting CP",
    "visitanteId": "sporting-cp",
-   "canales": [],
+   "canales": [
+    "mlc7"
+   ],
    "provisional": true,
    "localAbbr": "ROM",
    "visitanteAbbr": "SCP"
@@ -27277,9 +27297,74 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-03T08:07:43+01:00",
-  "cambio": "2026-12-03T05:07:48+01:00",
+  "comprobado": "2026-12-03T09:07:43+01:00",
+  "cambio": "2026-12-03T09:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-03T09:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 12,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-15-ray-lev",
+       "t": "Rayo Vallecano – Levante UD"
+      },
+      {
+       "id": "2627-1-15-ath-rma",
+       "t": "Athletic Club – Real Madrid"
+      },
+      {
+       "id": "2627-1-15-atm-bet",
+       "t": "Atlético de Madrid – Real Betis"
+      },
+      {
+       "id": "2627-1-15-sev-mal",
+       "t": "Sevilla FC – Málaga CF"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-vil-sabah",
+       "t": "Villarreal CF – Sabah"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-viking-feyenoord",
+       "t": "Viking – Feyenoord"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-napoli-club-brugge",
+       "t": "Napoli – Club Brugge"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-roma-sporting-cp",
+       "t": "Roma – Sporting CP"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-manchester-united-rb-leipzig",
+       "t": "Manchester United – RB Leipzig"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-aston-villa-psg",
+       "t": "Aston Villa – PSG"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-bayern-munich-slavia-praga",
+       "t": "Bayern Múnich – Slavia Praga"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-aek-atenas-galatasaray",
+       "t": "AEK Atenas – Galatasaray"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-03T08:07:43+01:00",
     "nuevos": 0,
@@ -27956,24 +28041,6 @@
     "canales": 0,
     "resultados": 0,
     "tablas": [],
-    "detalle": [],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-02T09:07:48+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
     "detalle": [],
     "avisos": 23,
     "items": {
