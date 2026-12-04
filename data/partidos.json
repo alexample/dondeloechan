@@ -27907,9 +27907,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-04T12:07:42+01:00",
+  "comprobado": "2026-12-04T13:07:43+01:00",
   "cambio": "2026-12-04T12:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-04T13:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 11,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-04T12:07:42+01:00",
     "nuevos": 0,
@@ -28914,22 +28935,6 @@
        "t": "Cartagena – Atlético Madrileño (1ª RFEF)"
       }
      ]
-    }
-   },
-   {
-    "hora": "2026-12-02T13:07:50+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
     }
    }
   ]
