@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T10:07:43+01:00",
+ "actualizado": "2026-12-04T10:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -23637,7 +23637,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-rayo-majadahonda-mll",
@@ -23678,7 +23683,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-sestao-river-vil",
@@ -23790,7 +23800,95 @@
     "mliga2"
    ],
    "provisional": false,
-   "localAbbr": "PAS"
+   "localAbbr": "PAS",
+   "marcador": [
+    1,
+    8
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "2'",
+     "seg": 65,
+     "j": "Manu Bueno",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "12'",
+     "seg": 665,
+     "j": "Isaac Romero",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "23'",
+     "seg": 1322,
+     "j": "Robbie Ure",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "34'",
+     "seg": 2032,
+     "j": "Matías Pezzolesi",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "56'",
+     "seg": 3357,
+     "j": "Chidera Ejuke",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "64'",
+     "seg": 3801,
+     "j": "Peque",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "69'",
+     "seg": 4098,
+     "j": "Robbie Ure",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "86'",
+     "seg": 5150,
+     "j": "Robbie Ure",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'",
+     "seg": 5359,
+     "j": "Tamiou Miguel Kpebane",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-real-avila-get",
@@ -23805,7 +23903,23 @@
     "mliga"
    ],
    "provisional": false,
-   "localAbbr": "AVI"
+   "localAbbr": "AVI",
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "53'",
+     "seg": 3130,
+     "j": "Mouhamed Ndiaye Sarr",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-cd-coria-mal",
@@ -23820,7 +23934,27 @@
     "mliga3"
    ],
    "provisional": false,
-   "localAbbr": "COR"
+   "localAbbr": "COR",
+   "goles": [
+    {
+     "t": "g",
+     "min": "48'",
+     "seg": 2843,
+     "j": "Juani",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "87'",
+     "seg": 5165,
+     "j": "Juani",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-real-jaen-val",
@@ -23835,7 +23969,27 @@
     "mliga"
    ],
    "provisional": false,
-   "localAbbr": "JAE"
+   "localAbbr": "JAE",
+   "goles": [
+    {
+     "t": "g",
+     "min": "47'",
+     "seg": 2786,
+     "j": "Harvey Elliott",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "68'",
+     "seg": 4044,
+     "j": "Jaume Pol",
+     "lado": "V",
+     "pen": false,
+     "pp": true
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-real-zaragoza-bur",
@@ -23850,7 +24004,59 @@
     "mliga4"
    ],
    "provisional": false,
-   "localAbbr": "ZAR"
+   "localAbbr": "ZAR",
+   "marcador": [
+    5,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "26'",
+     "seg": 1560,
+     "j": "Yussif Saidu",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "33'",
+     "seg": 1980,
+     "j": "Pau Sans",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "38'",
+     "seg": 2280,
+     "j": "Pau Sans",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "54'",
+     "seg": 3240,
+     "j": "Yussif Saidu",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "75'",
+     "seg": 4500,
+     "j": "Edu Espiau",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-segunda-ronda-sd-amorebieta-osa",
@@ -23868,7 +24074,41 @@
     "rtveplay"
    ],
    "provisional": false,
-   "localAbbr": "AMO"
+   "localAbbr": "AMO",
+   "marcador": [
+    0,
+    3
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "32'",
+     "seg": 1908,
+     "j": "Romain Del Castillo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "49'",
+     "seg": 2920,
+     "j": "Lucas Torró",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "53'",
+     "seg": 3149,
+     "j": "Raúl García",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-15-ala-esp",
@@ -24639,7 +24879,7 @@
    "canales": [
     "mlc3"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "VIK",
    "visitanteAbbr": "FEY"
   },
@@ -24655,7 +24895,7 @@
    "canales": [
     "mlc2"
    ],
-   "provisional": true,
+   "provisional": false,
    "visitanteAbbr": "SBH"
   },
   {
@@ -24670,7 +24910,7 @@
    "canales": [
     "mlc9"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "AEK",
    "visitanteAbbr": "GAL"
   },
@@ -24686,7 +24926,7 @@
    "canales": [
     "mlc3"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "AVL"
   },
   {
@@ -24703,7 +24943,7 @@
     "mlcmulti",
     "orange1"
    ],
-   "provisional": true,
+   "provisional": false,
    "visitanteAbbr": "MCI"
   },
   {
@@ -24718,7 +24958,7 @@
    "canales": [
     "mlc6"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "BAY",
    "visitanteAbbr": "SLA"
   },
@@ -24734,7 +24974,7 @@
    "canales": [
     "mlc5"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "MUN",
    "visitanteAbbr": "RBL"
   },
@@ -24750,7 +24990,7 @@
    "canales": [
     "mlc8"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "NAP",
    "visitanteAbbr": "BRU"
   },
@@ -24766,7 +25006,7 @@
    "canales": [
     "mlc7"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ROM",
    "visitanteAbbr": "SCP"
   },
@@ -25284,6 +25524,20 @@
    "provisional": true
   },
   {
+   "id": "2627-1-16-elc-sev",
+   "liga": 1,
+   "jornada": "16",
+   "inicio": "2026-12-11T21:00:00+01:00",
+   "local": "Elche CF",
+   "localId": "elc",
+   "visitante": "Sevilla FC",
+   "visitanteId": "sev",
+   "canales": [
+    "mliga"
+   ],
+   "provisional": true
+  },
+  {
    "id": "2627-5-16-ue-sant-andreu-alcorcon",
    "liga": 5,
    "jornada": "16",
@@ -25324,6 +25578,22 @@
    "etiqueta": "Grupo 2"
   },
   {
+   "id": "2627-1-16-lev-ala",
+   "liga": 1,
+   "jornada": "16",
+   "inicio": "2026-12-12T14:00:00+01:00",
+   "local": "Levante UD",
+   "localId": "lev",
+   "visitante": "Deportivo Alavés",
+   "visitanteId": "ala",
+   "canales": [
+    "mliga",
+    "daznll",
+    "daznfree"
+   ],
+   "provisional": true
+  },
+  {
    "id": "2627-2-18-leg-ceu",
    "liga": 2,
    "jornada": "18",
@@ -25335,6 +25605,20 @@
    "canales": [
     "hyper",
     "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-1-16-vil-ray",
+   "liga": 1,
+   "jornada": "16",
+   "inicio": "2026-12-12T16:15:00+01:00",
+   "local": "Villarreal CF",
+   "localId": "vil",
+   "visitante": "Rayo Vallecano",
+   "visitanteId": "ray",
+   "canales": [
+    "mliga"
    ],
    "provisional": true
   },
@@ -25430,6 +25714,20 @@
    "visitanteAbbr": "BAR",
    "etiqueta": "Grupo 1",
    "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-1-16-mal-bar",
+   "liga": 1,
+   "jornada": "16",
+   "inicio": "2026-12-12T18:30:00+01:00",
+   "local": "Málaga CF",
+   "localId": "mal",
+   "visitante": "FC Barcelona",
+   "visitanteId": "bar",
+   "canales": [
+    "mliga"
+   ],
+   "provisional": true
   },
   {
    "id": "2627-2-18-ovi-rsb",
@@ -25531,6 +25829,20 @@
    "etiqueta": "Grupo 1"
   },
   {
+   "id": "2627-1-16-bet-rac",
+   "liga": 1,
+   "jornada": "16",
+   "inicio": "2026-12-12T21:00:00+01:00",
+   "local": "Real Betis",
+   "localId": "bet",
+   "visitante": "Real Racing Club",
+   "visitanteId": "rac",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": true
+  },
+  {
    "id": "2627-2-18-lpa-clb",
    "liga": 2,
    "jornada": "18",
@@ -25606,6 +25918,304 @@
    "localAbbr": "RMC",
    "visitanteAbbr": "ZAR",
    "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-5-16-bilbao-athletic-ud-ourense",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-13T12:00:00+01:00",
+   "local": "Bilbao Athletic",
+   "localId": "bilbao-athletic",
+   "visitante": "UD Ourense",
+   "visitanteId": "ud-ourense",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "BIL",
+   "visitanteAbbr": "OUR",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-16-racing-ferrol-cp-cacereno",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-13T12:00:00+01:00",
+   "local": "Racing Ferrol",
+   "localId": "racing-ferrol",
+   "visitante": "CP Cacereño",
+   "visitanteId": "cp-cacereno",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "RFE",
+   "visitanteAbbr": "CAC",
+   "etiqueta": "Grupo 1"
+  },
+  {
+   "id": "2627-1-16-atm-val",
+   "liga": 1,
+   "jornada": "16",
+   "inicio": "2026-12-13T14:00:00+01:00",
+   "local": "Atlético de Madrid",
+   "localId": "atm",
+   "visitante": "Valencia CF",
+   "visitanteId": "val",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-18-eib-spo",
+   "liga": 2,
+   "jornada": "18",
+   "inicio": "2026-12-13T14:00:00+01:00",
+   "local": "SD Eibar",
+   "localId": "eib",
+   "visitante": "Real Sporting",
+   "visitanteId": "spo",
+   "canales": [
+    "hyper",
+    "daznhm",
+    "orange2"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-5-16-cd-extremadura-arenas-club",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-13T16:00:00+01:00",
+   "local": "CD Extremadura",
+   "localId": "cd-extremadura",
+   "visitante": "Arenas Club",
+   "visitanteId": "arenas-club",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "EXT",
+   "visitanteAbbr": "ARE",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-16-gimnastic-de-tarragona-antequera",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-13T16:00:00+01:00",
+   "local": "Gimnàstic de Tarragona",
+   "localId": "gimnastic-de-tarragona",
+   "visitante": "Antequera",
+   "visitanteId": "antequera",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "NAS",
+   "visitanteAbbr": "ANT",
+   "etiqueta": "Grupo 2",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-16-real-murcia-real-jaen",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-13T16:00:00+01:00",
+   "local": "Real Murcia",
+   "localId": "real-murcia",
+   "visitante": "Real Jaén",
+   "visitanteId": "real-jaen",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "MUR",
+   "visitanteAbbr": "JAE",
+   "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-1-16-dep-ath",
+   "liga": 1,
+   "jornada": "16",
+   "inicio": "2026-12-13T16:15:00+01:00",
+   "local": "RC Deportivo",
+   "localId": "dep",
+   "visitante": "Athletic Club",
+   "visitanteId": "ath",
+   "canales": [
+    "mliga",
+    "mplus7",
+    "orange1"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-18-gra-gir",
+   "liga": 2,
+   "jornada": "18",
+   "inicio": "2026-12-13T16:15:00+01:00",
+   "local": "Granada CF",
+   "localId": "gra",
+   "visitante": "Girona FC",
+   "visitanteId": "gir",
+   "canales": [
+    "hyper",
+    "daznhm",
+    "orange2"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-5-16-real-aviles-industrial-merida",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-13T18:15:00+01:00",
+   "local": "Real Avilés Industrial",
+   "localId": "real-aviles-industrial",
+   "visitante": "Mérida",
+   "visitanteId": "merida",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "AVI",
+   "visitanteAbbr": "MER",
+   "etiqueta": "Grupo 1"
+  },
+  {
+   "id": "2627-1-16-rso-get",
+   "liga": 1,
+   "jornada": "16",
+   "inicio": "2026-12-13T18:30:00+01:00",
+   "local": "Real Sociedad",
+   "localId": "rso",
+   "visitante": "Getafe CF",
+   "visitanteId": "get",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-18-cor-cas",
+   "liga": 2,
+   "jornada": "18",
+   "inicio": "2026-12-13T18:30:00+01:00",
+   "local": "Córdoba CF",
+   "localId": "cor",
+   "visitante": "CD Castellón",
+   "visitanteId": "cas",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-18-mll-bur",
+   "liga": 2,
+   "jornada": "18",
+   "inicio": "2026-12-13T18:30:00+01:00",
+   "local": "RCD Mallorca",
+   "localId": "mll",
+   "visitante": "Burgos CF",
+   "visitanteId": "bur",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-5-16-juventud-torremolinos-ce-europa",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-13T20:00:00+01:00",
+   "local": "Juventud Torremolinos",
+   "localId": "juventud-torremolinos",
+   "visitante": "CE Europa",
+   "visitanteId": "ce-europa",
+   "canales": [
+    {
+     "name": "Esport3",
+     "short": "E3",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Cataluña y en 3Cat."
+    },
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "TOR",
+   "visitanteAbbr": "EUR",
+   "etiqueta": "Grupo 2",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite Esport3; completo, en FANPLAY TV y FootballClub."
+  },
+  {
+   "id": "2627-5-16-hercules-ud-ibiza",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2026-12-13T20:30:00+01:00",
+   "local": "Hércules",
+   "localId": "hercules",
+   "visitante": "UD Ibiza",
+   "visitanteId": "ud-ibiza",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "HER",
+   "visitanteAbbr": "IBI",
+   "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-1-16-rma-osa",
+   "liga": 1,
+   "jornada": "16",
+   "inicio": "2026-12-13T21:00:00+01:00",
+   "local": "Real Madrid",
+   "localId": "rma",
+   "visitante": "CA Osasuna",
+   "visitanteId": "osa",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-18-vll-ten",
+   "liga": 2,
+   "jornada": "18",
+   "inicio": "2026-12-13T21:00:00+01:00",
+   "local": "Real Valladolid",
+   "localId": "vll",
+   "visitante": "CD Tenerife",
+   "visitanteId": "ten",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
@@ -26759,17 +27369,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -26779,6 +27378,17 @@
        15,
        20,
        "Real Madrid Castilla"
+      ],
+      [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
       ],
       [
        "ue-sant-andreu",
@@ -26803,17 +27413,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -26834,6 +27433,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -27297,9 +27907,292 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-03T10:07:43+01:00",
-  "cambio": "2026-12-03T10:07:43+01:00",
+  "comprobado": "2026-12-04T10:07:43+01:00",
+  "cambio": "2026-12-04T10:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-04T10:07:43+01:00",
+    "nuevos": 22,
+    "horas": 0,
+    "canales": 32,
+    "resultados": 6,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Elche CF – Sevilla FC",
+     "Nuevo partido: Levante UD – Deportivo Alavés",
+     "Nuevo partido: Villarreal CF – Rayo Vallecano",
+     "Nuevo partido: Málaga CF – FC Barcelona",
+     "Nuevo partido: Real Betis – Real Racing Club",
+     "Nuevo partido: Atlético de Madrid – Valencia CF",
+     "Nuevo partido: RC Deportivo – Athletic Club",
+     "Nuevo partido: Real Sociedad – Getafe CF",
+     "Nuevo partido: Real Madrid – CA Osasuna",
+     "Nuevo partido: SD Eibar – Real Sporting",
+     "Canal confirmado: Villarreal CF – Sabah",
+     "Canal confirmado: Viking – Feyenoord",
+     "Canal confirmado: Napoli – Club Brugge",
+     "Canal confirmado: FC Barcelona – Manchester City",
+     "Canal confirmado: Roma – Sporting CP",
+     "Canal confirmado: Manchester United – RB Leipzig",
+     "Canal confirmado: Aston Villa – PSG",
+     "Canal confirmado: Bayern Múnich – Slavia Praga",
+     "Canal confirmado: AEK Atenas – Galatasaray",
+     "Resultado: SD Amorebieta 0-3 CA Osasuna",
+     "Resultado: Real Zaragoza 5-0 Burgos CF",
+     "Resultado: Real Ávila 1-0 Getafe CF",
+     "Resultado: CD Atlético Paso 1-8 Sevilla FC",
+     "Resultado: Rayo Majadahonda 1-1 RCD Mallorca",
+     "Resultado: Arosa SC 1-0 RC Celta"
+    ],
+    "avisos": 11,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-3-segunda-ronda-sd-amorebieta-osa",
+       "t": "SD Amorebieta 0-3 CA Osasuna"
+      },
+      {
+       "id": "2627-3-segunda-ronda-real-zaragoza-bur",
+       "t": "Real Zaragoza 5-0 Burgos CF"
+      },
+      {
+       "id": "2627-3-segunda-ronda-real-avila-get",
+       "t": "Real Ávila 1-0 Getafe CF"
+      },
+      {
+       "id": "2627-3-segunda-ronda-cd-atletico-paso-sev",
+       "t": "CD Atlético Paso 1-8 Sevilla FC"
+      },
+      {
+       "id": "2627-3-segunda-ronda-rayo-majadahonda-mll",
+       "t": "Rayo Majadahonda 1-1 RCD Mallorca"
+      },
+      {
+       "id": "2627-3-segunda-ronda-arosa-sc-cel",
+       "t": "Arosa SC 1-0 RC Celta"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-elc-sev",
+       "t": "Elche CF – Sevilla FC"
+      },
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      },
+      {
+       "id": "2627-1-16-vil-ray",
+       "t": "Villarreal CF – Rayo Vallecano"
+      },
+      {
+       "id": "2627-1-16-mal-bar",
+       "t": "Málaga CF – FC Barcelona"
+      },
+      {
+       "id": "2627-1-16-bet-rac",
+       "t": "Real Betis – Real Racing Club"
+      },
+      {
+       "id": "2627-1-16-atm-val",
+       "t": "Atlético de Madrid – Valencia CF"
+      },
+      {
+       "id": "2627-1-16-dep-ath",
+       "t": "RC Deportivo – Athletic Club"
+      },
+      {
+       "id": "2627-1-16-rso-get",
+       "t": "Real Sociedad – Getafe CF"
+      },
+      {
+       "id": "2627-1-16-rma-osa",
+       "t": "Real Madrid – CA Osasuna"
+      },
+      {
+       "id": "2627-2-18-eib-spo",
+       "t": "SD Eibar – Real Sporting"
+      },
+      {
+       "id": "2627-2-18-gra-gir",
+       "t": "Granada CF – Girona FC"
+      },
+      {
+       "id": "2627-2-18-cor-cas",
+       "t": "Córdoba CF – CD Castellón"
+      },
+      {
+       "id": "2627-2-18-mll-bur",
+       "t": "RCD Mallorca – Burgos CF"
+      },
+      {
+       "id": "2627-2-18-vll-ten",
+       "t": "Real Valladolid – CD Tenerife"
+      },
+      {
+       "id": "2627-5-16-bilbao-athletic-ud-ourense",
+       "t": "Bilbao Athletic – UD Ourense"
+      },
+      {
+       "id": "2627-5-16-racing-ferrol-cp-cacereno",
+       "t": "Racing Ferrol – CP Cacereño"
+      },
+      {
+       "id": "2627-5-16-real-murcia-real-jaen",
+       "t": "Real Murcia – Real Jaén"
+      },
+      {
+       "id": "2627-5-16-gimnastic-de-tarragona-antequera",
+       "t": "Gimnàstic de Tarragona – Antequera"
+      },
+      {
+       "id": "2627-5-16-cd-extremadura-arenas-club",
+       "t": "CD Extremadura – Arenas Club"
+      },
+      {
+       "id": "2627-5-16-real-aviles-industrial-merida",
+       "t": "Real Avilés Industrial – Mérida"
+      },
+      {
+       "id": "2627-5-16-juventud-torremolinos-ce-europa",
+       "t": "Juventud Torremolinos – CE Europa"
+      },
+      {
+       "id": "2627-5-16-hercules-ud-ibiza",
+       "t": "Hércules – UD Ibiza"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-vil-sabah",
+       "t": "Villarreal CF – Sabah · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-viking-feyenoord",
+       "t": "Viking – Feyenoord · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-napoli-club-brugge",
+       "t": "Napoli – Club Brugge · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-bar-manchester-city",
+       "t": "FC Barcelona – Manchester City · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-roma-sporting-cp",
+       "t": "Roma – Sporting CP · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-manchester-united-rb-leipzig",
+       "t": "Manchester United – RB Leipzig · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-aston-villa-psg",
+       "t": "Aston Villa – PSG · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-bayern-munich-slavia-praga",
+       "t": "Bayern Múnich – Slavia Praga · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-aek-atenas-galatasaray",
+       "t": "AEK Atenas – Galatasaray · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-16-elc-sev",
+       "t": "Elche CF – Sevilla FC (Primera)"
+      },
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés (Primera)"
+      },
+      {
+       "id": "2627-1-16-vil-ray",
+       "t": "Villarreal CF – Rayo Vallecano (Primera)"
+      },
+      {
+       "id": "2627-1-16-mal-bar",
+       "t": "Málaga CF – FC Barcelona (Primera)"
+      },
+      {
+       "id": "2627-1-16-bet-rac",
+       "t": "Real Betis – Real Racing Club (Primera)"
+      },
+      {
+       "id": "2627-1-16-atm-val",
+       "t": "Atlético de Madrid – Valencia CF (Primera)"
+      },
+      {
+       "id": "2627-1-16-dep-ath",
+       "t": "RC Deportivo – Athletic Club (Primera)"
+      },
+      {
+       "id": "2627-1-16-rso-get",
+       "t": "Real Sociedad – Getafe CF (Primera)"
+      },
+      {
+       "id": "2627-1-16-rma-osa",
+       "t": "Real Madrid – CA Osasuna (Primera)"
+      },
+      {
+       "id": "2627-2-18-eib-spo",
+       "t": "SD Eibar – Real Sporting (Segunda)"
+      },
+      {
+       "id": "2627-2-18-gra-gir",
+       "t": "Granada CF – Girona FC (Segunda)"
+      },
+      {
+       "id": "2627-2-18-cor-cas",
+       "t": "Córdoba CF – CD Castellón (Segunda)"
+      },
+      {
+       "id": "2627-2-18-mll-bur",
+       "t": "RCD Mallorca – Burgos CF (Segunda)"
+      },
+      {
+       "id": "2627-2-18-vll-ten",
+       "t": "Real Valladolid – CD Tenerife (Segunda)"
+      },
+      {
+       "id": "2627-5-16-bilbao-athletic-ud-ourense",
+       "t": "Bilbao Athletic – UD Ourense (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-racing-ferrol-cp-cacereno",
+       "t": "Racing Ferrol – CP Cacereño (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-real-murcia-real-jaen",
+       "t": "Real Murcia – Real Jaén (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-gimnastic-de-tarragona-antequera",
+       "t": "Gimnàstic de Tarragona – Antequera (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-cd-extremadura-arenas-club",
+       "t": "CD Extremadura – Arenas Club (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-real-aviles-industrial-merida",
+       "t": "Real Avilés Industrial – Mérida (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-juventud-torremolinos-ce-europa",
+       "t": "Juventud Torremolinos – CE Europa (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-16-hercules-ud-ibiza",
+       "t": "Hércules – UD Ibiza (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-03T10:07:43+01:00",
     "nuevos": 0,
@@ -28027,24 +28920,6 @@
     ],
     "detalle": [],
     "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-02T11:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 10,
     "items": {
      "resultados": [],
      "canales": [],
