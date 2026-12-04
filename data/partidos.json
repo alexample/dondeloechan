@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T23:07:40+01:00",
+ "actualizado": "2026-12-05T00:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24194,7 +24194,12 @@
    "provisional": false,
    "localAbbr": "VIB",
    "visitanteAbbr": "ALC",
-   "etiqueta": "Grupo 2"
+   "etiqueta": "Grupo 2",
+   "marcador": [
+    0,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-1-15-rac-dep",
@@ -27421,24 +27426,24 @@
       ],
       [
        "villarreal-b",
-       14,
+       15,
        7,
-       6,
+       7,
        1,
        32,
        18,
-       27,
+       28,
        "Villarreal B"
       ],
       [
        "alcorcon",
-       14,
+       15,
        6,
-       7,
+       8,
        1,
        26,
        15,
-       25,
+       26,
        "Alcorcón"
       ],
       [
@@ -27497,17 +27502,6 @@
        "Hércules"
       ],
       [
-       "real-madrid-castilla",
-       14,
-       5,
-       5,
-       4,
-       16,
-       15,
-       20,
-       "Real Madrid Castilla"
-      ],
-      [
        "antequera",
        14,
        5,
@@ -27517,6 +27511,17 @@
        18,
        20,
        "Antequera"
+      ],
+      [
+       "real-madrid-castilla",
+       14,
+       5,
+       5,
+       4,
+       16,
+       15,
+       20,
+       "Real Madrid Castilla"
       ],
       [
        "ue-sant-andreu",
@@ -27541,6 +27546,17 @@
        "SD Huesca"
       ],
       [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
+      ],
+      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -27561,17 +27577,6 @@
        21,
        17,
        "Algeciras CF"
-      ],
-      [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -28035,9 +28040,39 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-04T23:07:40+01:00",
-  "cambio": "2026-12-04T23:07:40+01:00",
+  "comprobado": "2026-12-05T00:07:43+01:00",
+  "cambio": "2026-12-05T00:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-05T00:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 1,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Villarreal B 0-0 Alcorcón"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-15-villarreal-b-alcorcon",
+       "t": "Villarreal B 0-0 Alcorcón"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-04T23:07:40+01:00",
     "nuevos": 0,
@@ -29022,22 +29057,6 @@
    },
    {
     "hora": "2026-12-03T03:07:49+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-03T02:07:43+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
