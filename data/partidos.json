@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T20:07:50+01:00",
+ "actualizado": "2026-12-04T21:07:50+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -25057,7 +25057,7 @@
    "visitante": "RCD Mallorca",
    "visitanteId": "mll",
    "canales": [
-    "hyper",
+    "hyper2",
     "daznhm",
     {
      "name": "IB3",
@@ -25094,7 +25094,6 @@
    "visitante": "SD Eibar",
    "visitanteId": "eib",
    "canales": [
-    "hyper",
     "daznhm"
    ],
    "provisional": false,
@@ -25129,7 +25128,7 @@
     "mlc",
     "mlcmulti"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ARS"
   },
   {
@@ -25145,7 +25144,7 @@
     "mlc6",
     "mlcmulti"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "BVB",
    "visitanteAbbr": "INT"
   },
@@ -25162,7 +25161,7 @@
     "mlc9",
     "mlcmulti"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "LAS",
    "visitanteAbbr": "FEN"
   },
@@ -25179,7 +25178,7 @@
     "mlc5",
     "mlcmulti"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "LIV",
    "visitanteAbbr": "POR"
   },
@@ -25196,7 +25195,7 @@
     "mlc2",
     "mlcmulti"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-4-fase-liga-j6-rc-lens-bod-glimt",
@@ -25211,7 +25210,7 @@
     "mlc8",
     "mlcmulti"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "LEN",
    "visitanteAbbr": "BOD"
   },
@@ -25228,7 +25227,7 @@
     "mlc7",
     "mlcmulti"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "STU",
    "visitanteAbbr": "LIL"
   },
@@ -26264,6 +26263,35 @@
     "daznhm"
    ],
    "provisional": true
+  },
+  {
+   "id": "2627-2-18-eld-and",
+   "liga": 2,
+   "jornada": "18",
+   "inicio": "2026-12-14T20:30:00+01:00",
+   "local": "CD Eldense",
+   "localId": "eld",
+   "visitante": "FC Andorra",
+   "visitanteId": "and",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-1-16-esp-cel",
+   "liga": 1,
+   "jornada": "16",
+   "inicio": "2026-12-14T21:00:00+01:00",
+   "local": "RCD Espanyol",
+   "localId": "esp",
+   "visitante": "RC Celta",
+   "visitanteId": "cel",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
@@ -26331,6 +26359,16 @@
      22
     ],
     [
+     "ala",
+     15,
+     5,
+     5,
+     5,
+     20,
+     19,
+     20
+    ],
+    [
      "rac",
      14,
      6,
@@ -26351,16 +26389,6 @@
      19
     ],
     [
-     "ala",
-     14,
-     5,
-     4,
-     5,
-     20,
-     19,
-     19
-    ],
-    [
      "vil",
      14,
      5,
@@ -26372,13 +26400,13 @@
     ],
     [
      "esp",
-     14,
+     15,
      4,
-     4,
+     5,
      6,
      14,
      14,
-     16
+     17
     ],
     [
      "osa",
@@ -27955,9 +27983,95 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-04T20:07:50+01:00",
-  "cambio": "2026-12-04T20:07:50+01:00",
+  "comprobado": "2026-12-04T21:07:50+01:00",
+  "cambio": "2026-12-04T21:07:50+01:00",
   "historial": [
+   {
+    "hora": "2026-12-04T21:07:50+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 13,
+    "resultados": 0,
+    "tablas": [
+     "Primera"
+    ],
+    "detalle": [
+     "Nuevo partido: RCD Espanyol – RC Celta",
+     "Nuevo partido: CD Eldense – FC Andorra",
+     "Canal confirmado: Arsenal – Real Madrid",
+     "Canal confirmado: Liverpool – Porto",
+     "Canal confirmado: PSV – Atlético de Madrid",
+     "Canal confirmado: Borussia Dortmund – Inter",
+     "Canal confirmado: Stuttgart – Lille",
+     "Canal confirmado: RC Lens – Bodø/Glimt",
+     "Canal confirmado: LASK – Fenerbahçe"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      },
+      {
+       "id": "2627-1-16-esp-cel",
+       "t": "RCD Espanyol – RC Celta"
+      },
+      {
+       "id": "2627-2-18-eld-and",
+       "t": "CD Eldense – FC Andorra"
+      },
+      {
+       "id": "2627-2-13-cas-eib",
+       "t": "CD Castellón – SD Eibar"
+      },
+      {
+       "id": "2627-2-13-and-mll",
+       "t": "FC Andorra – RCD Mallorca"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-arsenal-rma",
+       "t": "Arsenal – Real Madrid · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-liverpool-porto",
+       "t": "Liverpool – Porto · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-psv-atm",
+       "t": "PSV – Atlético de Madrid · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-borussia-dortmund-inter",
+       "t": "Borussia Dortmund – Inter · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-stuttgart-lille",
+       "t": "Stuttgart – Lille · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-rc-lens-bod-glimt",
+       "t": "RC Lens – Bodø/Glimt · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-lask-fenerbahce",
+       "t": "LASK – Fenerbahçe · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-16-esp-cel",
+       "t": "RCD Espanyol – RC Celta (Primera)"
+      },
+      {
+       "id": "2627-2-18-eld-and",
+       "t": "CD Eldense – FC Andorra (Segunda)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-04T20:07:50+01:00",
     "nuevos": 0,
@@ -28869,66 +28983,6 @@
       {
        "id": "2627-1-23-bar-atm",
        "t": "FC Barcelona 2-1 Atlético de Madrid"
-      }
-     ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-02T23:07:46+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 8,
-    "tablas": [
-     "Primera"
-    ],
-    "detalle": [
-     "Resultado: Sestao River 1-2 Villarreal CF",
-     "Resultado: CD Eldense 1-2 CD Tenerife",
-     "Resultado: UD Almería 0-2 Granada CF",
-     "Resultado: Mirandés 5-4 CD Leganés",
-     "Resultado: CE Sabadell 0-3 Real Sporting",
-     "Resultado: Cultural Leonesa 0-4 CD Castellón",
-     "Resultado: Zamora 1-0 Real Valladolid",
-     "Resultado: AD Ceuta FC 1-2 Cádiz CF"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-3-segunda-ronda-sestao-river-vil",
-       "t": "Sestao River 1-2 Villarreal CF"
-      },
-      {
-       "id": "2627-3-segunda-ronda-eld-ten",
-       "t": "CD Eldense 1-2 CD Tenerife"
-      },
-      {
-       "id": "2627-3-segunda-ronda-alm-gra",
-       "t": "UD Almería 0-2 Granada CF"
-      },
-      {
-       "id": "2627-3-segunda-ronda-mirandes-leg",
-       "t": "Mirandés 5-4 CD Leganés"
-      },
-      {
-       "id": "2627-3-segunda-ronda-sab-spo",
-       "t": "CE Sabadell 0-3 Real Sporting"
-      },
-      {
-       "id": "2627-3-segunda-ronda-cultural-leonesa-cas",
-       "t": "Cultural Leonesa 0-4 CD Castellón"
-      },
-      {
-       "id": "2627-3-segunda-ronda-zamora-vll",
-       "t": "Zamora 1-0 Real Valladolid"
-      },
-      {
-       "id": "2627-3-segunda-ronda-ceu-cad",
-       "t": "AD Ceuta FC 1-2 Cádiz CF"
       }
      ],
      "canales": [],
