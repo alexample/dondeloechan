@@ -27955,9 +27955,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-04T18:55:31+01:00",
+  "comprobado": "2026-12-04T19:07:47+01:00",
   "cambio": "2026-12-04T18:55:31+01:00",
   "historial": [
+   {
+    "hora": "2026-12-04T19:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-04T18:55:31+01:00",
     "nuevos": 0,
@@ -28920,71 +28941,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-02T21:07:48+01:00",
-    "nuevos": 2,
-    "horas": 0,
-    "canales": 5,
-    "resultados": 3,
-    "tablas": [
-     "Primera"
-    ],
-    "detalle": [
-     "Nuevo partido: UD Las Palmas – Celta Fortuna",
-     "Nuevo partido: Real Madrid Castilla – Real Zaragoza",
-     "Resultado: Real Sociedad 0-4 Real Madrid",
-     "Canal confirmado: Sevilla FC – Málaga CF",
-     "Canal confirmado: Real Zaragoza – Águilas FC",
-     "Resultado: Cartagena 4-3 Elche CF",
-     "Resultado: CE Europa 4-4 Rayo Vallecano"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-23-rso-rma",
-       "t": "Real Sociedad 0-4 Real Madrid"
-      },
-      {
-       "id": "2627-3-segunda-ronda-cartagena-elc",
-       "t": "Cartagena 4-3 Elche CF"
-      },
-      {
-       "id": "2627-3-segunda-ronda-ce-europa-ray",
-       "t": "CE Europa 4-4 Rayo Vallecano"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-2-18-lpa-clb",
-       "t": "UD Las Palmas – Celta Fortuna"
-      },
-      {
-       "id": "2627-1-15-sev-mal",
-       "t": "Sevilla FC – Málaga CF · confirmado"
-      },
-      {
-       "id": "2627-5-15-real-zaragoza-aguilas-fc",
-       "t": "Real Zaragoza – Águilas FC · confirmado"
-      },
-      {
-       "id": "2627-5-16-real-madrid-castilla-real-zaragoza",
-       "t": "Real Madrid Castilla – Real Zaragoza"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-2-18-lpa-clb",
-       "t": "UD Las Palmas – Celta Fortuna (Segunda)"
-      },
-      {
-       "id": "2627-5-16-real-madrid-castilla-real-zaragoza",
-       "t": "Real Madrid Castilla – Real Zaragoza (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
