@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T17:07:49+01:00",
+ "actualizado": "2026-12-04T18:07:52+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24908,7 +24908,8 @@
    "visitante": "Galatasaray",
    "visitanteId": "galatasaray",
    "canales": [
-    "mlc9"
+    "mlc9",
+    "mlcmulti"
    ],
    "provisional": false,
    "localAbbr": "AEK",
@@ -24924,7 +24925,8 @@
    "visitante": "PSG",
    "visitanteId": "psg",
    "canales": [
-    "mlc3"
+    "mlc3",
+    "mlcmulti"
    ],
    "provisional": false,
    "localAbbr": "AVL"
@@ -24956,7 +24958,8 @@
    "visitante": "Slavia Praga",
    "visitanteId": "slavia-praga",
    "canales": [
-    "mlc6"
+    "mlc6",
+    "mlcmulti"
    ],
    "provisional": false,
    "localAbbr": "BAY",
@@ -24972,7 +24975,8 @@
    "visitante": "RB Leipzig",
    "visitanteId": "rb-leipzig",
    "canales": [
-    "mlc5"
+    "mlc5",
+    "mlcmulti"
    ],
    "provisional": false,
    "localAbbr": "MUN",
@@ -24988,7 +24992,8 @@
    "visitante": "Club Brugge",
    "visitanteId": "club-brugge",
    "canales": [
-    "mlc8"
+    "mlc8",
+    "mlcmulti"
    ],
    "provisional": false,
    "localAbbr": "NAP",
@@ -25004,7 +25009,8 @@
    "visitante": "Sporting CP",
    "visitanteId": "sporting-cp",
    "canales": [
-    "mlc7"
+    "mlc7",
+    "mlcmulti"
    ],
    "provisional": false,
    "localAbbr": "ROM",
@@ -25019,7 +25025,9 @@
    "localId": "bet",
    "visitante": "Como",
    "visitanteId": "como",
-   "canales": [],
+   "canales": [
+    "mlc3"
+   ],
    "provisional": true,
    "visitanteAbbr": "COM"
   },
@@ -25032,7 +25040,9 @@
    "localId": "slovan-bratislava",
    "visitante": "Shakhtar Donetsk",
    "visitanteId": "shakhtar-donetsk",
-   "canales": [],
+   "canales": [
+    "mlc5"
+   ],
    "provisional": true,
    "localAbbr": "SLO",
    "visitanteAbbr": "SHA"
@@ -25115,7 +25125,10 @@
    "localId": "arsenal",
    "visitante": "Real Madrid",
    "visitanteId": "rma",
-   "canales": [],
+   "canales": [
+    "mlc",
+    "mlcmulti"
+   ],
    "provisional": true,
    "localAbbr": "ARS"
   },
@@ -25128,7 +25141,10 @@
    "localId": "borussia-dortmund",
    "visitante": "Inter",
    "visitanteId": "inter",
-   "canales": [],
+   "canales": [
+    "mlc6",
+    "mlcmulti"
+   ],
    "provisional": true,
    "localAbbr": "BVB",
    "visitanteAbbr": "INT"
@@ -25142,7 +25158,10 @@
    "localId": "lask",
    "visitante": "Fenerbahçe",
    "visitanteId": "fenerbahce",
-   "canales": [],
+   "canales": [
+    "mlc9",
+    "mlcmulti"
+   ],
    "provisional": true,
    "localAbbr": "LAS",
    "visitanteAbbr": "FEN"
@@ -25156,7 +25175,10 @@
    "localId": "liverpool",
    "visitante": "Porto",
    "visitanteId": "porto",
-   "canales": [],
+   "canales": [
+    "mlc5",
+    "mlcmulti"
+   ],
    "provisional": true,
    "localAbbr": "LIV",
    "visitanteAbbr": "POR"
@@ -25170,7 +25192,10 @@
    "localId": "psv",
    "visitante": "Atlético de Madrid",
    "visitanteId": "atm",
-   "canales": [],
+   "canales": [
+    "mlc2",
+    "mlcmulti"
+   ],
    "provisional": true
   },
   {
@@ -25182,7 +25207,10 @@
    "localId": "rc-lens",
    "visitante": "Bodø/Glimt",
    "visitanteId": "bod-glimt",
-   "canales": [],
+   "canales": [
+    "mlc8",
+    "mlcmulti"
+   ],
    "provisional": true,
    "localAbbr": "LEN",
    "visitanteAbbr": "BOD"
@@ -25196,7 +25224,10 @@
    "localId": "stuttgart",
    "visitante": "Lille",
    "visitanteId": "lille",
-   "canales": [],
+   "canales": [
+    "mlc7",
+    "mlcmulti"
+   ],
    "provisional": true,
    "localAbbr": "STU",
    "visitanteAbbr": "LIL"
@@ -25211,7 +25242,7 @@
    "visitante": "FCU Craiova 1948",
    "visitanteId": "fcu-craiova-1948",
    "canales": [
-    "mconfpend"
+    "mlc2"
    ],
    "provisional": true,
    "localAbbr": "KAI",
@@ -25227,7 +25258,8 @@
    "visitante": "Crvena Zvezda",
    "visitanteId": "crvena-zvezda",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mdisp"
    ],
    "provisional": true,
    "localAbbr": "IBE",
@@ -25243,7 +25275,8 @@
    "visitante": "Panathinaikos",
    "visitanteId": "panathinaikos",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mlc12"
    ],
    "provisional": true,
    "localAbbr": "FRE",
@@ -25259,7 +25292,8 @@
    "visitante": "Inter Club d'Escaldes",
    "visitanteId": "inter-club-d-escaldes",
    "canales": [
-    "mconfpend"
+    "mlc2",
+    "mlc3"
    ],
    "provisional": true,
    "visitanteAbbr": "INT"
@@ -25274,7 +25308,8 @@
    "visitante": "Lugano",
    "visitanteId": "lugano",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mlc11"
    ],
    "provisional": true,
    "localAbbr": "KOB",
@@ -25290,7 +25325,8 @@
    "visitante": "CSKA Sofia",
    "visitanteId": "cska-sofia",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mdisp"
    ],
    "provisional": true,
    "localAbbr": "KUP",
@@ -25306,7 +25342,8 @@
    "visitante": "FC Midtjylland",
    "visitanteId": "fc-midtjylland",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mdisp"
    ],
    "provisional": true,
    "localAbbr": "LIN",
@@ -25322,7 +25359,8 @@
    "visitante": "Atalanta",
    "visitanteId": "atalanta",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mdisp"
    ],
    "provisional": true,
    "localAbbr": "RIG",
@@ -25338,7 +25376,8 @@
    "visitante": "SC Braga",
    "visitanteId": "sc-braga",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mdisp"
    ],
    "provisional": true,
    "localAbbr": "BRA",
@@ -25354,7 +25393,8 @@
    "visitante": "FKB Jablonec",
    "visitanteId": "fkb-jablonec",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mdisp"
    ],
    "provisional": true,
    "localAbbr": "TRA",
@@ -25370,7 +25410,8 @@
    "visitante": "Twente",
    "visitanteId": "twente",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mdisp"
    ],
    "provisional": true,
    "localAbbr": "AGF",
@@ -25386,7 +25427,8 @@
    "visitante": "AS Monaco",
    "visitanteId": "as-monaco",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mlc10"
    ],
    "provisional": true,
    "localAbbr": "BRI",
@@ -25402,7 +25444,8 @@
    "visitante": "Gent",
    "visitanteId": "gent",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mdisp"
    ],
    "provisional": true,
    "localAbbr": "THU",
@@ -25418,7 +25461,8 @@
    "visitante": "Nordsjælland",
    "visitanteId": "nordsjaelland",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mlc13"
    ],
    "provisional": true,
    "localAbbr": "HAJ",
@@ -25434,7 +25478,8 @@
    "visitante": "Borac Banja Luka",
    "visitanteId": "borac-banja-luka",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mdisp"
    ],
    "provisional": true,
    "localAbbr": "HEA",
@@ -25450,7 +25495,8 @@
    "visitante": "Kauno Žalgiris",
    "visitanteId": "kauno-zalgiris",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mdisp"
    ],
    "provisional": true,
    "localAbbr": "KLU",
@@ -25466,7 +25512,8 @@
    "visitante": "Pafos FC",
    "visitanteId": "pafos-fc",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mdisp"
    ],
    "provisional": true,
    "localAbbr": "MJA",
@@ -25482,7 +25529,8 @@
    "visitante": "Ajax",
    "visitanteId": "ajax",
    "canales": [
-    "mconfpend"
+    "mlc3",
+    "mlc11"
    ],
    "provisional": true,
    "localAbbr": "SIN",
@@ -27369,17 +27417,6 @@
        "Hércules"
       ],
       [
-       "real-madrid-castilla",
-       14,
-       5,
-       5,
-       4,
-       16,
-       15,
-       20,
-       "Real Madrid Castilla"
-      ],
-      [
        "antequera",
        14,
        5,
@@ -27389,6 +27426,17 @@
        18,
        20,
        "Antequera"
+      ],
+      [
+       "real-madrid-castilla",
+       14,
+       5,
+       5,
+       4,
+       16,
+       15,
+       20,
+       "Real Madrid Castilla"
       ],
       [
        "ue-sant-andreu",
@@ -27413,6 +27461,17 @@
        "SD Huesca"
       ],
       [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
+      ],
+      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -27433,17 +27492,6 @@
        21,
        17,
        "Algeciras CF"
-      ],
-      [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -27907,9 +27955,164 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-04T17:07:49+01:00",
-  "cambio": "2026-12-04T17:07:49+01:00",
+  "comprobado": "2026-12-04T18:07:52+01:00",
+  "cambio": "2026-12-04T18:07:52+01:00",
   "historial": [
+   {
+    "hora": "2026-12-04T18:07:52+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 35,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-napoli-club-brugge",
+       "t": "Napoli – Club Brugge"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-roma-sporting-cp",
+       "t": "Roma – Sporting CP"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-manchester-united-rb-leipzig",
+       "t": "Manchester United – RB Leipzig"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-aston-villa-psg",
+       "t": "Aston Villa – PSG"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-bayern-munich-slavia-praga",
+       "t": "Bayern Múnich – Slavia Praga"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-aek-atenas-galatasaray",
+       "t": "AEK Atenas – Galatasaray"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-bet-como",
+       "t": "Real Betis – Como"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-slovan-bratislava-shakhtar-donetsk",
+       "t": "Slovan Bratislava – Shakhtar Donetsk"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-arsenal-rma",
+       "t": "Arsenal – Real Madrid"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-liverpool-porto",
+       "t": "Liverpool – Porto"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-psv-atm",
+       "t": "PSV – Atlético de Madrid"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-borussia-dortmund-inter",
+       "t": "Borussia Dortmund – Inter"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-stuttgart-lille",
+       "t": "Stuttgart – Lille"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-rc-lens-bod-glimt",
+       "t": "RC Lens – Bodø/Glimt"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-lask-fenerbahce",
+       "t": "LASK – Fenerbahçe"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-fc-kairat-fcu-craiova-1948",
+       "t": "FC Kairat – FCU Craiova 1948"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-get-inter-club-d-escaldes",
+       "t": "Getafe CF – Inter Club d'Escaldes"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-freiburg-panathinaikos",
+       "t": "Freiburg – Panathinaikos"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-trabzonspor-fkb-jablonec",
+       "t": "Trabzonspor – FKB Jablonec"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-kobenhavn-lugano",
+       "t": "København – Lugano"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-lincoln-red-imps-fc-midtjylland",
+       "t": "Lincoln Red Imps – FC Midtjylland"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-kups-cska-sofia",
+       "t": "KuPS – CSKA Sofia"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-sk-brann-sc-braga",
+       "t": "SK Brann – SC Braga"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-riga-fc-atalanta",
+       "t": "Riga FC – Atalanta"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-fc-iberia-1999-crvena-zvezda",
+       "t": "FC Iberia 1999 – Crvena Zvezda"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-brighton-as-monaco",
+       "t": "Brighton – AS Monaco"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-fc-thun-gent",
+       "t": "FC Thun – Gent"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-hearts-borac-banja-luka",
+       "t": "Hearts – Borac Banja Luka"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-sint-truiden-vv-ajax",
+       "t": "Sint-Truiden VV – Ajax"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-hajduk-split-nordsjaelland",
+       "t": "Hajduk Split – Nordsjælland"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-agf-aarhus-twente",
+       "t": "AGF Aarhus – Twente"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-mjallby-aif-pafos-fc",
+       "t": "Mjällby AIF – Pafos FC"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-klubi-sportiv-egnatia-kauno-zalgiris",
+       "t": "Klubi Sportiv Egnatia – Kauno Žalgiris"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-04T17:07:49+01:00",
     "nuevos": 0,
@@ -28839,46 +29042,6 @@
       {
        "id": "2627-5-16-cd-coria-ud-logrones",
        "t": "CD Coria – UD Logroñés (1ª RFEF)"
-      }
-     ]
-    }
-   },
-   {
-    "hora": "2026-12-02T19:14:01+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 4,
-    "resultados": 0,
-    "tablas": [
-     "Primera"
-    ],
-    "detalle": [
-     "Nuevo partido: Real Oviedo – Real Sociedad B",
-     "Canal confirmado: Córdoba CF – UD Las Palmas",
-     "Canal confirmado: Mirandés – CD Extremadura"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-2-17-cor-lpa",
-       "t": "Córdoba CF – UD Las Palmas"
-      },
-      {
-       "id": "2627-2-18-ovi-rsb",
-       "t": "Real Oviedo – Real Sociedad B"
-      },
-      {
-       "id": "2627-5-15-mirandes-cd-extremadura",
-       "t": "Mirandés – CD Extremadura · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-2-18-ovi-rsb",
-       "t": "Real Oviedo – Real Sociedad B (Segunda)"
       }
      ]
     }
