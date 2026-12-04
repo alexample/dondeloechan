@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T18:07:52+01:00",
+ "actualizado": "2026-12-04T18:55:31+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -25028,7 +25028,7 @@
    "canales": [
     "mlc3"
    ],
-   "provisional": true,
+   "provisional": false,
    "visitanteAbbr": "COM"
   },
   {
@@ -25043,7 +25043,7 @@
    "canales": [
     "mlc5"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "SLO",
    "visitanteAbbr": "SHA"
   },
@@ -27417,17 +27417,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -27437,6 +27426,17 @@
        15,
        20,
        "Real Madrid Castilla"
+      ],
+      [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
       ],
       [
        "ue-sant-andreu",
@@ -27461,17 +27461,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -27492,6 +27481,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -27955,9 +27955,43 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-04T18:07:52+01:00",
-  "cambio": "2026-12-04T18:07:52+01:00",
+  "comprobado": "2026-12-04T18:55:31+01:00",
+  "cambio": "2026-12-04T18:55:31+01:00",
   "historial": [
+   {
+    "hora": "2026-12-04T18:55:31+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Canal confirmado: Real Betis – Como",
+     "Canal confirmado: Slovan Bratislava – Shakhtar Donetsk"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-bet-como",
+       "t": "Real Betis – Como · confirmado"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-slovan-bratislava-shakhtar-donetsk",
+       "t": "Slovan Bratislava – Shakhtar Donetsk · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-04T18:07:52+01:00",
     "nuevos": 0,
@@ -28949,99 +28983,6 @@
       {
        "id": "2627-5-16-real-madrid-castilla-real-zaragoza",
        "t": "Real Madrid Castilla – Real Zaragoza (1ª RFEF)"
-      }
-     ]
-    }
-   },
-   {
-    "hora": "2026-12-02T20:13:50+01:00",
-    "nuevos": 8,
-    "horas": 0,
-    "canales": 8,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: CD Lugo – Cultural Leonesa",
-     "Nuevo partido: Mirandés – Deportivo Fabril",
-     "Nuevo partido: Zamora – Barakaldo CF",
-     "Nuevo partido: Algeciras CF – CD Teruel",
-     "Nuevo partido: Real Unión – Pontevedra",
-     "Nuevo partido: Unionistas de Salamanca – Ponferradina",
-     "Nuevo partido: Águilas FC – Villarreal B",
-     "Nuevo partido: CD Coria – UD Logroñés"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-16-cd-lugo-cultural-leonesa",
-       "t": "CD Lugo – Cultural Leonesa"
-      },
-      {
-       "id": "2627-5-16-mirandes-deportivo-fabril",
-       "t": "Mirandés – Deportivo Fabril"
-      },
-      {
-       "id": "2627-5-16-zamora-barakaldo-cf",
-       "t": "Zamora – Barakaldo CF"
-      },
-      {
-       "id": "2627-5-16-algeciras-cf-cd-teruel",
-       "t": "Algeciras CF – CD Teruel"
-      },
-      {
-       "id": "2627-5-16-real-union-pontevedra",
-       "t": "Real Unión – Pontevedra"
-      },
-      {
-       "id": "2627-5-16-unionistas-de-salamanca-ponferradina",
-       "t": "Unionistas de Salamanca – Ponferradina"
-      },
-      {
-       "id": "2627-5-16-aguilas-fc-villarreal-b",
-       "t": "Águilas FC – Villarreal B"
-      },
-      {
-       "id": "2627-5-16-cd-coria-ud-logrones",
-       "t": "CD Coria – UD Logroñés"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-16-cd-lugo-cultural-leonesa",
-       "t": "CD Lugo – Cultural Leonesa (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-mirandes-deportivo-fabril",
-       "t": "Mirandés – Deportivo Fabril (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-zamora-barakaldo-cf",
-       "t": "Zamora – Barakaldo CF (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-algeciras-cf-cd-teruel",
-       "t": "Algeciras CF – CD Teruel (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-real-union-pontevedra",
-       "t": "Real Unión – Pontevedra (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-unionistas-de-salamanca-ponferradina",
-       "t": "Unionistas de Salamanca – Ponferradina (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-aguilas-fc-villarreal-b",
-       "t": "Águilas FC – Villarreal B (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-cd-coria-ud-logrones",
-       "t": "CD Coria – UD Logroñés (1ª RFEF)"
       }
      ]
     }
