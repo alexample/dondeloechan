@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T13:07:51+01:00",
+ "actualizado": "2026-12-05T14:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -26426,6 +26426,16 @@
      22
     ],
     [
+     "rac",
+     15,
+     6,
+     3,
+     6,
+     23,
+     33,
+     21
+    ],
+    [
      "ala",
      15,
      5,
@@ -26433,16 +26443,6 @@
      5,
      22,
      21,
-     20
-    ],
-    [
-     "rac",
-     14,
-     6,
-     2,
-     6,
-     23,
-     33,
      20
     ],
     [
@@ -26476,6 +26476,16 @@
      17
     ],
     [
+     "dep",
+     15,
+     3,
+     7,
+     5,
+     17,
+     22,
+     16
+    ],
+    [
      "osa",
      14,
      4,
@@ -26484,16 +26494,6 @@
      14,
      24,
      16
-    ],
-    [
-     "dep",
-     14,
-     3,
-     6,
-     5,
-     17,
-     22,
-     15
     ],
     [
      "ray",
@@ -26568,7 +26568,7 @@
    ]
   },
   "2": {
-   "tras": "Jornada 16",
+   "tras": "Jornada 17",
    "filas": [
     [
      "alm",
@@ -26711,6 +26711,16 @@
      20
     ],
     [
+     "leg",
+     17,
+     5,
+     5,
+     7,
+     17,
+     25,
+     20
+    ],
+    [
      "ten",
      15,
      4,
@@ -26718,16 +26728,6 @@
      4,
      17,
      21,
-     19
-    ],
-    [
-     "leg",
-     16,
-     5,
-     4,
-     7,
-     17,
-     25,
      19
     ],
     [
@@ -26762,13 +26762,13 @@
     ],
     [
      "rsb",
-     16,
+     17,
      3,
-     4,
+     5,
      9,
      18,
      30,
-     13
+     14
     ],
     [
      "and",
@@ -27421,7 +27421,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 14",
+     "tras": "Jornada 15",
      "filas": [
       [
        "real-zaragoza",
@@ -27512,17 +27512,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -27532,6 +27521,17 @@
        15,
        20,
        "Real Madrid Castilla"
+      ],
+      [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
       ],
       [
        "ue-sant-andreu",
@@ -27556,17 +27556,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -27587,6 +27576,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -28050,9 +28050,34 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-05T13:07:51+01:00",
-  "cambio": "2026-12-05T13:07:51+01:00",
+  "comprobado": "2026-12-05T14:07:47+01:00",
+  "cambio": "2026-12-05T14:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-05T14:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-05T13:07:51+01:00",
     "nuevos": 0,
@@ -28797,29 +28822,6 @@
       {
        "id": "2627-6-fase-liga-j5-klubi-sportiv-egnatia-kauno-zalgiris",
        "t": "Klubi Sportiv Egnatia – Kauno Žalgiris"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-04T17:07:49+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
       }
      ],
      "horas": [],
