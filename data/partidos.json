@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T18:07:47+01:00",
+ "actualizado": "2026-12-05T18:56:49+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24321,7 +24321,41 @@
     "mliga",
     "mliga3"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    2,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "24'",
+     "seg": 1407,
+     "j": "Jorge de Frutos",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "57'",
+     "seg": 3377,
+     "j": "Álvaro García",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "79'",
+     "seg": 4694,
+     "j": "Etta Eyong",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-17-sab-eib",
@@ -24347,7 +24381,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    0,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-15-barakaldo-cf-bilbao-athletic",
@@ -24366,7 +24405,12 @@
    "localAbbr": "BAR",
    "visitanteAbbr": "BIL",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    1,
+    3
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-15-cd-teruel-juventud-torremolinos",
@@ -24385,7 +24429,12 @@
    "localAbbr": "TER",
    "visitanteAbbr": "TOR",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-1-15-vil-rso",
@@ -25406,7 +25455,7 @@
     "mlc3",
     "mdisp"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "IBE",
    "visitanteAbbr": "CRV"
   },
@@ -25423,7 +25472,7 @@
     "mlc3",
     "mlc12"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "FRE",
    "visitanteAbbr": "PAN"
   },
@@ -25440,7 +25489,7 @@
     "mlc2",
     "mlc3"
    ],
-   "provisional": true,
+   "provisional": false,
    "visitanteAbbr": "INT"
   },
   {
@@ -25456,7 +25505,7 @@
     "mlc3",
     "mlc11"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "KOB",
    "visitanteAbbr": "LUG"
   },
@@ -25473,7 +25522,7 @@
     "mlc3",
     "mdisp"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "KUP",
    "visitanteAbbr": "CSK"
   },
@@ -25490,7 +25539,7 @@
     "mlc3",
     "mdisp"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "LIN",
    "visitanteAbbr": "MID"
   },
@@ -25507,7 +25556,7 @@
     "mlc3",
     "mdisp"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "RIG",
    "visitanteAbbr": "ATA"
   },
@@ -25524,7 +25573,7 @@
     "mlc3",
     "mdisp"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "BRA",
    "visitanteAbbr": "BRA"
   },
@@ -25541,7 +25590,7 @@
     "mlc3",
     "mdisp"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "TRA",
    "visitanteAbbr": "FKB"
   },
@@ -26442,7 +26491,7 @@
  ],
  "clasificacion": {
   "1": {
-   "tras": "Jornada 15",
+   "tras": "Jornada 16",
    "filas": [
     [
      "bar",
@@ -26485,6 +26534,16 @@
      27
     ],
     [
+     "rso",
+     16,
+     7,
+     2,
+     7,
+     25,
+     31,
+     23
+    ],
+    [
      "sev",
      14,
      6,
@@ -26492,16 +26551,6 @@
      4,
      22,
      22,
-     22
-    ],
-    [
-     "rso",
-     15,
-     7,
-     1,
-     7,
-     25,
-     31,
      22
     ],
     [
@@ -26536,13 +26585,13 @@
     ],
     [
      "vil",
-     14,
+     15,
      5,
-     3,
+     4,
      6,
      21,
      19,
-     18
+     19
     ],
     [
      "dep",
@@ -26761,12 +26810,12 @@
     ],
     [
      "ovi",
-     16,
+     17,
      6,
      4,
-     6,
+     7,
      22,
-     23,
+     24,
      22
     ],
     [
@@ -26851,13 +26900,13 @@
     ],
     [
      "and",
-     15,
-     3,
+     16,
+     4,
      2,
      10,
-     20,
+     21,
      31,
-     11
+     14
     ],
     [
      "ceu",
@@ -27275,7 +27324,7 @@
   "5": {
    "grupos": {
     "Grupo 1": {
-     "tras": "Jornada 14",
+     "tras": "Jornada 15",
      "filas": [
       [
        "cd-lugo",
@@ -27300,6 +27349,17 @@
        "UD Logroñés"
       ],
       [
+       "bilbao-athletic",
+       15,
+       7,
+       4,
+       4,
+       22,
+       16,
+       25,
+       "Bilbao Athletic"
+      ],
+      [
        "mirandes",
        14,
        7,
@@ -27309,17 +27369,6 @@
        14,
        23,
        "Mirandés"
-      ],
-      [
-       "bilbao-athletic",
-       14,
-       6,
-       4,
-       4,
-       19,
-       15,
-       22,
-       "Bilbao Athletic"
       ],
       [
        "racing-ferrol",
@@ -27355,17 +27404,6 @@
        "Mérida"
       ],
       [
-       "barakaldo-cf",
-       14,
-       5,
-       6,
-       3,
-       14,
-       12,
-       21,
-       "Barakaldo CF"
-      ],
-      [
        "ponferradina",
        14,
        5,
@@ -27375,6 +27413,17 @@
        11,
        21,
        "Ponferradina"
+      ],
+      [
+       "barakaldo-cf",
+       15,
+       5,
+       6,
+       4,
+       15,
+       15,
+       21,
+       "Barakaldo CF"
       ],
       [
        "pontevedra",
@@ -27500,7 +27549,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 14",
+     "tras": "Jornada 15",
      "filas": [
       [
        "real-zaragoza",
@@ -27591,17 +27640,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -27611,6 +27649,17 @@
        15,
        20,
        "Real Madrid Castilla"
+      ],
+      [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
       ],
       [
        "ue-sant-andreu",
@@ -27635,17 +27684,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -27666,6 +27704,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -27690,13 +27739,24 @@
        "Águilas FC"
       ],
       [
-       "juventud-torremolinos",
-       14,
+       "cd-teruel",
+       15,
        2,
        5,
-       7,
+       8,
+       6,
+       20,
+       11,
+       "CD Teruel"
+      ],
+      [
+       "juventud-torremolinos",
        15,
-       26,
+       2,
+       5,
+       8,
+       15,
+       27,
        11,
        "Juventud Torremolinos"
       ],
@@ -27710,17 +27770,6 @@
        18,
        8,
        "Rayo Majadahonda"
-      ],
-      [
-       "cd-teruel",
-       14,
-       1,
-       5,
-       8,
-       5,
-       20,
-       8,
-       "CD Teruel"
       ]
      ]
     }
@@ -28129,9 +28178,101 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-05T18:07:47+01:00",
-  "cambio": "2026-12-05T18:07:47+01:00",
+  "comprobado": "2026-12-05T18:56:49+01:00",
+  "cambio": "2026-12-05T18:56:49+01:00",
   "historial": [
+   {
+    "hora": "2026-12-05T18:56:49+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 11,
+    "resultados": 4,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Rayo Vallecano 2-1 Levante UD",
+     "Resultado: CE Sabadell 0-0 SD Eibar",
+     "Canal confirmado: Getafe CF – Inter Club d'Escaldes",
+     "Canal confirmado: Freiburg – Panathinaikos",
+     "Canal confirmado: Trabzonspor – FKB Jablonec",
+     "Canal confirmado: København – Lugano",
+     "Canal confirmado: Lincoln Red Imps – FC Midtjylland",
+     "Canal confirmado: KuPS – CSKA Sofia",
+     "Canal confirmado: SK Brann – SC Braga",
+     "Canal confirmado: Riga FC – Atalanta",
+     "Canal confirmado: FC Iberia 1999 – Crvena Zvezda",
+     "Resultado: Barakaldo CF 1-3 Bilbao Athletic",
+     "Resultado: CD Teruel 1-0 Juventud Torremolinos"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-15-ray-lev",
+       "t": "Rayo Vallecano 2-1 Levante UD"
+      },
+      {
+       "id": "2627-2-17-sab-eib",
+       "t": "CE Sabadell 0-0 SD Eibar"
+      },
+      {
+       "id": "2627-5-15-barakaldo-cf-bilbao-athletic",
+       "t": "Barakaldo CF 1-3 Bilbao Athletic"
+      },
+      {
+       "id": "2627-5-15-cd-teruel-juventud-torremolinos",
+       "t": "CD Teruel 1-0 Juventud Torremolinos"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-get-inter-club-d-escaldes",
+       "t": "Getafe CF – Inter Club d'Escaldes · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-freiburg-panathinaikos",
+       "t": "Freiburg – Panathinaikos · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-trabzonspor-fkb-jablonec",
+       "t": "Trabzonspor – FKB Jablonec · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-kobenhavn-lugano",
+       "t": "København – Lugano · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-lincoln-red-imps-fc-midtjylland",
+       "t": "Lincoln Red Imps – FC Midtjylland · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-kups-cska-sofia",
+       "t": "KuPS – CSKA Sofia · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-sk-brann-sc-braga",
+       "t": "SK Brann – SC Braga · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-riga-fc-atalanta",
+       "t": "Riga FC – Atalanta · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-fc-iberia-1999-crvena-zvezda",
+       "t": "FC Iberia 1999 – Crvena Zvezda · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-05T18:07:47+01:00",
     "nuevos": 0,
@@ -28699,92 +28840,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-04T21:07:50+01:00",
-    "nuevos": 2,
-    "horas": 0,
-    "canales": 13,
-    "resultados": 0,
-    "tablas": [
-     "Primera"
-    ],
-    "detalle": [
-     "Nuevo partido: RCD Espanyol – RC Celta",
-     "Nuevo partido: CD Eldense – FC Andorra",
-     "Canal confirmado: Arsenal – Real Madrid",
-     "Canal confirmado: Liverpool – Porto",
-     "Canal confirmado: PSV – Atlético de Madrid",
-     "Canal confirmado: Borussia Dortmund – Inter",
-     "Canal confirmado: Stuttgart – Lille",
-     "Canal confirmado: RC Lens – Bodø/Glimt",
-     "Canal confirmado: LASK – Fenerbahçe"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      },
-      {
-       "id": "2627-1-16-esp-cel",
-       "t": "RCD Espanyol – RC Celta"
-      },
-      {
-       "id": "2627-2-18-eld-and",
-       "t": "CD Eldense – FC Andorra"
-      },
-      {
-       "id": "2627-2-13-cas-eib",
-       "t": "CD Castellón – SD Eibar"
-      },
-      {
-       "id": "2627-2-13-and-mll",
-       "t": "FC Andorra – RCD Mallorca"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-arsenal-rma",
-       "t": "Arsenal – Real Madrid · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-liverpool-porto",
-       "t": "Liverpool – Porto · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-psv-atm",
-       "t": "PSV – Atlético de Madrid · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-borussia-dortmund-inter",
-       "t": "Borussia Dortmund – Inter · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-stuttgart-lille",
-       "t": "Stuttgart – Lille · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-rc-lens-bod-glimt",
-       "t": "RC Lens – Bodø/Glimt · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-lask-fenerbahce",
-       "t": "LASK – Fenerbahçe · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-16-esp-cel",
-       "t": "RCD Espanyol – RC Celta (Primera)"
-      },
-      {
-       "id": "2627-2-18-eld-and",
-       "t": "CD Eldense – FC Andorra (Segunda)"
-      }
-     ]
     }
    }
   ]
