@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T07:07:46+01:00",
+ "actualizado": "2026-12-05T08:07:40+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -27421,7 +27421,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 14",
+     "tras": "Jornada 15",
      "filas": [
       [
        "real-zaragoza",
@@ -27512,17 +27512,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -27532,6 +27521,17 @@
        15,
        20,
        "Real Madrid Castilla"
+      ],
+      [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
       ],
       [
        "ue-sant-andreu",
@@ -27556,17 +27556,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -27587,6 +27576,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -28050,9 +28050,32 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-05T07:07:46+01:00",
-  "cambio": "2026-12-05T07:07:46+01:00",
+  "comprobado": "2026-12-05T08:07:40+01:00",
+  "cambio": "2026-12-05T08:07:40+01:00",
   "historial": [
+   {
+    "hora": "2026-12-05T08:07:40+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-05T07:07:46+01:00",
     "nuevos": 0,
@@ -28801,289 +28824,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-04T10:07:43+01:00",
-    "nuevos": 22,
-    "horas": 0,
-    "canales": 32,
-    "resultados": 6,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Elche CF – Sevilla FC",
-     "Nuevo partido: Levante UD – Deportivo Alavés",
-     "Nuevo partido: Villarreal CF – Rayo Vallecano",
-     "Nuevo partido: Málaga CF – FC Barcelona",
-     "Nuevo partido: Real Betis – Real Racing Club",
-     "Nuevo partido: Atlético de Madrid – Valencia CF",
-     "Nuevo partido: RC Deportivo – Athletic Club",
-     "Nuevo partido: Real Sociedad – Getafe CF",
-     "Nuevo partido: Real Madrid – CA Osasuna",
-     "Nuevo partido: SD Eibar – Real Sporting",
-     "Canal confirmado: Villarreal CF – Sabah",
-     "Canal confirmado: Viking – Feyenoord",
-     "Canal confirmado: Napoli – Club Brugge",
-     "Canal confirmado: FC Barcelona – Manchester City",
-     "Canal confirmado: Roma – Sporting CP",
-     "Canal confirmado: Manchester United – RB Leipzig",
-     "Canal confirmado: Aston Villa – PSG",
-     "Canal confirmado: Bayern Múnich – Slavia Praga",
-     "Canal confirmado: AEK Atenas – Galatasaray",
-     "Resultado: SD Amorebieta 0-3 CA Osasuna",
-     "Resultado: Real Zaragoza 5-0 Burgos CF",
-     "Resultado: Real Ávila 1-0 Getafe CF",
-     "Resultado: CD Atlético Paso 1-8 Sevilla FC",
-     "Resultado: Rayo Majadahonda 1-1 RCD Mallorca",
-     "Resultado: Arosa SC 1-0 RC Celta"
-    ],
-    "avisos": 11,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-3-segunda-ronda-sd-amorebieta-osa",
-       "t": "SD Amorebieta 0-3 CA Osasuna"
-      },
-      {
-       "id": "2627-3-segunda-ronda-real-zaragoza-bur",
-       "t": "Real Zaragoza 5-0 Burgos CF"
-      },
-      {
-       "id": "2627-3-segunda-ronda-real-avila-get",
-       "t": "Real Ávila 1-0 Getafe CF"
-      },
-      {
-       "id": "2627-3-segunda-ronda-cd-atletico-paso-sev",
-       "t": "CD Atlético Paso 1-8 Sevilla FC"
-      },
-      {
-       "id": "2627-3-segunda-ronda-rayo-majadahonda-mll",
-       "t": "Rayo Majadahonda 1-1 RCD Mallorca"
-      },
-      {
-       "id": "2627-3-segunda-ronda-arosa-sc-cel",
-       "t": "Arosa SC 1-0 RC Celta"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-16-elc-sev",
-       "t": "Elche CF – Sevilla FC"
-      },
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      },
-      {
-       "id": "2627-1-16-vil-ray",
-       "t": "Villarreal CF – Rayo Vallecano"
-      },
-      {
-       "id": "2627-1-16-mal-bar",
-       "t": "Málaga CF – FC Barcelona"
-      },
-      {
-       "id": "2627-1-16-bet-rac",
-       "t": "Real Betis – Real Racing Club"
-      },
-      {
-       "id": "2627-1-16-atm-val",
-       "t": "Atlético de Madrid – Valencia CF"
-      },
-      {
-       "id": "2627-1-16-dep-ath",
-       "t": "RC Deportivo – Athletic Club"
-      },
-      {
-       "id": "2627-1-16-rso-get",
-       "t": "Real Sociedad – Getafe CF"
-      },
-      {
-       "id": "2627-1-16-rma-osa",
-       "t": "Real Madrid – CA Osasuna"
-      },
-      {
-       "id": "2627-2-18-eib-spo",
-       "t": "SD Eibar – Real Sporting"
-      },
-      {
-       "id": "2627-2-18-gra-gir",
-       "t": "Granada CF – Girona FC"
-      },
-      {
-       "id": "2627-2-18-cor-cas",
-       "t": "Córdoba CF – CD Castellón"
-      },
-      {
-       "id": "2627-2-18-mll-bur",
-       "t": "RCD Mallorca – Burgos CF"
-      },
-      {
-       "id": "2627-2-18-vll-ten",
-       "t": "Real Valladolid – CD Tenerife"
-      },
-      {
-       "id": "2627-5-16-bilbao-athletic-ud-ourense",
-       "t": "Bilbao Athletic – UD Ourense"
-      },
-      {
-       "id": "2627-5-16-racing-ferrol-cp-cacereno",
-       "t": "Racing Ferrol – CP Cacereño"
-      },
-      {
-       "id": "2627-5-16-real-murcia-real-jaen",
-       "t": "Real Murcia – Real Jaén"
-      },
-      {
-       "id": "2627-5-16-gimnastic-de-tarragona-antequera",
-       "t": "Gimnàstic de Tarragona – Antequera"
-      },
-      {
-       "id": "2627-5-16-cd-extremadura-arenas-club",
-       "t": "CD Extremadura – Arenas Club"
-      },
-      {
-       "id": "2627-5-16-real-aviles-industrial-merida",
-       "t": "Real Avilés Industrial – Mérida"
-      },
-      {
-       "id": "2627-5-16-juventud-torremolinos-ce-europa",
-       "t": "Juventud Torremolinos – CE Europa"
-      },
-      {
-       "id": "2627-5-16-hercules-ud-ibiza",
-       "t": "Hércules – UD Ibiza"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-vil-sabah",
-       "t": "Villarreal CF – Sabah · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-viking-feyenoord",
-       "t": "Viking – Feyenoord · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-napoli-club-brugge",
-       "t": "Napoli – Club Brugge · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-bar-manchester-city",
-       "t": "FC Barcelona – Manchester City · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-roma-sporting-cp",
-       "t": "Roma – Sporting CP · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-manchester-united-rb-leipzig",
-       "t": "Manchester United – RB Leipzig · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-aston-villa-psg",
-       "t": "Aston Villa – PSG · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-bayern-munich-slavia-praga",
-       "t": "Bayern Múnich – Slavia Praga · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-aek-atenas-galatasaray",
-       "t": "AEK Atenas – Galatasaray · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-16-elc-sev",
-       "t": "Elche CF – Sevilla FC (Primera)"
-      },
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés (Primera)"
-      },
-      {
-       "id": "2627-1-16-vil-ray",
-       "t": "Villarreal CF – Rayo Vallecano (Primera)"
-      },
-      {
-       "id": "2627-1-16-mal-bar",
-       "t": "Málaga CF – FC Barcelona (Primera)"
-      },
-      {
-       "id": "2627-1-16-bet-rac",
-       "t": "Real Betis – Real Racing Club (Primera)"
-      },
-      {
-       "id": "2627-1-16-atm-val",
-       "t": "Atlético de Madrid – Valencia CF (Primera)"
-      },
-      {
-       "id": "2627-1-16-dep-ath",
-       "t": "RC Deportivo – Athletic Club (Primera)"
-      },
-      {
-       "id": "2627-1-16-rso-get",
-       "t": "Real Sociedad – Getafe CF (Primera)"
-      },
-      {
-       "id": "2627-1-16-rma-osa",
-       "t": "Real Madrid – CA Osasuna (Primera)"
-      },
-      {
-       "id": "2627-2-18-eib-spo",
-       "t": "SD Eibar – Real Sporting (Segunda)"
-      },
-      {
-       "id": "2627-2-18-gra-gir",
-       "t": "Granada CF – Girona FC (Segunda)"
-      },
-      {
-       "id": "2627-2-18-cor-cas",
-       "t": "Córdoba CF – CD Castellón (Segunda)"
-      },
-      {
-       "id": "2627-2-18-mll-bur",
-       "t": "RCD Mallorca – Burgos CF (Segunda)"
-      },
-      {
-       "id": "2627-2-18-vll-ten",
-       "t": "Real Valladolid – CD Tenerife (Segunda)"
-      },
-      {
-       "id": "2627-5-16-bilbao-athletic-ud-ourense",
-       "t": "Bilbao Athletic – UD Ourense (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-racing-ferrol-cp-cacereno",
-       "t": "Racing Ferrol – CP Cacereño (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-real-murcia-real-jaen",
-       "t": "Real Murcia – Real Jaén (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-gimnastic-de-tarragona-antequera",
-       "t": "Gimnàstic de Tarragona – Antequera (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-cd-extremadura-arenas-club",
-       "t": "CD Extremadura – Arenas Club (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-real-aviles-industrial-merida",
-       "t": "Real Avilés Industrial – Mérida (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-juventud-torremolinos-ce-europa",
-       "t": "Juventud Torremolinos – CE Europa (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-16-hercules-ud-ibiza",
-       "t": "Hércules – UD Ibiza (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
