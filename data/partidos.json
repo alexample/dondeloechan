@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T22:07:42+01:00",
+ "actualizado": "2026-12-05T23:07:45+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24591,7 +24591,54 @@
     "mplus7",
     "orange1"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "42'",
+     "seg": 2471,
+     "j": "Gavi",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "57'",
+     "seg": 3405,
+     "j": "Anthony Gordon",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "68'",
+     "seg": 4046,
+     "j": "Raphinha",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "81'",
+     "seg": 4851,
+     "j": "Raphinha",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "89'",
+     "seg": 5309,
+     "j": "Williot Swedberg",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-17-ten-eld",
@@ -24606,7 +24653,41 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "5'",
+     "seg": 275,
+     "j": "Enric Gallego",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "17'",
+     "seg": 964,
+     "j": "Roberto López",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "89'",
+     "seg": 5340,
+     "j": "Enric Gallego",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-cartagena-hercules",
@@ -26648,8 +26729,8 @@
      15,
      0,
      1,
-     59,
-     17,
+     62,
+     18,
      45
     ],
     [
@@ -26788,8 +26869,8 @@
      2,
      7,
      6,
-     12,
-     15,
+     13,
+     18,
      13
     ],
     [
@@ -28327,9 +28408,39 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-05T22:07:42+01:00",
-  "cambio": "2026-12-05T22:07:42+01:00",
+  "comprobado": "2026-12-05T23:07:45+01:00",
+  "cambio": "2026-12-05T23:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-05T23:07:45+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 1,
+    "tablas": [
+     "Primera"
+    ],
+    "detalle": [
+     "Resultado: CD Tenerife 1-1 CD Eldense"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-2-17-ten-eld",
+       "t": "CD Tenerife 1-1 CD Eldense"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-05T22:07:42+01:00",
     "nuevos": 0,
@@ -29045,41 +29156,6 @@
     "avisos": 23,
     "items": {
      "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-05T01:56:02+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 2,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Real Jaén 0-2 Valencia CF",
-     "Resultado: CD Coria 0-2 Málaga CF"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-3-segunda-ronda-real-jaen-val",
-       "t": "Real Jaén 0-2 Valencia CF"
-      },
-      {
-       "id": "2627-3-segunda-ronda-cd-coria-mal",
-       "t": "CD Coria 0-2 Málaga CF"
-      }
-     ],
      "canales": [
       {
        "id": "2627-1-16-lev-ala",
