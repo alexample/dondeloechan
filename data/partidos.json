@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T21:07:49+01:00",
+ "actualizado": "2026-12-05T22:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24571,7 +24571,6 @@
    "localAbbr": "SAN",
    "visitanteAbbr": "ALG",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     4,
     1
@@ -26646,12 +26645,12 @@
     [
      "bar",
      16,
-     14,
+     15,
+     0,
      1,
-     1,
-     58,
+     59,
      17,
-     43
+     45
     ],
     [
      "rma",
@@ -26787,11 +26786,11 @@
      "cel",
      15,
      2,
-     8,
-     5,
+     7,
+     6,
      12,
-     14,
-     14
+     15,
+     13
     ],
     [
      "val",
@@ -26984,8 +26983,8 @@
      6,
      3,
      8,
-     18,
-     23,
+     19,
+     24,
      21
     ],
     [
@@ -26994,8 +26993,8 @@
      4,
      8,
      4,
-     17,
-     21,
+     18,
+     22,
      20
     ],
     [
@@ -28328,9 +28327,33 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-05T21:07:49+01:00",
-  "cambio": "2026-12-05T21:07:49+01:00",
+  "comprobado": "2026-12-05T22:07:42+01:00",
+  "cambio": "2026-12-05T22:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-05T22:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Segunda"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-05T21:07:49+01:00",
     "nuevos": 3,
@@ -29057,27 +29080,6 @@
        "t": "CD Coria 0-2 Málaga CF"
       }
      ],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-05T01:07:52+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
      "canales": [
       {
        "id": "2627-1-16-lev-ala",
