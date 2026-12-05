@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T14:07:47+01:00",
+ "actualizado": "2026-12-05T15:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -26426,16 +26426,6 @@
      22
     ],
     [
-     "rac",
-     15,
-     6,
-     3,
-     6,
-     23,
-     33,
-     21
-    ],
-    [
      "ala",
      15,
      5,
@@ -26443,6 +26433,16 @@
      5,
      22,
      21,
+     20
+    ],
+    [
+     "rac",
+     15,
+     6,
+     2,
+     7,
+     24,
+     35,
      20
     ],
     [
@@ -26466,6 +26466,16 @@
      18
     ],
     [
+     "dep",
+     15,
+     4,
+     6,
+     5,
+     19,
+     23,
+     18
+    ],
+    [
      "esp",
      15,
      4,
@@ -26474,16 +26484,6 @@
      16,
      16,
      17
-    ],
-    [
-     "dep",
-     15,
-     3,
-     7,
-     5,
-     17,
-     22,
-     16
     ],
     [
      "osa",
@@ -26711,16 +26711,6 @@
      20
     ],
     [
-     "leg",
-     17,
-     5,
-     5,
-     7,
-     17,
-     25,
-     20
-    ],
-    [
      "ten",
      15,
      4,
@@ -26731,6 +26721,16 @@
      19
     ],
     [
+     "leg",
+     17,
+     5,
+     4,
+     8,
+     17,
+     27,
+     19
+    ],
+    [
      "alb",
      16,
      5,
@@ -26738,6 +26738,16 @@
      10,
      18,
      25,
+     16
+    ],
+    [
+     "rsb",
+     17,
+     4,
+     4,
+     9,
+     20,
+     30,
      16
     ],
     [
@@ -26758,16 +26768,6 @@
      8,
      21,
      22,
-     14
-    ],
-    [
-     "rsb",
-     17,
-     3,
-     5,
-     9,
-     18,
-     30,
      14
     ],
     [
@@ -27421,7 +27421,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 15",
+     "tras": "Jornada 14",
      "filas": [
       [
        "real-zaragoza",
@@ -27512,17 +27512,6 @@
        "Hércules"
       ],
       [
-       "real-madrid-castilla",
-       14,
-       5,
-       5,
-       4,
-       16,
-       15,
-       20,
-       "Real Madrid Castilla"
-      ],
-      [
        "antequera",
        14,
        5,
@@ -27532,6 +27521,17 @@
        18,
        20,
        "Antequera"
+      ],
+      [
+       "real-madrid-castilla",
+       14,
+       5,
+       5,
+       4,
+       16,
+       15,
+       20,
+       "Real Madrid Castilla"
       ],
       [
        "ue-sant-andreu",
@@ -27556,6 +27556,17 @@
        "SD Huesca"
       ],
       [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
+      ],
+      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -27576,17 +27587,6 @@
        21,
        17,
        "Algeciras CF"
-      ],
-      [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -28050,9 +28050,34 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-05T14:07:47+01:00",
-  "cambio": "2026-12-05T14:07:47+01:00",
+  "comprobado": "2026-12-05T15:07:47+01:00",
+  "cambio": "2026-12-05T15:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-05T15:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-05T14:07:47+01:00",
     "nuevos": 0,
@@ -28667,161 +28692,6 @@
       {
        "id": "2627-4-fase-liga-j6-slovan-bratislava-shakhtar-donetsk",
        "t": "Slovan Bratislava – Shakhtar Donetsk · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-04T18:07:52+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 35,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-napoli-club-brugge",
-       "t": "Napoli – Club Brugge"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-roma-sporting-cp",
-       "t": "Roma – Sporting CP"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-manchester-united-rb-leipzig",
-       "t": "Manchester United – RB Leipzig"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-aston-villa-psg",
-       "t": "Aston Villa – PSG"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-bayern-munich-slavia-praga",
-       "t": "Bayern Múnich – Slavia Praga"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-aek-atenas-galatasaray",
-       "t": "AEK Atenas – Galatasaray"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-bet-como",
-       "t": "Real Betis – Como"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-slovan-bratislava-shakhtar-donetsk",
-       "t": "Slovan Bratislava – Shakhtar Donetsk"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-arsenal-rma",
-       "t": "Arsenal – Real Madrid"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-liverpool-porto",
-       "t": "Liverpool – Porto"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-psv-atm",
-       "t": "PSV – Atlético de Madrid"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-borussia-dortmund-inter",
-       "t": "Borussia Dortmund – Inter"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-stuttgart-lille",
-       "t": "Stuttgart – Lille"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-rc-lens-bod-glimt",
-       "t": "RC Lens – Bodø/Glimt"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-lask-fenerbahce",
-       "t": "LASK – Fenerbahçe"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-fc-kairat-fcu-craiova-1948",
-       "t": "FC Kairat – FCU Craiova 1948"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-get-inter-club-d-escaldes",
-       "t": "Getafe CF – Inter Club d'Escaldes"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-freiburg-panathinaikos",
-       "t": "Freiburg – Panathinaikos"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-trabzonspor-fkb-jablonec",
-       "t": "Trabzonspor – FKB Jablonec"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-kobenhavn-lugano",
-       "t": "København – Lugano"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-lincoln-red-imps-fc-midtjylland",
-       "t": "Lincoln Red Imps – FC Midtjylland"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-kups-cska-sofia",
-       "t": "KuPS – CSKA Sofia"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-sk-brann-sc-braga",
-       "t": "SK Brann – SC Braga"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-riga-fc-atalanta",
-       "t": "Riga FC – Atalanta"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-fc-iberia-1999-crvena-zvezda",
-       "t": "FC Iberia 1999 – Crvena Zvezda"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-brighton-as-monaco",
-       "t": "Brighton – AS Monaco"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-fc-thun-gent",
-       "t": "FC Thun – Gent"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-hearts-borac-banja-luka",
-       "t": "Hearts – Borac Banja Luka"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-sint-truiden-vv-ajax",
-       "t": "Sint-Truiden VV – Ajax"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-hajduk-split-nordsjaelland",
-       "t": "Hajduk Split – Nordsjælland"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-agf-aarhus-twente",
-       "t": "AGF Aarhus – Twente"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-mjallby-aif-pafos-fc",
-       "t": "Mjällby AIF – Pafos FC"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-klubi-sportiv-egnatia-kauno-zalgiris",
-       "t": "Klubi Sportiv Egnatia – Kauno Žalgiris"
       }
      ],
      "horas": [],
