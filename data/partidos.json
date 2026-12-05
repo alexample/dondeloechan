@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T20:07:48+01:00",
+ "actualizado": "2026-12-05T21:07:49+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24446,7 +24446,50 @@
    "canales": [
     "mliga2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    3,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "57'",
+     "seg": 3361,
+     "j": "Carlos Romero",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "67'",
+     "seg": 3974,
+     "j": "Georges Mikautadze",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "78'",
+     "seg": 4645,
+     "j": "Luka Sucic",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "89'",
+     "seg": 5287,
+     "j": "Ayoze Pérez",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-17-and-ovi",
@@ -24461,7 +24504,23 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "23'",
+     "seg": 1349,
+     "j": "Hugo López",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-cultural-leonesa-racing-ferrol",
@@ -24488,7 +24547,12 @@
    "provisional": false,
    "localAbbr": "CUL",
    "visitanteAbbr": "RFE",
-   "etiqueta": "Grupo 1"
+   "etiqueta": "Grupo 1",
+   "marcador": [
+    3,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-15-ue-sant-andreu-algeciras-cf",
@@ -24507,7 +24571,12 @@
    "localAbbr": "SAN",
    "visitanteAbbr": "ALG",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    4,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-1-15-bar-cel",
@@ -25605,7 +25674,7 @@
     "mlc3",
     "mdisp"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "AGF",
    "visitanteAbbr": "TWE"
   },
@@ -25622,7 +25691,7 @@
     "mlc3",
     "mlc10"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "BRI",
    "visitanteAbbr": "MON"
   },
@@ -25639,7 +25708,7 @@
     "mlc3",
     "mdisp"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "THU",
    "visitanteAbbr": "GEN"
   },
@@ -25656,7 +25725,7 @@
     "mlc3",
     "mlc13"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "HAJ",
    "visitanteAbbr": "NOR"
   },
@@ -25673,7 +25742,7 @@
     "mlc3",
     "mdisp"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "HEA",
    "visitanteAbbr": "BOR"
   },
@@ -25690,7 +25759,7 @@
     "mlc3",
     "mdisp"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "KLU",
    "visitanteAbbr": "KAU"
   },
@@ -25707,7 +25776,7 @@
     "mlc3",
     "mdisp"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "MJA",
    "visitanteAbbr": "PAF"
   },
@@ -25724,7 +25793,7 @@
     "mlc3",
     "mlc11"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "SIN",
    "visitanteAbbr": "AJA"
   },
@@ -26515,6 +26584,59 @@
    ],
    "provisional": true,
    "localAbbr": "ZAM"
+  },
+  {
+   "id": "2627-3-1-16-de-final-antequera-vil",
+   "liga": 3,
+   "jornada": "1/16 de Final",
+   "inicio": "2026-12-15T21:00:00+01:00",
+   "local": "Antequera",
+   "localId": "antequera",
+   "visitante": "Villarreal CF",
+   "visitanteId": "vil",
+   "canales": [
+    "mcopa"
+   ],
+   "provisional": true,
+   "localAbbr": "ANT"
+  },
+  {
+   "id": "2627-3-1-16-de-final-cartagena-sev",
+   "liga": 3,
+   "jornada": "1/16 de Final",
+   "inicio": "2026-12-15T21:00:00+01:00",
+   "local": "Cartagena",
+   "localId": "cartagena",
+   "visitante": "Sevilla FC",
+   "visitanteId": "sev",
+   "canales": [
+    "mcopa"
+   ],
+   "provisional": true,
+   "localAbbr": "CAR"
+  },
+  {
+   "id": "2627-3-1-16-de-final-real-zaragoza-bar",
+   "liga": 3,
+   "jornada": "1/16 de Final",
+   "inicio": "2026-12-15T21:00:00+01:00",
+   "local": "Real Zaragoza",
+   "localId": "real-zaragoza",
+   "visitante": "FC Barcelona",
+   "visitanteId": "bar",
+   "canales": [
+    "la1",
+    {
+     "name": "TV3",
+     "short": "TV3",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Cataluña y en su web."
+    },
+    "rtveplay"
+   ],
+   "provisional": true,
+   "localAbbr": "ZAR"
   }
  ],
  "clasificacion": {
@@ -26523,13 +26645,13 @@
    "filas": [
     [
      "bar",
-     15,
+     16,
      14,
-     0,
+     1,
      1,
      58,
      17,
-     42
+     43
     ],
     [
      "rma",
@@ -26578,7 +26700,7 @@
      1,
      8,
      26,
-     33,
+     34,
      22
     ],
     [
@@ -26587,7 +26709,7 @@
      6,
      3,
      6,
-     23,
+     24,
      20,
      21
     ],
@@ -26663,13 +26785,13 @@
     ],
     [
      "cel",
-     14,
+     15,
      2,
-     7,
+     8,
      5,
      12,
      14,
-     13
+     14
     ],
     [
      "val",
@@ -26858,23 +26980,23 @@
     ],
     [
      "eld",
-     16,
+     17,
      6,
-     2,
+     3,
      8,
      18,
      23,
-     20
+     21
     ],
     [
      "ten",
-     15,
+     16,
      4,
-     7,
+     8,
      4,
      17,
      21,
-     19
+     20
     ],
     [
      "leg",
@@ -27400,12 +27522,12 @@
       ],
       [
        "racing-ferrol",
-       14,
+       15,
        6,
        4,
-       4,
+       5,
        14,
-       12,
+       15,
        22,
        "Racing Ferrol"
       ],
@@ -27476,6 +27598,17 @@
        "CD Extremadura"
       ],
       [
+       "cultural-leonesa",
+       15,
+       5,
+       4,
+       6,
+       16,
+       13,
+       19,
+       "Cultural Leonesa"
+      ],
+      [
        "real-union",
        14,
        4,
@@ -27496,17 +27629,6 @@
        15,
        18,
        "CP Cacereño"
-      ],
-      [
-       "cultural-leonesa",
-       14,
-       4,
-       4,
-       6,
-       13,
-       13,
-       16,
-       "Cultural Leonesa"
       ],
       [
        "cd-coria",
@@ -27646,6 +27768,17 @@
        "Real Murcia"
       ],
       [
+       "ue-sant-andreu",
+       15,
+       6,
+       4,
+       5,
+       23,
+       17,
+       22,
+       "UE Sant Andreu"
+      ],
+      [
        "real-jaen",
        14,
        6,
@@ -27690,17 +27823,6 @@
        "Real Madrid Castilla"
       ],
       [
-       "ue-sant-andreu",
-       14,
-       5,
-       4,
-       5,
-       19,
-       16,
-       19,
-       "UE Sant Andreu"
-      ],
-      [
        "sd-huesca",
        14,
        4,
@@ -27735,12 +27857,12 @@
       ],
       [
        "algeciras-cf",
-       14,
+       15,
        5,
        2,
-       7,
-       18,
-       21,
+       8,
+       19,
+       25,
        17,
        "Algeciras CF"
       ],
@@ -28206,9 +28328,124 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-05T20:07:48+01:00",
-  "cambio": "2026-12-05T20:07:48+01:00",
+  "comprobado": "2026-12-05T21:07:49+01:00",
+  "cambio": "2026-12-05T21:07:49+01:00",
   "historial": [
+   {
+    "hora": "2026-12-05T21:07:49+01:00",
+    "nuevos": 3,
+    "horas": 0,
+    "canales": 13,
+    "resultados": 4,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Real Zaragoza – FC Barcelona",
+     "Nuevo partido: Cartagena – Sevilla FC",
+     "Nuevo partido: Antequera – Villarreal CF",
+     "Resultado: Villarreal CF 3-1 Real Sociedad",
+     "Resultado: FC Andorra 1-0 Real Oviedo",
+     "Canal confirmado: Brighton – AS Monaco",
+     "Canal confirmado: FC Thun – Gent",
+     "Canal confirmado: Hearts – Borac Banja Luka",
+     "Canal confirmado: Sint-Truiden VV – Ajax",
+     "Canal confirmado: Hajduk Split – Nordsjælland",
+     "Canal confirmado: AGF Aarhus – Twente",
+     "Canal confirmado: Mjällby AIF – Pafos FC",
+     "Canal confirmado: Klubi Sportiv Egnatia – Kauno Žalgiris",
+     "Resultado: Cultural Leonesa 3-0 Racing Ferrol",
+     "Resultado: UE Sant Andreu 4-1 Algeciras CF"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-15-vil-rso",
+       "t": "Villarreal CF 3-1 Real Sociedad"
+      },
+      {
+       "id": "2627-2-17-and-ovi",
+       "t": "FC Andorra 1-0 Real Oviedo"
+      },
+      {
+       "id": "2627-5-15-cultural-leonesa-racing-ferrol",
+       "t": "Cultural Leonesa 3-0 Racing Ferrol"
+      },
+      {
+       "id": "2627-5-15-ue-sant-andreu-algeciras-cf",
+       "t": "UE Sant Andreu 4-1 Algeciras CF"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      },
+      {
+       "id": "2627-3-1-16-de-final-real-zaragoza-bar",
+       "t": "Real Zaragoza – FC Barcelona"
+      },
+      {
+       "id": "2627-3-1-16-de-final-cartagena-sev",
+       "t": "Cartagena – Sevilla FC"
+      },
+      {
+       "id": "2627-3-1-16-de-final-antequera-vil",
+       "t": "Antequera – Villarreal CF"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-brighton-as-monaco",
+       "t": "Brighton – AS Monaco · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-fc-thun-gent",
+       "t": "FC Thun – Gent · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-hearts-borac-banja-luka",
+       "t": "Hearts – Borac Banja Luka · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-sint-truiden-vv-ajax",
+       "t": "Sint-Truiden VV – Ajax · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-hajduk-split-nordsjaelland",
+       "t": "Hajduk Split – Nordsjælland · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-agf-aarhus-twente",
+       "t": "AGF Aarhus – Twente · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-mjallby-aif-pafos-fc",
+       "t": "Mjällby AIF – Pafos FC · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-klubi-sportiv-egnatia-kauno-zalgiris",
+       "t": "Klubi Sportiv Egnatia – Kauno Žalgiris · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-3-1-16-de-final-real-zaragoza-bar",
+       "t": "Real Zaragoza – FC Barcelona (Copa)"
+      },
+      {
+       "id": "2627-3-1-16-de-final-cartagena-sev",
+       "t": "Cartagena – Sevilla FC (Copa)"
+      },
+      {
+       "id": "2627-3-1-16-de-final-antequera-vil",
+       "t": "Antequera – Villarreal CF (Copa)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-05T20:07:48+01:00",
     "nuevos": 0,
@@ -28841,36 +29078,6 @@
     "avisos": 23,
     "items": {
      "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-05T00:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 1,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Villarreal B 0-0 Alcorcón"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-5-15-villarreal-b-alcorcon",
-       "t": "Villarreal B 0-0 Alcorcón"
-      }
-     ],
      "canales": [
       {
        "id": "2627-1-16-lev-ala",
