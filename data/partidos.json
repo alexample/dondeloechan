@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T15:07:47+01:00",
+ "actualizado": "2026-12-05T16:07:49+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24223,7 +24223,41 @@
    "canales": [
     "mliga"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "26'",
+     "seg": 1516,
+     "j": "Sergio Canales",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "38'",
+     "seg": 2229,
+     "j": "Giacomo Quagliata",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "47'",
+     "seg": 2777,
+     "j": "Pierre-Emerick Aubameyang",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-17-rsb-leg",
@@ -24238,7 +24272,41 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "20'",
+     "seg": 1183,
+     "j": "Javier Soroeta",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "41'",
+     "seg": 2418,
+     "j": "Gorka Carrera",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "89'",
+     "seg": 5295,
+     "j": "Marvel",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-15-ray-lev",
@@ -28050,9 +28118,42 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-05T15:07:47+01:00",
-  "cambio": "2026-12-05T15:07:47+01:00",
+  "comprobado": "2026-12-05T16:07:49+01:00",
+  "cambio": "2026-12-05T16:07:49+01:00",
   "historial": [
+   {
+    "hora": "2026-12-05T16:07:49+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 2,
+    "tablas": [],
+    "detalle": [
+     "Resultado: Real Racing Club 1-2 RC Deportivo",
+     "Resultado: Real Sociedad B 2-0 CD Leganés"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-15-rac-dep",
+       "t": "Real Racing Club 1-2 RC Deportivo"
+      },
+      {
+       "id": "2627-2-17-rsb-leg",
+       "t": "Real Sociedad B 2-0 CD Leganés"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-05T15:07:47+01:00",
     "nuevos": 0,
@@ -28658,40 +28759,6 @@
       {
        "id": "2627-1-16-lev-ala",
        "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-04T18:55:31+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 4,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Canal confirmado: Real Betis – Como",
-     "Canal confirmado: Slovan Bratislava – Shakhtar Donetsk"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-bet-como",
-       "t": "Real Betis – Como · confirmado"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-slovan-bratislava-shakhtar-donetsk",
-       "t": "Slovan Bratislava – Shakhtar Donetsk · confirmado"
       }
      ],
      "horas": [],
