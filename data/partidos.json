@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T00:07:43+01:00",
+ "actualizado": "2026-12-05T01:56:02+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -23954,7 +23954,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    0,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-real-jaen-val",
@@ -23989,7 +23994,12 @@
      "pen": false,
      "pp": true
     }
-   ]
+   ],
+   "marcador": [
+    0,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-segunda-ronda-real-zaragoza-bur",
@@ -27411,7 +27421,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 14",
+     "tras": "Jornada 15",
      "filas": [
       [
        "real-zaragoza",
@@ -27502,17 +27512,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -27522,6 +27521,17 @@
        15,
        20,
        "Real Madrid Castilla"
+      ],
+      [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
       ],
       [
        "ue-sant-andreu",
@@ -27546,17 +27556,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -27577,6 +27576,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -28040,9 +28050,44 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-05T01:07:52+01:00",
-  "cambio": "2026-12-05T00:07:43+01:00",
+  "comprobado": "2026-12-05T01:56:02+01:00",
+  "cambio": "2026-12-05T01:56:02+01:00",
   "historial": [
+   {
+    "hora": "2026-12-05T01:56:02+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 2,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Real Jaén 0-2 Valencia CF",
+     "Resultado: CD Coria 0-2 Málaga CF"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-3-segunda-ronda-real-jaen-val",
+       "t": "Real Jaén 0-2 Valencia CF"
+      },
+      {
+       "id": "2627-3-segunda-ronda-cd-coria-mal",
+       "t": "CD Coria 0-2 Málaga CF"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-05T01:07:52+01:00",
     "nuevos": 0,
@@ -29051,24 +29096,6 @@
     ],
     "detalle": [],
     "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-03T04:07:49+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 30,
     "items": {
      "resultados": [],
      "canales": [],
