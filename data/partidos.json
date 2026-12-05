@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T10:07:48+01:00",
+ "actualizado": "2026-12-05T12:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -27421,7 +27421,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 14",
+     "tras": "Jornada 15",
      "filas": [
       [
        "real-zaragoza",
@@ -27512,17 +27512,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
-      ],
-      [
        "real-madrid-castilla",
        14,
        5,
@@ -27532,6 +27521,17 @@
        15,
        20,
        "Real Madrid Castilla"
+      ],
+      [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
       ],
       [
        "ue-sant-andreu",
@@ -27556,17 +27556,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -27587,6 +27576,17 @@
        21,
        17,
        "Algeciras CF"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -28050,9 +28050,32 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-05T11:07:46+01:00",
-  "cambio": "2026-12-05T10:07:48+01:00",
+  "comprobado": "2026-12-05T12:07:42+01:00",
+  "cambio": "2026-12-05T12:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-05T12:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-05T11:07:46+01:00",
     "nuevos": 0,
@@ -28791,29 +28814,6 @@
     ],
     "detalle": [],
     "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-04T15:07:48+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 10,
     "items": {
      "resultados": [],
      "canales": [
