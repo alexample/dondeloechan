@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T17:07:41+01:00",
+ "actualizado": "2026-12-05T18:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24336,7 +24336,18 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "r",
+     "min": "90'+4'",
+     "seg": 5400,
+     "j": "Urri",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-barakaldo-cf-bilbao-athletic",
@@ -26549,8 +26560,8 @@
      5,
      3,
      6,
-     17,
-     22,
+     18,
+     23,
      18
     ],
     [
@@ -26609,8 +26620,8 @@
      2,
      6,
      7,
-     18,
-     26,
+     19,
+     27,
      12
     ],
     [
@@ -27489,7 +27500,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 15",
+     "tras": "Jornada 14",
      "filas": [
       [
        "real-zaragoza",
@@ -27580,17 +27591,6 @@
        "Hércules"
       ],
       [
-       "real-madrid-castilla",
-       14,
-       5,
-       5,
-       4,
-       16,
-       15,
-       20,
-       "Real Madrid Castilla"
-      ],
-      [
        "antequera",
        14,
        5,
@@ -27600,6 +27600,17 @@
        18,
        20,
        "Antequera"
+      ],
+      [
+       "real-madrid-castilla",
+       14,
+       5,
+       5,
+       4,
+       16,
+       15,
+       20,
+       "Real Madrid Castilla"
       ],
       [
        "ue-sant-andreu",
@@ -27624,6 +27635,17 @@
        "SD Huesca"
       ],
       [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
+      ],
+      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -27644,17 +27666,6 @@
        21,
        17,
        "Algeciras CF"
-      ],
-      [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -28118,9 +28129,33 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-05T17:07:41+01:00",
-  "cambio": "2026-12-05T17:07:41+01:00",
+  "comprobado": "2026-12-05T18:07:47+01:00",
+  "cambio": "2026-12-05T18:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-05T18:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-05T17:07:41+01:00",
     "nuevos": 0,
@@ -28750,29 +28785,6 @@
        "t": "CD Eldense – FC Andorra (Segunda)"
       }
      ]
-    }
-   },
-   {
-    "hora": "2026-12-04T20:07:50+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
     }
    }
   ]
