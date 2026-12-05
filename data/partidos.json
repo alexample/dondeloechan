@@ -28050,9 +28050,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-05T04:07:42+01:00",
+  "comprobado": "2026-12-05T05:07:42+01:00",
   "cambio": "2026-12-05T03:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-05T05:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-05T04:07:42+01:00",
     "nuevos": 0,
@@ -29100,22 +29121,6 @@
        "t": "AEK Atenas – Galatasaray"
       }
      ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-03T08:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
      "horas": [],
      "nuevos": []
     }
