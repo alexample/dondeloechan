@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T18:05:39+01:00",
+ "actualizado": "2026-12-06T19:07:51+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24959,7 +24959,41 @@
     "mliga",
     "mliga3"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "r",
+     "min": "33'",
+     "seg": 1927,
+     "j": "Aurélien Tchouaméni",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "51'",
+     "seg": 3007,
+     "j": "Aymeric Laporte",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "56'",
+     "seg": 3327,
+     "j": "Dean Huijsen",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-17-cas-alm",
@@ -24975,7 +25009,32 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "67'",
+     "seg": 3976,
+     "j": "Antonio Gala",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "75'",
+     "seg": 4494,
+     "j": "Ousmane Camara",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-cp-cacereno-real-union",
@@ -25963,7 +26022,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "MAJ",
    "visitanteAbbr": "HUE",
    "etiqueta": "Grupo 2"
@@ -26788,6 +26847,49 @@
    ],
    "provisional": true,
    "localAbbr": "ZAR"
+  },
+  {
+   "id": "2627-3-1-16-de-final-cas-alb",
+   "liga": 3,
+   "jornada": "1/16 de Final",
+   "inicio": "2026-12-16T19:00:00+01:00",
+   "local": "CD Castellón",
+   "localId": "cas",
+   "visitante": "Albacete BP",
+   "visitanteId": "alb",
+   "canales": [
+    "mcopa"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-3-1-16-de-final-gir-ala",
+   "liga": 3,
+   "jornada": "1/16 de Final",
+   "inicio": "2026-12-16T19:00:00+01:00",
+   "local": "Girona FC",
+   "localId": "gir",
+   "visitante": "Deportivo Alavés",
+   "visitanteId": "ala",
+   "canales": [
+    "mcopa"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-3-1-16-de-final-reus-fc-reddis-rso",
+   "liga": 3,
+   "jornada": "1/16 de Final",
+   "inicio": "2026-12-16T19:00:00+01:00",
+   "local": "Reus FC Reddis",
+   "localId": "reus-fc-reddis",
+   "visitante": "Real Sociedad",
+   "visitanteId": "rso",
+   "canales": [
+    "mcopa"
+   ],
+   "provisional": true,
+   "localAbbr": "REU"
   }
  ],
  "clasificacion": {
@@ -26935,6 +27037,26 @@
      17
     ],
     [
+     "val",
+     15,
+     3,
+     5,
+     7,
+     10,
+     21,
+     14
+    ],
+    [
+     "get",
+     15,
+     3,
+     5,
+     7,
+     8,
+     21,
+     14
+    ],
+    [
      "cel",
      15,
      2,
@@ -26942,26 +27064,6 @@
      6,
      13,
      18,
-     13
-    ],
-    [
-     "val",
-     14,
-     3,
-     4,
-     7,
-     10,
-     21,
-     13
-    ],
-    [
-     "get",
-     14,
-     3,
-     4,
-     7,
-     8,
-     21,
      13
     ],
     [
@@ -27021,13 +27123,13 @@
     ],
     [
      "gra",
-     15,
+     16,
      9,
-     3,
+     4,
      3,
      25,
      16,
-     30
+     31
     ],
     [
      "eib",
@@ -27091,13 +27193,13 @@
     ],
     [
      "spo",
-     16,
+     17,
      7,
-     2,
+     3,
      7,
      16,
      20,
-     23
+     24
     ],
     [
      "vll",
@@ -27161,13 +27263,13 @@
     ],
     [
      "alb",
-     16,
+     17,
      5,
-     1,
+     2,
      10,
      18,
      25,
-     16
+     17
     ],
     [
      "rsb",
@@ -27211,13 +27313,13 @@
     ],
     [
      "ceu",
-     16,
+     17,
      1,
-     2,
+     3,
      13,
      13,
      38,
-     5
+     6
     ]
    ]
   },
@@ -27625,7 +27727,7 @@
   "5": {
    "grupos": {
     "Grupo 1": {
-     "tras": "Jornada 15",
+     "tras": "Jornada 14",
      "filas": [
       [
        "cd-lugo",
@@ -28479,9 +28581,79 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-06T18:05:39+01:00",
-  "cambio": "2026-12-06T18:05:39+01:00",
+  "comprobado": "2026-12-06T19:07:51+01:00",
+  "cambio": "2026-12-06T19:07:51+01:00",
   "historial": [
+   {
+    "hora": "2026-12-06T19:07:51+01:00",
+    "nuevos": 3,
+    "horas": 0,
+    "canales": 6,
+    "resultados": 2,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Girona FC – Deportivo Alavés",
+     "Nuevo partido: CD Castellón – Albacete BP",
+     "Nuevo partido: Reus FC Reddis – Real Sociedad",
+     "Resultado: Athletic Club 1-1 Real Madrid",
+     "Resultado: CD Castellón 2-0 UD Almería",
+     "Canal confirmado: Rayo Majadahonda – SD Huesca"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-15-ath-rma",
+       "t": "Athletic Club 1-1 Real Madrid"
+      },
+      {
+       "id": "2627-2-17-cas-alm",
+       "t": "CD Castellón 2-0 UD Almería"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      },
+      {
+       "id": "2627-5-16-rayo-majadahonda-sd-huesca",
+       "t": "Rayo Majadahonda – SD Huesca · confirmado"
+      },
+      {
+       "id": "2627-3-1-16-de-final-gir-ala",
+       "t": "Girona FC – Deportivo Alavés"
+      },
+      {
+       "id": "2627-3-1-16-de-final-cas-alb",
+       "t": "CD Castellón – Albacete BP"
+      },
+      {
+       "id": "2627-3-1-16-de-final-reus-fc-reddis-rso",
+       "t": "Reus FC Reddis – Real Sociedad"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-3-1-16-de-final-gir-ala",
+       "t": "Girona FC – Deportivo Alavés (Copa)"
+      },
+      {
+       "id": "2627-3-1-16-de-final-cas-alb",
+       "t": "CD Castellón – Albacete BP (Copa)"
+      },
+      {
+       "id": "2627-3-1-16-de-final-reus-fc-reddis-rso",
+       "t": "Reus FC Reddis – Real Sociedad (Copa)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-06T18:05:39+01:00",
     "nuevos": 0,
@@ -29053,121 +29225,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-05T21:07:49+01:00",
-    "nuevos": 3,
-    "horas": 0,
-    "canales": 13,
-    "resultados": 4,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Real Zaragoza – FC Barcelona",
-     "Nuevo partido: Cartagena – Sevilla FC",
-     "Nuevo partido: Antequera – Villarreal CF",
-     "Resultado: Villarreal CF 3-1 Real Sociedad",
-     "Resultado: FC Andorra 1-0 Real Oviedo",
-     "Canal confirmado: Brighton – AS Monaco",
-     "Canal confirmado: FC Thun – Gent",
-     "Canal confirmado: Hearts – Borac Banja Luka",
-     "Canal confirmado: Sint-Truiden VV – Ajax",
-     "Canal confirmado: Hajduk Split – Nordsjælland",
-     "Canal confirmado: AGF Aarhus – Twente",
-     "Canal confirmado: Mjällby AIF – Pafos FC",
-     "Canal confirmado: Klubi Sportiv Egnatia – Kauno Žalgiris",
-     "Resultado: Cultural Leonesa 3-0 Racing Ferrol",
-     "Resultado: UE Sant Andreu 4-1 Algeciras CF"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-15-vil-rso",
-       "t": "Villarreal CF 3-1 Real Sociedad"
-      },
-      {
-       "id": "2627-2-17-and-ovi",
-       "t": "FC Andorra 1-0 Real Oviedo"
-      },
-      {
-       "id": "2627-5-15-cultural-leonesa-racing-ferrol",
-       "t": "Cultural Leonesa 3-0 Racing Ferrol"
-      },
-      {
-       "id": "2627-5-15-ue-sant-andreu-algeciras-cf",
-       "t": "UE Sant Andreu 4-1 Algeciras CF"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      },
-      {
-       "id": "2627-3-1-16-de-final-real-zaragoza-bar",
-       "t": "Real Zaragoza – FC Barcelona"
-      },
-      {
-       "id": "2627-3-1-16-de-final-cartagena-sev",
-       "t": "Cartagena – Sevilla FC"
-      },
-      {
-       "id": "2627-3-1-16-de-final-antequera-vil",
-       "t": "Antequera – Villarreal CF"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-brighton-as-monaco",
-       "t": "Brighton – AS Monaco · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-fc-thun-gent",
-       "t": "FC Thun – Gent · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-hearts-borac-banja-luka",
-       "t": "Hearts – Borac Banja Luka · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-sint-truiden-vv-ajax",
-       "t": "Sint-Truiden VV – Ajax · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-hajduk-split-nordsjaelland",
-       "t": "Hajduk Split – Nordsjælland · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-agf-aarhus-twente",
-       "t": "AGF Aarhus – Twente · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-mjallby-aif-pafos-fc",
-       "t": "Mjällby AIF – Pafos FC · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-klubi-sportiv-egnatia-kauno-zalgiris",
-       "t": "Klubi Sportiv Egnatia – Kauno Žalgiris · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-3-1-16-de-final-real-zaragoza-bar",
-       "t": "Real Zaragoza – FC Barcelona (Copa)"
-      },
-      {
-       "id": "2627-3-1-16-de-final-cartagena-sev",
-       "t": "Cartagena – Sevilla FC (Copa)"
-      },
-      {
-       "id": "2627-3-1-16-de-final-antequera-vil",
-       "t": "Antequera – Villarreal CF (Copa)"
-      }
-     ]
     }
    }
   ]
