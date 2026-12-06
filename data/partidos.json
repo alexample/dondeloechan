@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T14:07:49+01:00",
+ "actualizado": "2026-12-06T15:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24736,7 +24736,12 @@
    "localAbbr": "ARE",
    "visitanteAbbr": "LUG",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-15-real-madrid-castilla-real-jaen",
@@ -24756,7 +24761,12 @@
    "provisional": false,
    "localAbbr": "RMC",
    "visitanteAbbr": "JAE",
-   "etiqueta": "Grupo 2"
+   "etiqueta": "Grupo 2",
+   "marcador": [
+    0,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-15-ud-ourense-cd-coria",
@@ -24775,7 +24785,12 @@
    "localAbbr": "OUR",
    "visitanteAbbr": "COR",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-1-15-osa-elc",
@@ -27571,17 +27586,17 @@
   "5": {
    "grupos": {
     "Grupo 1": {
-     "tras": "Jornada 14",
+     "tras": "Jornada 15",
      "filas": [
       [
        "cd-lugo",
-       14,
+       15,
        11,
-       1,
        2,
-       24,
-       12,
-       34,
+       2,
+       25,
+       13,
+       35,
        "CD Lugo"
       ],
       [
@@ -27729,13 +27744,13 @@
       ],
       [
        "cd-coria",
-       14,
+       15,
        4,
-       4,
+       5,
        6,
-       22,
-       24,
-       16,
+       23,
+       25,
+       17,
        "CD Coria"
       ],
       [
@@ -27761,6 +27776,17 @@
        "Unionistas de Salamanca"
       ],
       [
+       "arenas-club",
+       15,
+       3,
+       5,
+       7,
+       15,
+       29,
+       14,
+       "Arenas Club"
+      ],
+      [
        "deportivo-fabril",
        14,
        3,
@@ -27772,25 +27798,14 @@
        "Deportivo Fabril"
       ],
       [
-       "arenas-club",
-       14,
-       3,
-       4,
-       7,
-       14,
-       28,
-       13,
-       "Arenas Club"
-      ],
-      [
        "ud-ourense",
-       14,
+       15,
        2,
-       2,
+       3,
        10,
-       7,
-       24,
        8,
+       25,
+       9,
        "UD Ourense"
       ]
      ]
@@ -27865,6 +27880,17 @@
        "Real Murcia"
       ],
       [
+       "real-jaen",
+       15,
+       6,
+       5,
+       4,
+       25,
+       25,
+       23,
+       "Real Jaén"
+      ],
+      [
        "ue-sant-andreu",
        15,
        6,
@@ -27876,15 +27902,15 @@
        "UE Sant Andreu"
       ],
       [
-       "real-jaen",
-       14,
+       "real-madrid-castilla",
+       15,
+       5,
        6,
        4,
-       4,
-       25,
-       25,
-       22,
-       "Real Jaén"
+       16,
+       15,
+       21,
+       "Real Madrid Castilla"
       ],
       [
        "hercules",
@@ -27907,17 +27933,6 @@
        18,
        20,
        "Antequera"
-      ],
-      [
-       "real-madrid-castilla",
-       14,
-       5,
-       5,
-       4,
-       16,
-       15,
-       20,
-       "Real Madrid Castilla"
       ],
       [
        "sd-huesca",
@@ -28425,9 +28440,49 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-06T14:07:49+01:00",
-  "cambio": "2026-12-06T14:07:49+01:00",
+  "comprobado": "2026-12-06T15:07:42+01:00",
+  "cambio": "2026-12-06T15:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-06T15:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 3,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Arenas Club 1-1 CD Lugo",
+     "Resultado: UD Ourense 1-1 CD Coria",
+     "Resultado: Real Madrid Castilla 0-0 Real Jaén"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-15-arenas-club-cd-lugo",
+       "t": "Arenas Club 1-1 CD Lugo"
+      },
+      {
+       "id": "2627-5-15-ud-ourense-cd-coria",
+       "t": "UD Ourense 1-1 CD Coria"
+      },
+      {
+       "id": "2627-5-15-real-madrid-castilla-real-jaen",
+       "t": "Real Madrid Castilla 0-0 Real Jaén"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-06T14:07:49+01:00",
     "nuevos": 0,
@@ -29141,30 +29196,6 @@
       {
        "id": "2627-6-fase-liga-j5-fc-iberia-1999-crvena-zvezda",
        "t": "FC Iberia 1999 – Crvena Zvezda · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-05T18:07:47+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
       }
      ],
      "horas": [],
