@@ -28425,9 +28425,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-06T11:07:41+01:00",
+  "comprobado": "2026-12-06T12:07:40+01:00",
   "cambio": "2026-12-06T11:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-06T12:07:40+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-06T11:07:41+01:00",
     "nuevos": 0,
@@ -29158,31 +29179,6 @@
        "t": "Real Sociedad B 2-0 CD Leganés"
       }
      ],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-05T15:07:47+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
      "canales": [
       {
        "id": "2627-1-16-lev-ala",
