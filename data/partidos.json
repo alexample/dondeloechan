@@ -28425,9 +28425,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-06T12:07:40+01:00",
+  "comprobado": "2026-12-06T13:07:46+01:00",
   "cambio": "2026-12-06T11:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-06T13:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-06T12:07:40+01:00",
     "nuevos": 0,
@@ -29150,39 +29171,6 @@
       {
        "id": "2627-6-fase-liga-j5-fc-kairat-fcu-craiova-1948",
        "t": "FC Kairat – FCU Craiova 1948 · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-05T16:07:49+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 2,
-    "tablas": [],
-    "detalle": [
-     "Resultado: Real Racing Club 1-2 RC Deportivo",
-     "Resultado: Real Sociedad B 2-0 CD Leganés"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-15-rac-dep",
-       "t": "Real Racing Club 1-2 RC Deportivo"
-      },
-      {
-       "id": "2627-2-17-rsb-leg",
-       "t": "Real Sociedad B 2-0 CD Leganés"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
       }
      ],
      "horas": [],
