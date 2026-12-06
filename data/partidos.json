@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:07:42+01:00",
+ "actualizado": "2026-12-06T16:07:50+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24736,7 +24736,6 @@
    "localAbbr": "ARE",
    "visitanteAbbr": "LUG",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     1,
     1
@@ -24785,7 +24784,6 @@
    "localAbbr": "OUR",
    "visitanteAbbr": "COR",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     1,
     1
@@ -24804,7 +24802,32 @@
    "canales": [
     "mliga2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "3'",
+     "seg": 163,
+     "j": "Aimar Oroz",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "50'",
+     "seg": 2990,
+     "j": "Ante Budimir",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-17-clb-mll",
@@ -24840,7 +24863,23 @@
      "how": "Gratis por internet, en su web o aplicación."
     }
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    0,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "65'",
+     "seg": 3851,
+     "j": "Martin Valjent",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-antequera-ce-europa",
@@ -26861,7 +26900,7 @@
      5,
      4,
      6,
-     15,
+     16,
      24,
      19
     ],
@@ -26942,7 +26981,7 @@
      5,
      8,
      17,
-     25,
+     26,
      11
     ],
     [
@@ -27001,6 +27040,16 @@
      28
     ],
     [
+     "mll",
+     16,
+     7,
+     7,
+     2,
+     19,
+     10,
+     28
+    ],
+    [
      "gir",
      16,
      8,
@@ -27019,16 +27068,6 @@
      21,
      20,
      27
-    ],
-    [
-     "mll",
-     16,
-     6,
-     8,
-     2,
-     18,
-     10,
-     26
     ],
     [
      "cor",
@@ -27121,16 +27160,6 @@
      19
     ],
     [
-     "clb",
-     17,
-     3,
-     7,
-     7,
-     22,
-     29,
-     16
-    ],
-    [
      "alb",
      16,
      5,
@@ -27149,6 +27178,16 @@
      20,
      30,
      16
+    ],
+    [
+     "clb",
+     17,
+     3,
+     6,
+     8,
+     22,
+     30,
+     15
     ],
     [
      "cad",
@@ -28440,9 +28479,45 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-06T15:07:42+01:00",
-  "cambio": "2026-12-06T15:07:42+01:00",
+  "comprobado": "2026-12-06T16:07:50+01:00",
+  "cambio": "2026-12-06T16:07:50+01:00",
   "historial": [
+   {
+    "hora": "2026-12-06T16:07:50+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 2,
+    "tablas": [
+     "Primera",
+     "Segunda"
+    ],
+    "detalle": [
+     "Resultado: CA Osasuna 2-0 Elche CF",
+     "Resultado: Celta Fortuna 0-1 RCD Mallorca"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-15-osa-elc",
+       "t": "CA Osasuna 2-0 Elche CF"
+      },
+      {
+       "id": "2627-2-17-clb-mll",
+       "t": "Celta Fortuna 0-1 RCD Mallorca"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-06T15:07:42+01:00",
     "nuevos": 0,
@@ -29108,98 +29183,6 @@
        "t": "CE Europa – Málaga CF (Copa)"
       }
      ]
-    }
-   },
-   {
-    "hora": "2026-12-05T18:56:49+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 11,
-    "resultados": 4,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Rayo Vallecano 2-1 Levante UD",
-     "Resultado: CE Sabadell 0-0 SD Eibar",
-     "Canal confirmado: Getafe CF – Inter Club d'Escaldes",
-     "Canal confirmado: Freiburg – Panathinaikos",
-     "Canal confirmado: Trabzonspor – FKB Jablonec",
-     "Canal confirmado: København – Lugano",
-     "Canal confirmado: Lincoln Red Imps – FC Midtjylland",
-     "Canal confirmado: KuPS – CSKA Sofia",
-     "Canal confirmado: SK Brann – SC Braga",
-     "Canal confirmado: Riga FC – Atalanta",
-     "Canal confirmado: FC Iberia 1999 – Crvena Zvezda",
-     "Resultado: Barakaldo CF 1-3 Bilbao Athletic",
-     "Resultado: CD Teruel 1-0 Juventud Torremolinos"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-15-ray-lev",
-       "t": "Rayo Vallecano 2-1 Levante UD"
-      },
-      {
-       "id": "2627-2-17-sab-eib",
-       "t": "CE Sabadell 0-0 SD Eibar"
-      },
-      {
-       "id": "2627-5-15-barakaldo-cf-bilbao-athletic",
-       "t": "Barakaldo CF 1-3 Bilbao Athletic"
-      },
-      {
-       "id": "2627-5-15-cd-teruel-juventud-torremolinos",
-       "t": "CD Teruel 1-0 Juventud Torremolinos"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-get-inter-club-d-escaldes",
-       "t": "Getafe CF – Inter Club d'Escaldes · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-freiburg-panathinaikos",
-       "t": "Freiburg – Panathinaikos · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-trabzonspor-fkb-jablonec",
-       "t": "Trabzonspor – FKB Jablonec · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-kobenhavn-lugano",
-       "t": "København – Lugano · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-lincoln-red-imps-fc-midtjylland",
-       "t": "Lincoln Red Imps – FC Midtjylland · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-kups-cska-sofia",
-       "t": "KuPS – CSKA Sofia · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-sk-brann-sc-braga",
-       "t": "SK Brann – SC Braga · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-riga-fc-atalanta",
-       "t": "Riga FC – Atalanta · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-fc-iberia-1999-crvena-zvezda",
-       "t": "FC Iberia 1999 – Crvena Zvezda · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
     }
    }
   ]
