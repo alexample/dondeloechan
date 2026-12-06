@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T21:07:41+01:00",
+ "actualizado": "2026-12-06T22:07:48+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24905,7 +24905,6 @@
    "localAbbr": "ANT",
    "visitanteAbbr": "EUR",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite betevé; completo, en FANPLAY TV y FootballClub.",
    "marcador": [
     1,
     2
@@ -24929,7 +24928,6 @@
    "localAbbr": "FAB",
    "visitanteAbbr": "AVI",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     1,
     2
@@ -25068,7 +25066,6 @@
    "localAbbr": "CAC",
    "visitanteAbbr": "RUN",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     0,
     2
@@ -26170,7 +26167,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "SAN",
    "visitanteAbbr": "ALC",
    "etiqueta": "Grupo 2"
@@ -27078,22 +27075,22 @@
     [
      "atm",
      16,
-     11,
-     2,
+     12,
+     1,
      3,
-     30,
-     14,
-     35
+     32,
+     15,
+     37
     ],
     [
      "bet",
      15,
      8,
-     4,
      3,
-     21,
-     17,
-     28
+     4,
+     22,
+     19,
+     27
     ],
     [
      "sev",
@@ -28125,17 +28122,6 @@
        "Real Zaragoza"
       ],
       [
-       "cartagena",
-       15,
-       8,
-       4,
-       3,
-       27,
-       16,
-       28,
-       "Cartagena"
-      ],
-      [
        "villarreal-b",
        15,
        7,
@@ -28145,6 +28131,17 @@
        18,
        28,
        "Villarreal B"
+      ],
+      [
+       "cartagena",
+       15,
+       8,
+       4,
+       3,
+       27,
+       16,
+       28,
+       "Cartagena"
       ],
       [
        "alcorcon",
@@ -28246,17 +28243,6 @@
        "Antequera"
       ],
       [
-       "gimnastic-de-tarragona",
-       14,
-       4,
-       5,
-       5,
-       18,
-       20,
-       17,
-       "Gimnàstic de Tarragona"
-      ],
-      [
        "atletico-madrileno",
        14,
        4,
@@ -28266,6 +28252,17 @@
        23,
        17,
        "Atlético Madrileño"
+      ],
+      [
+       "gimnastic-de-tarragona",
+       14,
+       4,
+       5,
+       5,
+       18,
+       20,
+       17,
+       "Gimnàstic de Tarragona"
       ],
       [
        "algeciras-cf",
@@ -28301,17 +28298,6 @@
        "Águilas FC"
       ],
       [
-       "cd-teruel",
-       15,
-       2,
-       5,
-       8,
-       6,
-       20,
-       11,
-       "CD Teruel"
-      ],
-      [
        "juventud-torremolinos",
        15,
        2,
@@ -28321,6 +28307,17 @@
        27,
        11,
        "Juventud Torremolinos"
+      ],
+      [
+       "cd-teruel",
+       15,
+       2,
+       5,
+       8,
+       6,
+       20,
+       11,
+       "CD Teruel"
       ],
       [
        "rayo-majadahonda",
@@ -28740,9 +28737,39 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-06T21:07:41+01:00",
-  "cambio": "2026-12-06T21:07:41+01:00",
+  "comprobado": "2026-12-06T22:07:48+01:00",
+  "cambio": "2026-12-06T22:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-06T22:07:48+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Canal confirmado: UE Sant Andreu – Alcorcón"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      },
+      {
+       "id": "2627-5-16-ue-sant-andreu-alcorcon",
+       "t": "UE Sant Andreu – Alcorcón · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-06T21:07:41+01:00",
     "nuevos": 3,
@@ -29433,34 +29460,6 @@
     "avisos": 23,
     "items": {
      "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-06T00:07:48+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 1,
-    "tablas": [],
-    "detalle": [
-     "Resultado: FC Barcelona 4-1 RC Celta"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-15-bar-cel",
-       "t": "FC Barcelona 4-1 RC Celta"
-      }
-     ],
      "canales": [
       {
        "id": "2627-1-16-lev-ala",
