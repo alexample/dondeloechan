@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T00:07:48+01:00",
+ "actualizado": "2026-12-06T02:07:41+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24712,7 +24712,12 @@
    "provisional": false,
    "localAbbr": "CAR",
    "visitanteAbbr": "HER",
-   "etiqueta": "Grupo 2"
+   "etiqueta": "Grupo 2",
+   "marcador": [
+    3,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-15-arenas-club-cd-lugo",
@@ -27784,7 +27789,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 14",
+     "tras": "Jornada 15",
      "filas": [
       [
        "real-zaragoza",
@@ -27796,6 +27801,17 @@
        13,
        31,
        "Real Zaragoza"
+      ],
+      [
+       "cartagena",
+       15,
+       8,
+       4,
+       3,
+       27,
+       16,
+       28,
+       "Cartagena"
       ],
       [
        "villarreal-b",
@@ -27818,17 +27834,6 @@
        15,
        26,
        "Alcorcón"
-      ],
-      [
-       "cartagena",
-       14,
-       7,
-       4,
-       3,
-       24,
-       16,
-       25,
-       "Cartagena"
       ],
       [
        "ud-ibiza",
@@ -27876,25 +27881,14 @@
       ],
       [
        "hercules",
-       14,
+       15,
        6,
        3,
-       5,
+       6,
        15,
-       16,
+       19,
        21,
        "Hércules"
-      ],
-      [
-       "antequera",
-       14,
-       5,
-       5,
-       4,
-       21,
-       18,
-       20,
-       "Antequera"
       ],
       [
        "real-madrid-castilla",
@@ -27908,6 +27902,17 @@
        "Real Madrid Castilla"
       ],
       [
+       "antequera",
+       14,
+       5,
+       5,
+       4,
+       21,
+       18,
+       20,
+       "Antequera"
+      ],
+      [
        "sd-huesca",
        14,
        4,
@@ -27919,17 +27924,6 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        14,
        4,
@@ -27939,6 +27933,17 @@
        20,
        17,
        "Gimnàstic de Tarragona"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "algeciras-cf",
@@ -27974,17 +27979,6 @@
        "Águilas FC"
       ],
       [
-       "juventud-torremolinos",
-       15,
-       2,
-       5,
-       8,
-       15,
-       27,
-       11,
-       "Juventud Torremolinos"
-      ],
-      [
        "cd-teruel",
        15,
        2,
@@ -27994,6 +27988,17 @@
        20,
        11,
        "CD Teruel"
+      ],
+      [
+       "juventud-torremolinos",
+       15,
+       2,
+       5,
+       8,
+       15,
+       27,
+       11,
+       "Juventud Torremolinos"
       ],
       [
        "rayo-majadahonda",
@@ -28413,9 +28418,39 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-06T01:07:47+01:00",
-  "cambio": "2026-12-06T00:07:48+01:00",
+  "comprobado": "2026-12-06T02:07:41+01:00",
+  "cambio": "2026-12-06T02:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-06T02:07:41+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 1,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Cartagena 3-0 Hércules"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-15-cartagena-hercules",
+       "t": "Cartagena 3-0 Hércules"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-06T01:07:47+01:00",
     "nuevos": 0,
@@ -29134,27 +29169,6 @@
    },
    {
     "hora": "2026-12-05T06:07:40+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-05T05:07:42+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 2,
