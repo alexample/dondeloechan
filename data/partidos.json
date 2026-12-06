@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T17:07:47+01:00",
+ "actualizado": "2026-12-06T18:05:39+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -26810,8 +26810,8 @@
      12,
      1,
      3,
-     38,
-     13,
+     39,
+     14,
      37
     ],
     [
@@ -26870,8 +26870,8 @@
      5,
      5,
      4,
-     19,
-     15,
+     20,
+     16,
      20
     ],
     [
@@ -27003,21 +27003,21 @@
      "alm",
      17,
      12,
-     3,
      2,
+     3,
      30,
-     13,
-     39
+     15,
+     38
     ],
     [
      "cas",
      16,
-     10,
-     5,
+     11,
+     4,
      1,
-     26,
+     28,
      5,
-     35
+     37
     ],
     [
      "gra",
@@ -27625,7 +27625,7 @@
   "5": {
    "grupos": {
     "Grupo 1": {
-     "tras": "Jornada 14",
+     "tras": "Jornada 15",
      "filas": [
       [
        "cd-lugo",
@@ -28479,9 +28479,34 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-06T17:07:47+01:00",
-  "cambio": "2026-12-06T17:07:47+01:00",
+  "comprobado": "2026-12-06T18:05:39+01:00",
+  "cambio": "2026-12-06T18:05:39+01:00",
   "historial": [
+   {
+    "hora": "2026-12-06T18:05:39+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-06T17:07:47+01:00",
     "nuevos": 0,
@@ -29143,30 +29168,6 @@
        "t": "Antequera – Villarreal CF (Copa)"
       }
      ]
-    }
-   },
-   {
-    "hora": "2026-12-05T20:07:48+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
     }
    }
   ]
