@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T20:07:47+01:00",
+ "actualizado": "2026-12-06T21:07:41+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -24905,7 +24905,12 @@
    "localAbbr": "ANT",
    "visitanteAbbr": "EUR",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite betevé; completo, en FANPLAY TV y FootballClub."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite betevé; completo, en FANPLAY TV y FootballClub.",
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-15-deportivo-fabril-real-aviles-industrial",
@@ -24924,7 +24929,12 @@
    "localAbbr": "FAB",
    "visitanteAbbr": "AVI",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-15-ponferradina-ud-logrones",
@@ -24944,7 +24954,12 @@
    "provisional": false,
    "localAbbr": "PFR",
    "visitanteAbbr": "LOG",
-   "etiqueta": "Grupo 1"
+   "etiqueta": "Grupo 1",
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-1-15-ath-rma",
@@ -25053,7 +25068,12 @@
    "localAbbr": "CAC",
    "visitanteAbbr": "RUN",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    0,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-15-sd-huesca-real-murcia",
@@ -25087,7 +25107,12 @@
    "provisional": false,
    "localAbbr": "HUE",
    "visitanteAbbr": "MUR",
-   "etiqueta": "Grupo 2"
+   "etiqueta": "Grupo 2",
+   "marcador": [
+    3,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-1-15-get-val",
@@ -25101,7 +25126,50 @@
    "canales": [
     "mliga2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    0,
+    3
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "65'",
+     "seg": 3871,
+     "j": "Pepelu",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "68'",
+     "seg": 4035,
+     "j": "Arnaut Danjuma",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "78'",
+     "seg": 4641,
+     "j": "Arnaut Danjuma",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "90'+2'",
+     "seg": 5400,
+     "j": "Sebastián Boselli",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-17-ceu-alb",
@@ -25116,7 +25184,13 @@
     "hyper2",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    0,
+    0
+   ],
+   "estado": "final",
+   "goles": []
   },
   {
    "id": "2627-2-17-spo-gra",
@@ -25132,7 +25206,32 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    0,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "r",
+     "min": "53'",
+     "seg": 3178,
+     "j": "",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "90'+5'",
+     "seg": 5400,
+     "j": "Hugo Guillamón",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-ud-ibiza-gimnastic-de-tarragona",
@@ -26040,7 +26139,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-1-16-elc-sev",
@@ -26054,7 +26153,7 @@
    "canales": [
     "mliga"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-16-ue-sant-andreu-alcorcon",
@@ -26905,6 +27004,51 @@
    ],
    "provisional": true,
    "localAbbr": "MAJ"
+  },
+  {
+   "id": "2627-3-1-16-de-final-arosa-sc-atm",
+   "liga": 3,
+   "jornada": "1/16 de Final",
+   "inicio": "2026-12-16T21:00:00+01:00",
+   "local": "Arosa SC",
+   "localId": "arosa-sc",
+   "visitante": "Atlético de Madrid",
+   "visitanteId": "atm",
+   "canales": [
+    "mcopa"
+   ],
+   "provisional": true,
+   "localAbbr": "ARO"
+  },
+  {
+   "id": "2627-3-1-16-de-final-mirandes-dep",
+   "liga": 3,
+   "jornada": "1/16 de Final",
+   "inicio": "2026-12-16T21:00:00+01:00",
+   "local": "Mirandés",
+   "localId": "mirandes",
+   "visitante": "RC Deportivo",
+   "visitanteId": "dep",
+   "canales": [
+    "mcopa"
+   ],
+   "provisional": true,
+   "localAbbr": "MIR"
+  },
+  {
+   "id": "2627-3-1-16-de-final-ue-sant-andreu-val",
+   "liga": 3,
+   "jornada": "1/16 de Final",
+   "inicio": "2026-12-16T21:00:00+01:00",
+   "local": "UE Sant Andreu",
+   "localId": "ue-sant-andreu",
+   "visitante": "Valencia CF",
+   "visitanteId": "val",
+   "canales": [
+    "mcopa"
+   ],
+   "provisional": true,
+   "localAbbr": "SAN"
   }
  ],
  "clasificacion": {
@@ -26933,23 +27077,23 @@
     ],
     [
      "atm",
-     15,
+     16,
      11,
-     1,
+     2,
      3,
      30,
      14,
-     34
+     35
     ],
     [
      "bet",
-     14,
+     15,
      8,
-     3,
+     4,
      3,
      21,
      17,
-     27
+     28
     ],
     [
      "sev",
@@ -27057,7 +27201,7 @@
      4,
      4,
      7,
-     12,
+     13,
      21,
      16
     ],
@@ -27078,7 +27222,7 @@
      4,
      8,
      8,
-     23,
+     24,
      13
     ],
     [
@@ -27147,6 +27291,16 @@
      31
     ],
     [
+     "gir",
+     17,
+     8,
+     4,
+     5,
+     28,
+     17,
+     28
+    ],
+    [
      "eib",
      16,
      8,
@@ -27165,16 +27319,6 @@
      19,
      10,
      28
-    ],
-    [
-     "gir",
-     16,
-     8,
-     3,
-     5,
-     28,
-     17,
-     27
     ],
     [
      "bur",
@@ -27218,13 +27362,13 @@
     ],
     [
      "vll",
-     16,
+     17,
      6,
-     4,
+     5,
      6,
      26,
      23,
-     22
+     23
     ],
     [
      "ovi",
@@ -27742,7 +27886,7 @@
   "5": {
    "grupos": {
     "Grupo 1": {
-     "tras": "Jornada 14",
+     "tras": "Jornada 15",
      "filas": [
       [
        "cd-lugo",
@@ -27757,13 +27901,13 @@
       ],
       [
        "ud-logrones",
-       14,
+       15,
        8,
+       4,
        3,
-       3,
-       26,
-       17,
        27,
+       18,
+       28,
        "UD Logroñés"
       ],
       [
@@ -27778,6 +27922,17 @@
        "Bilbao Athletic"
       ],
       [
+       "real-aviles-industrial",
+       15,
+       7,
+       3,
+       5,
+       29,
+       22,
+       24,
+       "Real Avilés Industrial"
+      ],
+      [
        "mirandes",
        14,
        7,
@@ -27787,6 +27942,17 @@
        14,
        23,
        "Mirandés"
+      ],
+      [
+       "ponferradina",
+       15,
+       5,
+       7,
+       3,
+       13,
+       12,
+       22,
+       "Ponferradina"
       ],
       [
        "racing-ferrol",
@@ -27800,17 +27966,6 @@
        "Racing Ferrol"
       ],
       [
-       "real-aviles-industrial",
-       14,
-       6,
-       3,
-       5,
-       27,
-       21,
-       21,
-       "Real Avilés Industrial"
-      ],
-      [
        "merida",
        14,
        6,
@@ -27822,15 +27977,15 @@
        "Mérida"
       ],
       [
-       "ponferradina",
-       14,
+       "real-union",
+       15,
        5,
        6,
-       3,
-       12,
-       11,
+       4,
+       24,
        21,
-       "Ponferradina"
+       21,
+       "Real Unión"
       ],
       [
        "barakaldo-cf",
@@ -27877,24 +28032,13 @@
        "Cultural Leonesa"
       ],
       [
-       "real-union",
-       14,
-       4,
-       6,
-       4,
-       22,
-       21,
-       18,
-       "Real Unión"
-      ],
-      [
        "cp-cacereno",
-       14,
+       15,
        5,
        3,
-       6,
+       7,
        12,
-       15,
+       17,
        18,
        "CP Cacereño"
       ],
@@ -27944,12 +28088,12 @@
       ],
       [
        "deportivo-fabril",
-       14,
+       15,
        3,
        4,
-       7,
-       18,
-       26,
+       8,
+       19,
+       28,
        13,
        "Deportivo Fabril"
       ],
@@ -27967,7 +28111,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 14",
+     "tras": "Jornada 15",
      "filas": [
       [
        "real-zaragoza",
@@ -27981,17 +28125,6 @@
        "Real Zaragoza"
       ],
       [
-       "villarreal-b",
-       15,
-       7,
-       7,
-       1,
-       32,
-       18,
-       28,
-       "Villarreal B"
-      ],
-      [
        "cartagena",
        15,
        8,
@@ -28001,6 +28134,17 @@
        16,
        28,
        "Cartagena"
+      ],
+      [
+       "villarreal-b",
+       15,
+       7,
+       7,
+       1,
+       32,
+       18,
+       28,
+       "Villarreal B"
       ],
       [
        "alcorcon",
@@ -28026,12 +28170,12 @@
       ],
       [
        "real-murcia",
-       14,
+       15,
        7,
        2,
-       5,
+       6,
+       17,
        16,
-       13,
        23,
        "Real Murcia"
       ],
@@ -28069,6 +28213,17 @@
        "Real Madrid Castilla"
       ],
       [
+       "sd-huesca",
+       15,
+       5,
+       6,
+       4,
+       18,
+       19,
+       21,
+       "SD Huesca"
+      ],
+      [
        "hercules",
        15,
        6,
@@ -28081,36 +28236,14 @@
       ],
       [
        "antequera",
-       14,
+       15,
        5,
        5,
-       4,
-       21,
-       18,
+       5,
+       22,
+       20,
        20,
        "Antequera"
-      ],
-      [
-       "sd-huesca",
-       14,
-       4,
-       6,
-       4,
-       15,
-       18,
-       18,
-       "SD Huesca"
-      ],
-      [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
       ],
       [
        "gimnastic-de-tarragona",
@@ -28122,6 +28255,17 @@
        20,
        17,
        "Gimnàstic de Tarragona"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "algeciras-cf",
@@ -28136,13 +28280,13 @@
       ],
       [
        "ce-europa",
-       14,
-       4,
+       15,
+       5,
        1,
        9,
-       12,
-       26,
-       13,
+       14,
+       27,
+       16,
        "CE Europa"
       ],
       [
@@ -28157,17 +28301,6 @@
        "Águilas FC"
       ],
       [
-       "juventud-torremolinos",
-       15,
-       2,
-       5,
-       8,
-       15,
-       27,
-       11,
-       "Juventud Torremolinos"
-      ],
-      [
        "cd-teruel",
        15,
        2,
@@ -28177,6 +28310,17 @@
        20,
        11,
        "CD Teruel"
+      ],
+      [
+       "juventud-torremolinos",
+       15,
+       2,
+       5,
+       8,
+       15,
+       27,
+       11,
+       "Juventud Torremolinos"
       ],
       [
        "rayo-majadahonda",
@@ -28596,9 +28740,114 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-06T20:07:47+01:00",
-  "cambio": "2026-12-06T20:07:47+01:00",
+  "comprobado": "2026-12-06T21:07:41+01:00",
+  "cambio": "2026-12-06T21:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-06T21:07:41+01:00",
+    "nuevos": 3,
+    "horas": 0,
+    "canales": 7,
+    "resultados": 8,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Mirandés – RC Deportivo",
+     "Nuevo partido: UE Sant Andreu – Valencia CF",
+     "Nuevo partido: Arosa SC – Atlético de Madrid",
+     "Resultado: Getafe CF 0-3 Valencia CF",
+     "Resultado: AD Ceuta FC 0-0 Albacete BP",
+     "Resultado: Real Sporting 0-0 Granada CF",
+     "Canal confirmado: Elche CF – Sevilla FC",
+     "Canal confirmado: UD Almería – Albacete BP",
+     "Resultado: CP Cacereño 0-2 Real Unión",
+     "Resultado: Deportivo Fabril 1-2 Real Avilés Industrial",
+     "Resultado: Ponferradina 1-1 UD Logroñés",
+     "Resultado: SD Huesca 3-1 Real Murcia",
+     "Resultado: Antequera 1-2 CE Europa"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-15-get-val",
+       "t": "Getafe CF 0-3 Valencia CF"
+      },
+      {
+       "id": "2627-2-17-ceu-alb",
+       "t": "AD Ceuta FC 0-0 Albacete BP"
+      },
+      {
+       "id": "2627-2-17-spo-gra",
+       "t": "Real Sporting 0-0 Granada CF"
+      },
+      {
+       "id": "2627-5-15-cp-cacereno-real-union",
+       "t": "CP Cacereño 0-2 Real Unión"
+      },
+      {
+       "id": "2627-5-15-deportivo-fabril-real-aviles-industrial",
+       "t": "Deportivo Fabril 1-2 Real Avilés Industrial"
+      },
+      {
+       "id": "2627-5-15-ponferradina-ud-logrones",
+       "t": "Ponferradina 1-1 UD Logroñés"
+      },
+      {
+       "id": "2627-5-15-sd-huesca-real-murcia",
+       "t": "SD Huesca 3-1 Real Murcia"
+      },
+      {
+       "id": "2627-5-15-antequera-ce-europa",
+       "t": "Antequera 1-2 CE Europa"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      },
+      {
+       "id": "2627-1-16-elc-sev",
+       "t": "Elche CF – Sevilla FC · confirmado"
+      },
+      {
+       "id": "2627-2-18-alm-alb",
+       "t": "UD Almería – Albacete BP · confirmado"
+      },
+      {
+       "id": "2627-3-1-16-de-final-mirandes-dep",
+       "t": "Mirandés – RC Deportivo"
+      },
+      {
+       "id": "2627-3-1-16-de-final-ue-sant-andreu-val",
+       "t": "UE Sant Andreu – Valencia CF"
+      },
+      {
+       "id": "2627-3-1-16-de-final-arosa-sc-atm",
+       "t": "Arosa SC – Atlético de Madrid"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-3-1-16-de-final-mirandes-dep",
+       "t": "Mirandés – RC Deportivo (Copa)"
+      },
+      {
+       "id": "2627-3-1-16-de-final-ue-sant-andreu-val",
+       "t": "UE Sant Andreu – Valencia CF (Copa)"
+      },
+      {
+       "id": "2627-3-1-16-de-final-arosa-sc-atm",
+       "t": "Arosa SC – Atlético de Madrid (Copa)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-06T20:07:47+01:00",
     "nuevos": 1,
@@ -29210,36 +29459,6 @@
       {
        "id": "2627-1-15-bar-cel",
        "t": "FC Barcelona 4-1 RC Celta"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-05T23:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 1,
-    "tablas": [
-     "Primera"
-    ],
-    "detalle": [
-     "Resultado: CD Tenerife 1-1 CD Eldense"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-2-17-ten-eld",
-       "t": "CD Tenerife 1-1 CD Eldense"
       }
      ],
      "canales": [
