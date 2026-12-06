@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T02:07:41+01:00",
+ "actualizado": "2026-12-06T03:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -27789,7 +27789,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 15",
+     "tras": "Jornada 14",
      "filas": [
       [
        "real-zaragoza",
@@ -27803,17 +27803,6 @@
        "Real Zaragoza"
       ],
       [
-       "cartagena",
-       15,
-       8,
-       4,
-       3,
-       27,
-       16,
-       28,
-       "Cartagena"
-      ],
-      [
        "villarreal-b",
        15,
        7,
@@ -27823,6 +27812,17 @@
        18,
        28,
        "Villarreal B"
+      ],
+      [
+       "cartagena",
+       15,
+       8,
+       4,
+       3,
+       27,
+       16,
+       28,
+       "Cartagena"
       ],
       [
        "alcorcon",
@@ -27891,17 +27891,6 @@
        "Hércules"
       ],
       [
-       "real-madrid-castilla",
-       14,
-       5,
-       5,
-       4,
-       16,
-       15,
-       20,
-       "Real Madrid Castilla"
-      ],
-      [
        "antequera",
        14,
        5,
@@ -27911,6 +27900,17 @@
        18,
        20,
        "Antequera"
+      ],
+      [
+       "real-madrid-castilla",
+       14,
+       5,
+       5,
+       4,
+       16,
+       15,
+       20,
+       "Real Madrid Castilla"
       ],
       [
        "sd-huesca",
@@ -27924,17 +27924,6 @@
        "SD Huesca"
       ],
       [
-       "gimnastic-de-tarragona",
-       14,
-       4,
-       5,
-       5,
-       18,
-       20,
-       17,
-       "Gimnàstic de Tarragona"
-      ],
-      [
        "atletico-madrileno",
        14,
        4,
@@ -27944,6 +27933,17 @@
        23,
        17,
        "Atlético Madrileño"
+      ],
+      [
+       "gimnastic-de-tarragona",
+       14,
+       4,
+       5,
+       5,
+       18,
+       20,
+       17,
+       "Gimnàstic de Tarragona"
       ],
       [
        "algeciras-cf",
@@ -27979,17 +27979,6 @@
        "Águilas FC"
       ],
       [
-       "cd-teruel",
-       15,
-       2,
-       5,
-       8,
-       6,
-       20,
-       11,
-       "CD Teruel"
-      ],
-      [
        "juventud-torremolinos",
        15,
        2,
@@ -27999,6 +27988,17 @@
        27,
        11,
        "Juventud Torremolinos"
+      ],
+      [
+       "cd-teruel",
+       15,
+       2,
+       5,
+       8,
+       6,
+       20,
+       11,
+       "CD Teruel"
       ],
       [
        "rayo-majadahonda",
@@ -28418,9 +28418,32 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-06T02:07:41+01:00",
-  "cambio": "2026-12-06T02:07:41+01:00",
+  "comprobado": "2026-12-06T03:07:46+01:00",
+  "cambio": "2026-12-06T03:07:46+01:00",
   "historial": [
+   {
+    "hora": "2026-12-06T03:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-06T02:07:41+01:00",
     "nuevos": 0,
@@ -29155,27 +29178,6 @@
     ],
     "detalle": [],
     "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-05T06:07:40+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
     "items": {
      "resultados": [],
      "canales": [
