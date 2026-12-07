@@ -28896,9 +28896,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-07T15:07:45+01:00",
+  "comprobado": "2026-12-07T16:07:44+01:00",
   "cambio": "2026-12-07T15:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-07T16:07:44+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-07T15:07:45+01:00",
     "nuevos": 0,
@@ -29604,31 +29620,6 @@
        "t": "Reus FC Reddis – Real Sociedad (Copa)"
       }
      ]
-    }
-   },
-   {
-    "hora": "2026-12-06T18:05:39+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
     }
    }
   ]
