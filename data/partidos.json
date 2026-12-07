@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T18:07:43+01:00",
+ "actualizado": "2026-12-07T19:07:51+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -25504,7 +25504,77 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    4,
+    3
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "5'",
+     "seg": 270,
+     "j": "Borja Vázquez",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "27'",
+     "seg": 1562,
+     "j": "Alberto Dadie",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "29'",
+     "seg": 1713,
+     "j": "Urko Izeta",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "59'",
+     "seg": 3539,
+     "j": "Alex Fores",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "61'",
+     "seg": 3630,
+     "j": "Pablo Galdames",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "78'",
+     "seg": 4639,
+     "j": "García Pascual",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+5'",
+     "seg": 5400,
+     "j": "Jon Karrikaburu",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-mirandes-cd-extremadura",
@@ -26487,7 +26557,7 @@
    "canales": [
     "mliga"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-18-ovi-rsb",
@@ -26502,7 +26572,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-16-aguilas-fc-villarreal-b",
@@ -26517,7 +26587,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "AGU",
    "visitanteAbbr": "VIB",
    "etiqueta": "Grupo 2",
@@ -26536,7 +26606,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "COR",
    "visitanteAbbr": "LOG",
    "etiqueta": "Grupo 1",
@@ -26562,7 +26632,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "RUN",
    "visitanteAbbr": "PON",
    "etiqueta": "Grupo 1",
@@ -26583,7 +26653,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "UNI",
    "visitanteAbbr": "PFR",
    "etiqueta": "Grupo 1"
@@ -27205,6 +27275,20 @@
     "mcopa"
    ],
    "provisional": true
+  },
+  {
+   "id": "2627-3-1-16-de-final-cad-spo",
+   "liga": 3,
+   "jornada": "1/16 de Final",
+   "inicio": "2026-12-17T19:00:00+01:00",
+   "local": "Cádiz CF",
+   "localId": "cad",
+   "visitante": "Real Sporting",
+   "visitanteId": "spo",
+   "canales": [
+    "mcopa"
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
@@ -27457,6 +27541,16 @@
      30
     ],
     [
+     "bur",
+     17,
+     9,
+     3,
+     5,
+     25,
+     23,
+     30
+    ],
+    [
      "eib",
      16,
      8,
@@ -27477,34 +27571,24 @@
      28
     ],
     [
-     "bur",
+     "cor",
      17,
      8,
-     4,
-     5,
-     24,
-     23,
-     28
-    ],
-    [
-     "cor",
-     16,
-     8,
-     2,
+     3,
      6,
      31,
      26,
-     26
+     27
     ],
     [
      "lpa",
-     16,
+     17,
      8,
-     2,
+     3,
      6,
      25,
      23,
-     26
+     27
     ],
     [
      "spo",
@@ -27597,16 +27681,6 @@
      16
     ],
     [
-     "cad",
-     17,
-     3,
-     6,
-     8,
-     24,
-     25,
-     15
-    ],
-    [
      "clb",
      17,
      3,
@@ -27615,6 +27689,16 @@
      22,
      30,
      15
+    ],
+    [
+     "cad",
+     17,
+     3,
+     5,
+     9,
+     24,
+     26,
+     14
     ],
     [
      "and",
@@ -28896,9 +28980,75 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-07T18:07:43+01:00",
-  "cambio": "2026-12-07T18:07:43+01:00",
+  "comprobado": "2026-12-07T19:07:51+01:00",
+  "cambio": "2026-12-07T19:07:51+01:00",
   "historial": [
+   {
+    "hora": "2026-12-07T19:07:51+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 7,
+    "resultados": 1,
+    "tablas": [
+     "Segunda"
+    ],
+    "detalle": [
+     "Nuevo partido: Cádiz CF – Real Sporting",
+     "Resultado: Burgos CF 4-3 Cádiz CF",
+     "Canal confirmado: Málaga CF – FC Barcelona",
+     "Canal confirmado: Real Oviedo – Real Sociedad B",
+     "Canal confirmado: Real Unión – Pontevedra",
+     "Canal confirmado: Unionistas de Salamanca – Ponferradina",
+     "Canal confirmado: Águilas FC – Villarreal B",
+     "Canal confirmado: CD Coria – UD Logroñés"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-2-17-bur-cad",
+       "t": "Burgos CF 4-3 Cádiz CF"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-mal-bar",
+       "t": "Málaga CF – FC Barcelona · confirmado"
+      },
+      {
+       "id": "2627-2-18-ovi-rsb",
+       "t": "Real Oviedo – Real Sociedad B · confirmado"
+      },
+      {
+       "id": "2627-5-16-real-union-pontevedra",
+       "t": "Real Unión – Pontevedra · confirmado"
+      },
+      {
+       "id": "2627-5-16-unionistas-de-salamanca-ponferradina",
+       "t": "Unionistas de Salamanca – Ponferradina · confirmado"
+      },
+      {
+       "id": "2627-5-16-aguilas-fc-villarreal-b",
+       "t": "Águilas FC – Villarreal B · confirmado"
+      },
+      {
+       "id": "2627-5-16-cd-coria-ud-logrones",
+       "t": "CD Coria – UD Logroñés · confirmado"
+      },
+      {
+       "id": "2627-3-1-16-de-final-cad-spo",
+       "t": "Cádiz CF – Real Sporting"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-3-1-16-de-final-cad-spo",
+       "t": "Cádiz CF – Real Sporting (Copa)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-07T18:07:43+01:00",
     "nuevos": 0,
@@ -29479,111 +29629,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-06T21:07:41+01:00",
-    "nuevos": 3,
-    "horas": 0,
-    "canales": 7,
-    "resultados": 8,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Mirandés – RC Deportivo",
-     "Nuevo partido: UE Sant Andreu – Valencia CF",
-     "Nuevo partido: Arosa SC – Atlético de Madrid",
-     "Resultado: Getafe CF 0-3 Valencia CF",
-     "Resultado: AD Ceuta FC 0-0 Albacete BP",
-     "Resultado: Real Sporting 0-0 Granada CF",
-     "Canal confirmado: Elche CF – Sevilla FC",
-     "Canal confirmado: UD Almería – Albacete BP",
-     "Resultado: CP Cacereño 0-2 Real Unión",
-     "Resultado: Deportivo Fabril 1-2 Real Avilés Industrial",
-     "Resultado: Ponferradina 1-1 UD Logroñés",
-     "Resultado: SD Huesca 3-1 Real Murcia",
-     "Resultado: Antequera 1-2 CE Europa"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-15-get-val",
-       "t": "Getafe CF 0-3 Valencia CF"
-      },
-      {
-       "id": "2627-2-17-ceu-alb",
-       "t": "AD Ceuta FC 0-0 Albacete BP"
-      },
-      {
-       "id": "2627-2-17-spo-gra",
-       "t": "Real Sporting 0-0 Granada CF"
-      },
-      {
-       "id": "2627-5-15-cp-cacereno-real-union",
-       "t": "CP Cacereño 0-2 Real Unión"
-      },
-      {
-       "id": "2627-5-15-deportivo-fabril-real-aviles-industrial",
-       "t": "Deportivo Fabril 1-2 Real Avilés Industrial"
-      },
-      {
-       "id": "2627-5-15-ponferradina-ud-logrones",
-       "t": "Ponferradina 1-1 UD Logroñés"
-      },
-      {
-       "id": "2627-5-15-sd-huesca-real-murcia",
-       "t": "SD Huesca 3-1 Real Murcia"
-      },
-      {
-       "id": "2627-5-15-antequera-ce-europa",
-       "t": "Antequera 1-2 CE Europa"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      },
-      {
-       "id": "2627-1-16-elc-sev",
-       "t": "Elche CF – Sevilla FC · confirmado"
-      },
-      {
-       "id": "2627-2-18-alm-alb",
-       "t": "UD Almería – Albacete BP · confirmado"
-      },
-      {
-       "id": "2627-3-1-16-de-final-mirandes-dep",
-       "t": "Mirandés – RC Deportivo"
-      },
-      {
-       "id": "2627-3-1-16-de-final-ue-sant-andreu-val",
-       "t": "UE Sant Andreu – Valencia CF"
-      },
-      {
-       "id": "2627-3-1-16-de-final-arosa-sc-atm",
-       "t": "Arosa SC – Atlético de Madrid"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-3-1-16-de-final-mirandes-dep",
-       "t": "Mirandés – RC Deportivo (Copa)"
-      },
-      {
-       "id": "2627-3-1-16-de-final-ue-sant-andreu-val",
-       "t": "UE Sant Andreu – Valencia CF (Copa)"
-      },
-      {
-       "id": "2627-3-1-16-de-final-arosa-sc-atm",
-       "t": "Arosa SC – Atlético de Madrid (Copa)"
-      }
-     ]
     }
    }
   ]
