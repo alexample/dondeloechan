@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T07:07:49+01:00",
+ "actualizado": "2026-12-07T08:07:40+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28277,17 +28277,6 @@
        "Real Zaragoza"
       ],
       [
-       "villarreal-b",
-       15,
-       7,
-       7,
-       1,
-       32,
-       18,
-       28,
-       "Villarreal B"
-      ],
-      [
        "cartagena",
        15,
        8,
@@ -28297,6 +28286,17 @@
        16,
        28,
        "Cartagena"
+      ],
+      [
+       "villarreal-b",
+       15,
+       7,
+       7,
+       1,
+       32,
+       18,
+       28,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -28398,17 +28398,6 @@
        "Antequera"
       ],
       [
-       "atletico-madrileno",
-       14,
-       4,
-       5,
-       5,
-       23,
-       23,
-       17,
-       "Atlético Madrileño"
-      ],
-      [
        "gimnastic-de-tarragona",
        15,
        4,
@@ -28418,6 +28407,17 @@
        22,
        17,
        "Gimnàstic de Tarragona"
+      ],
+      [
+       "atletico-madrileno",
+       14,
+       4,
+       5,
+       5,
+       23,
+       23,
+       17,
+       "Atlético Madrileño"
       ],
       [
        "algeciras-cf",
@@ -28453,17 +28453,6 @@
        "Águilas FC"
       ],
       [
-       "juventud-torremolinos",
-       15,
-       2,
-       5,
-       8,
-       15,
-       27,
-       11,
-       "Juventud Torremolinos"
-      ],
-      [
        "cd-teruel",
        15,
        2,
@@ -28473,6 +28462,17 @@
        20,
        11,
        "CD Teruel"
+      ],
+      [
+       "juventud-torremolinos",
+       15,
+       2,
+       5,
+       8,
+       15,
+       27,
+       11,
+       "Juventud Torremolinos"
       ],
       [
        "rayo-majadahonda",
@@ -28892,9 +28892,32 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-07T07:07:49+01:00",
-  "cambio": "2026-12-07T07:07:49+01:00",
+  "comprobado": "2026-12-07T08:07:40+01:00",
+  "cambio": "2026-12-07T08:07:40+01:00",
   "historial": [
+   {
+    "hora": "2026-12-07T08:07:40+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-07T07:07:49+01:00",
     "nuevos": 0,
@@ -29622,31 +29645,6 @@
       {
        "id": "2627-1-16-lev-ala",
        "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-06T09:07:47+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      },
-      {
-       "id": "2627-2-17-clb-mll",
-       "t": "Celta Fortuna – RCD Mallorca"
       }
      ],
      "horas": [],
