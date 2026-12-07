@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T14:07:43+01:00",
+ "actualizado": "2026-12-07T15:07:45+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -25465,7 +25465,6 @@
    "localAbbr": "ATM",
    "visitanteAbbr": "MAJ",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     2,
     1
@@ -28897,9 +28896,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-07T14:07:43+01:00",
-  "cambio": "2026-12-07T14:07:43+01:00",
+  "comprobado": "2026-12-07T15:07:45+01:00",
+  "cambio": "2026-12-07T15:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-07T15:07:45+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-07T14:07:43+01:00",
     "nuevos": 0,
@@ -29604,31 +29619,6 @@
     ],
     "detalle": [],
     "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-06T17:07:47+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 23,
     "items": {
      "resultados": [],
      "canales": [
