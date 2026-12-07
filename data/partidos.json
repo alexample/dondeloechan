@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T15:07:45+01:00",
+ "actualizado": "2026-12-07T17:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -26380,7 +26380,7 @@
    "canales": [
     "mliga"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-18-cad-sab",
@@ -26396,7 +26396,7 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-16-algeciras-cf-cd-teruel",
@@ -26411,7 +26411,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ALG",
    "visitanteAbbr": "TER",
    "etiqueta": "Grupo 2",
@@ -26432,7 +26432,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "LUG",
    "visitanteAbbr": "CUL",
    "etiqueta": "Grupo 1"
@@ -26450,7 +26450,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "MIR",
    "visitanteAbbr": "FAB",
    "etiqueta": "Grupo 1",
@@ -26469,7 +26469,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ZAM",
    "visitanteAbbr": "BAR",
    "etiqueta": "Grupo 1",
@@ -27478,12 +27478,12 @@
     ],
     [
      "bur",
-     16,
+     17,
      8,
      3,
-     5,
-     21,
-     20,
+     6,
+     22,
+     22,
      27
     ],
     [
@@ -27577,6 +27577,16 @@
      19
     ],
     [
+     "cad",
+     17,
+     4,
+     5,
+     8,
+     23,
+     23,
+     17
+    ],
+    [
      "alb",
      17,
      5,
@@ -27605,16 +27615,6 @@
      22,
      30,
      15
-    ],
-    [
-     "cad",
-     16,
-     3,
-     5,
-     8,
-     21,
-     22,
-     14
     ],
     [
      "and",
@@ -28896,9 +28896,59 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-07T16:07:44+01:00",
-  "cambio": "2026-12-07T15:07:45+01:00",
+  "comprobado": "2026-12-07T17:07:43+01:00",
+  "cambio": "2026-12-07T17:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-07T17:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 6,
+    "resultados": 0,
+    "tablas": [
+     "Segunda"
+    ],
+    "detalle": [
+     "Canal confirmado: Villarreal CF – Rayo Vallecano",
+     "Canal confirmado: Cádiz CF – CE Sabadell",
+     "Canal confirmado: CD Lugo – Cultural Leonesa",
+     "Canal confirmado: Mirandés – Deportivo Fabril",
+     "Canal confirmado: Zamora – Barakaldo CF",
+     "Canal confirmado: Algeciras CF – CD Teruel"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-vil-ray",
+       "t": "Villarreal CF – Rayo Vallecano · confirmado"
+      },
+      {
+       "id": "2627-2-18-cad-sab",
+       "t": "Cádiz CF – CE Sabadell · confirmado"
+      },
+      {
+       "id": "2627-5-16-cd-lugo-cultural-leonesa",
+       "t": "CD Lugo – Cultural Leonesa · confirmado"
+      },
+      {
+       "id": "2627-5-16-mirandes-deportivo-fabril",
+       "t": "Mirandés – Deportivo Fabril · confirmado"
+      },
+      {
+       "id": "2627-5-16-zamora-barakaldo-cf",
+       "t": "Zamora – Barakaldo CF · confirmado"
+      },
+      {
+       "id": "2627-5-16-algeciras-cf-cd-teruel",
+       "t": "Algeciras CF – CD Teruel · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-07T16:07:44+01:00",
     "nuevos": 0,
@@ -29548,76 +29598,6 @@
       {
        "id": "2627-3-1-16-de-final-rayo-majadahonda-osa",
        "t": "Rayo Majadahonda – CA Osasuna (Copa)"
-      }
-     ]
-    }
-   },
-   {
-    "hora": "2026-12-06T19:07:51+01:00",
-    "nuevos": 3,
-    "horas": 0,
-    "canales": 6,
-    "resultados": 2,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Girona FC – Deportivo Alavés",
-     "Nuevo partido: CD Castellón – Albacete BP",
-     "Nuevo partido: Reus FC Reddis – Real Sociedad",
-     "Resultado: Athletic Club 1-1 Real Madrid",
-     "Resultado: CD Castellón 2-0 UD Almería",
-     "Canal confirmado: Rayo Majadahonda – SD Huesca"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-15-ath-rma",
-       "t": "Athletic Club 1-1 Real Madrid"
-      },
-      {
-       "id": "2627-2-17-cas-alm",
-       "t": "CD Castellón 2-0 UD Almería"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      },
-      {
-       "id": "2627-5-16-rayo-majadahonda-sd-huesca",
-       "t": "Rayo Majadahonda – SD Huesca · confirmado"
-      },
-      {
-       "id": "2627-3-1-16-de-final-gir-ala",
-       "t": "Girona FC – Deportivo Alavés"
-      },
-      {
-       "id": "2627-3-1-16-de-final-cas-alb",
-       "t": "CD Castellón – Albacete BP"
-      },
-      {
-       "id": "2627-3-1-16-de-final-reus-fc-reddis-rso",
-       "t": "Reus FC Reddis – Real Sociedad"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-3-1-16-de-final-gir-ala",
-       "t": "Girona FC – Deportivo Alavés (Copa)"
-      },
-      {
-       "id": "2627-3-1-16-de-final-cas-alb",
-       "t": "CD Castellón – Albacete BP (Copa)"
-      },
-      {
-       "id": "2627-3-1-16-de-final-reus-fc-reddis-rso",
-       "t": "Reus FC Reddis – Real Sociedad (Copa)"
       }
      ]
     }
