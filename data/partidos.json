@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T08:07:40+01:00",
+ "actualizado": "2026-12-07T13:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -26328,7 +26328,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "CAR",
    "visitanteAbbr": "ATM",
    "etiqueta": "Grupo 2"
@@ -28892,9 +28892,36 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-07T12:07:46+01:00",
-  "cambio": "2026-12-07T08:07:40+01:00",
+  "comprobado": "2026-12-07T13:07:47+01:00",
+  "cambio": "2026-12-07T13:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-07T13:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Cartagena – Atlético Madrileño"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      },
+      {
+       "id": "2627-5-16-cartagena-atletico-madrileno",
+       "t": "Cartagena – Atlético Madrileño · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-07T12:07:46+01:00",
     "nuevos": 0,
@@ -29591,46 +29618,6 @@
       {
        "id": "2627-2-17-clb-mll",
        "t": "Celta Fortuna 0-1 RCD Mallorca"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-06T15:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 3,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Arenas Club 1-1 CD Lugo",
-     "Resultado: UD Ourense 1-1 CD Coria",
-     "Resultado: Real Madrid Castilla 0-0 Real Jaén"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-5-15-arenas-club-cd-lugo",
-       "t": "Arenas Club 1-1 CD Lugo"
-      },
-      {
-       "id": "2627-5-15-ud-ourense-cd-coria",
-       "t": "UD Ourense 1-1 CD Coria"
-      },
-      {
-       "id": "2627-5-15-real-madrid-castilla-real-jaen",
-       "t": "Real Madrid Castilla 0-0 Real Jaén"
       }
      ],
      "canales": [
