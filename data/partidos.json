@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T17:07:43+01:00",
+ "actualizado": "2026-12-07T18:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -27480,11 +27480,11 @@
      "bur",
      17,
      8,
-     3,
-     6,
-     22,
-     22,
-     27
+     4,
+     5,
+     24,
+     23,
+     28
     ],
     [
      "cor",
@@ -27577,16 +27577,6 @@
      19
     ],
     [
-     "cad",
-     17,
-     4,
-     5,
-     8,
-     23,
-     23,
-     17
-    ],
-    [
      "alb",
      17,
      5,
@@ -27605,6 +27595,16 @@
      20,
      30,
      16
+    ],
+    [
+     "cad",
+     17,
+     3,
+     6,
+     8,
+     24,
+     25,
+     15
     ],
     [
      "clb",
@@ -28896,9 +28896,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-07T17:07:43+01:00",
-  "cambio": "2026-12-07T17:07:43+01:00",
+  "comprobado": "2026-12-07T18:07:43+01:00",
+  "cambio": "2026-12-07T18:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-07T18:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Segunda"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-07T17:07:43+01:00",
     "nuevos": 0,
@@ -29564,40 +29582,6 @@
       {
        "id": "2627-3-1-16-de-final-arosa-sc-atm",
        "t": "Arosa SC – Atlético de Madrid (Copa)"
-      }
-     ]
-    }
-   },
-   {
-    "hora": "2026-12-06T20:07:47+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [
-     "Primera"
-    ],
-    "detalle": [
-     "Nuevo partido: Rayo Majadahonda – CA Osasuna"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      },
-      {
-       "id": "2627-3-1-16-de-final-rayo-majadahonda-osa",
-       "t": "Rayo Majadahonda – CA Osasuna"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-3-1-16-de-final-rayo-majadahonda-osa",
-       "t": "Rayo Majadahonda – CA Osasuna (Copa)"
       }
      ]
     }
