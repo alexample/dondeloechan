@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T12:07:45+01:00",
+ "actualizado": "2026-12-08T14:07:45+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -25968,6 +25968,21 @@
    "visitanteAbbr": "SHA"
   },
   {
+   "id": "2627-1-8-ray-ath",
+   "liga": 1,
+   "jornada": "8",
+   "inicio": "2026-12-09T20:00:00+01:00",
+   "local": "Rayo Vallecano",
+   "localId": "ray",
+   "visitante": "Athletic Club",
+   "visitanteId": "ath",
+   "canales": [
+    "daznll",
+    "daznfree"
+   ],
+   "provisional": false
+  },
+  {
    "id": "2627-2-13-and-mll",
    "liga": 2,
    "jornada": "13",
@@ -26982,7 +26997,7 @@
    "canales": [
     "daznll"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-18-eib-spo",
@@ -26998,7 +27013,7 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-16-cd-extremadura-arenas-club",
@@ -29433,9 +29448,48 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-08T13:07:48+01:00",
-  "cambio": "2026-12-08T12:07:45+01:00",
+  "comprobado": "2026-12-08T14:07:45+01:00",
+  "cambio": "2026-12-08T14:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-08T14:07:45+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: Rayo Vallecano – Athletic Club",
+     "Canal confirmado: Rayo Vallecano – Athletic Club",
+     "Canal confirmado: Atlético de Madrid – Valencia CF",
+     "Canal confirmado: SD Eibar – Real Sporting"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-8-ray-ath",
+       "t": "Rayo Vallecano – Athletic Club"
+      },
+      {
+       "id": "2627-1-16-atm-val",
+       "t": "Atlético de Madrid – Valencia CF · confirmado"
+      },
+      {
+       "id": "2627-2-18-eib-spo",
+       "t": "SD Eibar – Real Sporting · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-8-ray-ath",
+       "t": "Rayo Vallecano – Athletic Club (Primera)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-08T13:07:48+01:00",
     "nuevos": 0,
@@ -30163,22 +30217,6 @@
        "t": "Algeciras CF – CD Teruel · confirmado"
       }
      ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-07T16:07:44+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
      "horas": [],
      "nuevos": []
     }
