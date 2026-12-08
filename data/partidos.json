@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T09:07:47+01:00",
+ "actualizado": "2026-12-08T10:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28818,17 +28818,6 @@
        "Real Zaragoza"
       ],
       [
-       "villarreal-b",
-       15,
-       7,
-       7,
-       1,
-       32,
-       18,
-       28,
-       "Villarreal B"
-      ],
-      [
        "cartagena",
        15,
        8,
@@ -28838,6 +28827,17 @@
        16,
        28,
        "Cartagena"
+      ],
+      [
+       "villarreal-b",
+       15,
+       7,
+       7,
+       1,
+       32,
+       18,
+       28,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -28994,17 +28994,6 @@
        "Águilas FC"
       ],
       [
-       "juventud-torremolinos",
-       15,
-       2,
-       5,
-       8,
-       15,
-       27,
-       11,
-       "Juventud Torremolinos"
-      ],
-      [
        "cd-teruel",
        15,
        2,
@@ -29014,6 +29003,17 @@
        20,
        11,
        "CD Teruel"
+      ],
+      [
+       "juventud-torremolinos",
+       15,
+       2,
+       5,
+       8,
+       15,
+       27,
+       11,
+       "Juventud Torremolinos"
       ],
       [
        "rayo-majadahonda",
@@ -29433,9 +29433,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-08T09:07:47+01:00",
-  "cambio": "2026-12-08T09:07:47+01:00",
+  "comprobado": "2026-12-08T10:07:43+01:00",
+  "cambio": "2026-12-08T10:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-08T10:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-08T09:07:47+01:00",
     "nuevos": 0,
@@ -30184,27 +30202,6 @@
       {
        "id": "2627-5-16-cartagena-atletico-madrileno",
        "t": "Cartagena – Atlético Madrileño · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-07T12:07:46+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
       }
      ],
      "horas": [],
