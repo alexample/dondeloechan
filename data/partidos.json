@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T10:07:43+01:00",
+ "actualizado": "2026-12-08T12:07:45+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -26944,7 +26944,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "BIL",
    "visitanteAbbr": "OUR",
    "etiqueta": "Grupo 1",
@@ -26965,7 +26965,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "RFE",
    "visitanteAbbr": "CAC",
    "etiqueta": "Grupo 1"
@@ -29433,9 +29433,37 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-08T11:07:42+01:00",
-  "cambio": "2026-12-08T10:07:43+01:00",
+  "comprobado": "2026-12-08T12:07:45+01:00",
+  "cambio": "2026-12-08T12:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-08T12:07:45+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Bilbao Athletic – UD Ourense",
+     "Canal confirmado: Racing Ferrol – CP Cacereño"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-5-16-bilbao-athletic-ud-ourense",
+       "t": "Bilbao Athletic – UD Ourense · confirmado"
+      },
+      {
+       "id": "2627-5-16-racing-ferrol-cp-cacereno",
+       "t": "Racing Ferrol – CP Cacereño · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-08T11:07:42+01:00",
     "nuevos": 0,
@@ -30152,48 +30180,6 @@
      "resultados": [],
      "canales": [],
      "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-07T14:07:43+01:00",
-    "nuevos": 0,
-    "horas": 1,
-    "canales": 3,
-    "resultados": 1,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Canal confirmado: Levante UD – Deportivo Alavés",
-     "Canal confirmado: CD Leganés – AD Ceuta FC",
-     "Nueva hora: FC Andorra – CD Tenerife, 17/12 19:00",
-     "Resultado: Atlético Madrileño 2-1 Rayo Majadahonda"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-5-15-atletico-madrileno-rayo-majadahonda",
-       "t": "Atlético Madrileño 2-1 Rayo Majadahonda"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      },
-      {
-       "id": "2627-2-18-leg-ceu",
-       "t": "CD Leganés – AD Ceuta FC · confirmado"
-      }
-     ],
-     "horas": [
-      {
-       "id": "2627-3-1-16-de-final-and-ten",
-       "t": "FC Andorra – CD Tenerife: 17/12 a las 19:00"
-      }
-     ],
      "nuevos": []
     }
    }
