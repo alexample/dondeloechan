@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T14:07:45+01:00",
+ "actualizado": "2026-12-08T16:07:52+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -27028,7 +27028,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "EXT",
    "visitanteAbbr": "ARE",
    "etiqueta": "Grupo 1",
@@ -27049,7 +27049,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "MUR",
    "visitanteAbbr": "JAE",
    "etiqueta": "Grupo 2"
@@ -29448,9 +29448,37 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-08T15:07:50+01:00",
-  "cambio": "2026-12-08T14:07:45+01:00",
+  "comprobado": "2026-12-08T16:07:52+01:00",
+  "cambio": "2026-12-08T16:07:52+01:00",
   "historial": [
+   {
+    "hora": "2026-12-08T16:07:52+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Real Murcia – Real Jaén",
+     "Canal confirmado: CD Extremadura – Arenas Club"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-5-16-real-murcia-real-jaen",
+       "t": "Real Murcia – Real Jaén · confirmado"
+      },
+      {
+       "id": "2627-5-16-cd-extremadura-arenas-club",
+       "t": "CD Extremadura – Arenas Club · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-08T15:07:50+01:00",
     "nuevos": 0,
@@ -30167,24 +30195,6 @@
        "t": "Cádiz CF – Real Sporting (Copa)"
       }
      ]
-    }
-   },
-   {
-    "hora": "2026-12-07T18:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Segunda"
-    ],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
     }
    }
   ]
