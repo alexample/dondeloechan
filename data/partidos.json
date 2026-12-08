@@ -29433,9 +29433,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-08T10:07:43+01:00",
+  "comprobado": "2026-12-08T11:07:42+01:00",
   "cambio": "2026-12-08T10:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-08T11:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-08T10:07:43+01:00",
     "nuevos": 0,
@@ -30178,33 +30194,6 @@
        "t": "FC Andorra – CD Tenerife: 17/12 a las 19:00"
       }
      ],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-07T13:07:47+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: Cartagena – Atlético Madrileño"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      },
-      {
-       "id": "2627-5-16-cartagena-atletico-madrileno",
-       "t": "Cartagena – Atlético Madrileño · confirmado"
-      }
-     ],
-     "horas": [],
      "nuevos": []
     }
    }
