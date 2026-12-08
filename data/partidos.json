@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T21:23:16+01:00",
+ "actualizado": "2026-12-08T23:07:51+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -25964,7 +25964,81 @@
    ],
    "provisional": false,
    "localAbbr": "AEK",
-   "visitanteAbbr": "GAL"
+   "visitanteAbbr": "GAL",
+   "goles": [
+    {
+     "t": "g",
+     "min": "25'",
+     "seg": 1493,
+     "j": "Luka Jovic",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "41'",
+     "seg": 2450,
+     "j": "Lucas Torreira",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "49'",
+     "seg": 2887,
+     "j": "Baris Alper Yilmaz",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "66'",
+     "seg": 3953,
+     "j": "Zini",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "69'",
+     "seg": 4109,
+     "j": "Baris Alper Yilmaz",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+2'",
+     "seg": 5400,
+     "j": "Zini",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "90'+8'",
+     "seg": 5400,
+     "j": "Lazaros Rota",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "90'+8'",
+     "seg": 5400,
+     "j": "Baris Alper Yilmaz",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-aston-villa-psg",
@@ -25980,7 +26054,27 @@
     "mlcmulti"
    ],
    "provisional": false,
-   "localAbbr": "AVL"
+   "localAbbr": "AVL",
+   "goles": [
+    {
+     "t": "g",
+     "min": "35'",
+     "seg": 2097,
+     "j": "Leon Goretzka",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "88'",
+     "seg": 5280,
+     "j": "Willian Pacho",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-bar-manchester-city",
@@ -25997,7 +26091,36 @@
     "orange1"
    ],
    "provisional": false,
-   "visitanteAbbr": "MCI"
+   "visitanteAbbr": "MCI",
+   "goles": [
+    {
+     "t": "g",
+     "min": "34'",
+     "seg": 2014,
+     "j": "Fermín López",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "73'",
+     "seg": 4353,
+     "j": "Erling Haaland",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "78'",
+     "seg": 4651,
+     "j": "Raphinha",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-bayern-munich-slavia-praga",
@@ -26014,7 +26137,81 @@
    ],
    "provisional": false,
    "localAbbr": "BAY",
-   "visitanteAbbr": "SLA"
+   "visitanteAbbr": "SLA",
+   "goles": [
+    {
+     "t": "g",
+     "min": "5'",
+     "seg": 253,
+     "j": "Hiroki Ito",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "19'",
+     "seg": 1108,
+     "j": "David Jurásek",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "40'",
+     "seg": 2341,
+     "j": "Oskar Kubiak",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45'+1'",
+     "seg": 2700,
+     "j": "David Jurásek",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "49'",
+     "seg": 2936,
+     "j": "Lennart Karl",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "64'",
+     "seg": 3795,
+     "j": "Oskar Kubiak",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "76'",
+     "seg": 4541,
+     "j": "Michael Olise",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "78'",
+     "seg": 4658,
+     "j": "Mubarak Suleiman",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-manchester-united-rb-leipzig",
@@ -26031,7 +26228,27 @@
    ],
    "provisional": false,
    "localAbbr": "MUN",
-   "visitanteAbbr": "RBL"
+   "visitanteAbbr": "RBL",
+   "goles": [
+    {
+     "t": "g",
+     "min": "33'",
+     "seg": 1945,
+     "j": "Mason Mount",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "63'",
+     "seg": 3766,
+     "j": "Ridle Baku",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-napoli-club-brugge",
@@ -26048,7 +26265,36 @@
    ],
    "provisional": false,
    "localAbbr": "NAP",
-   "visitanteAbbr": "BRU"
+   "visitanteAbbr": "BRU",
+   "goles": [
+    {
+     "t": "g",
+     "min": "10'",
+     "seg": 571,
+     "j": "Rasmus Højlund",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "36'",
+     "seg": 2159,
+     "j": "Nicolo Tresoldi",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "81'",
+     "seg": 4823,
+     "j": "Kevin De Bruyne",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-roma-sporting-cp",
@@ -26065,7 +26311,8 @@
    ],
    "provisional": false,
    "localAbbr": "ROM",
-   "visitanteAbbr": "SCP"
+   "visitanteAbbr": "SCP",
+   "goles": []
   },
   {
    "id": "2627-4-fase-liga-j6-bet-como",
@@ -29023,17 +29270,6 @@
        "Real Zaragoza"
       ],
       [
-       "cartagena",
-       15,
-       8,
-       4,
-       3,
-       27,
-       16,
-       28,
-       "Cartagena"
-      ],
-      [
        "villarreal-b",
        15,
        7,
@@ -29043,6 +29279,17 @@
        18,
        28,
        "Villarreal B"
+      ],
+      [
+       "cartagena",
+       15,
+       8,
+       4,
+       3,
+       27,
+       16,
+       28,
+       "Cartagena"
       ],
       [
        "ud-ibiza",
@@ -29199,17 +29446,6 @@
        "Águilas FC"
       ],
       [
-       "cd-teruel",
-       15,
-       2,
-       5,
-       8,
-       6,
-       20,
-       11,
-       "CD Teruel"
-      ],
-      [
        "juventud-torremolinos",
        15,
        2,
@@ -29219,6 +29455,17 @@
        27,
        11,
        "Juventud Torremolinos"
+      ],
+      [
+       "cd-teruel",
+       15,
+       2,
+       5,
+       8,
+       6,
+       20,
+       11,
+       "CD Teruel"
       ],
       [
        "rayo-majadahonda",
@@ -29638,9 +29885,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-08T22:07:44+01:00",
-  "cambio": "2026-12-08T21:23:16+01:00",
+  "comprobado": "2026-12-08T23:07:51+01:00",
+  "cambio": "2026-12-08T23:07:51+01:00",
   "historial": [
+   {
+    "hora": "2026-12-08T23:07:51+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-08T22:07:44+01:00",
     "nuevos": 0,
@@ -30186,22 +30451,6 @@
     "tablas": [
      "Primera Federación"
     ],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-08T01:07:44+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
     "detalle": [],
     "avisos": 10,
     "items": {
