@@ -29433,9 +29433,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-08T00:07:46+01:00",
+  "comprobado": "2026-12-08T01:07:44+01:00",
   "cambio": "2026-12-07T23:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-08T01:07:44+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-08T00:07:46+01:00",
     "nuevos": 0,
@@ -30197,27 +30213,6 @@
     "tablas": [],
     "detalle": [],
     "avisos": 17,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-07T03:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
     "items": {
      "resultados": [],
      "canales": [
