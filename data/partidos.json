@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T18:09:10+01:00",
+ "actualizado": "2026-12-08T19:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -27101,7 +27101,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "AVI",
    "visitanteAbbr": "MER",
    "etiqueta": "Grupo 1"
@@ -27118,7 +27118,7 @@
    "canales": [
     "daznll"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-18-cor-cas",
@@ -27133,7 +27133,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-18-mll-bur",
@@ -27148,7 +27148,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-16-hercules-ud-ibiza",
@@ -27757,6 +27757,26 @@
    "provisional": true,
    "localAbbr": "TWE",
    "visitanteAbbr": "KAI"
+  },
+  {
+   "id": "2627-5-17-atletico-madrileno-algeciras-cf",
+   "liga": 5,
+   "jornada": "17",
+   "inicio": "2026-12-18T19:00:00+01:00",
+   "local": "Atlético Madrileño",
+   "localId": "atletico-madrileno",
+   "visitante": "Algeciras CF",
+   "visitanteId": "algeciras-cf",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "ATM",
+   "visitanteAbbr": "ALG",
+   "etiqueta": "Grupo 2"
   }
  ],
  "clasificacion": {
@@ -28833,17 +28853,6 @@
        "Real Zaragoza"
       ],
       [
-       "villarreal-b",
-       15,
-       7,
-       7,
-       1,
-       32,
-       18,
-       28,
-       "Villarreal B"
-      ],
-      [
        "cartagena",
        15,
        8,
@@ -28853,6 +28862,17 @@
        16,
        28,
        "Cartagena"
+      ],
+      [
+       "villarreal-b",
+       15,
+       7,
+       7,
+       1,
+       32,
+       18,
+       28,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -29009,17 +29029,6 @@
        "Águilas FC"
       ],
       [
-       "juventud-torremolinos",
-       15,
-       2,
-       5,
-       8,
-       15,
-       27,
-       11,
-       "Juventud Torremolinos"
-      ],
-      [
        "cd-teruel",
        15,
        2,
@@ -29029,6 +29038,17 @@
        20,
        11,
        "CD Teruel"
+      ],
+      [
+       "juventud-torremolinos",
+       15,
+       2,
+       5,
+       8,
+       15,
+       27,
+       11,
+       "Juventud Torremolinos"
       ],
       [
        "rayo-majadahonda",
@@ -29448,9 +29468,59 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-08T18:09:10+01:00",
-  "cambio": "2026-12-08T18:09:10+01:00",
+  "comprobado": "2026-12-08T19:07:46+01:00",
+  "cambio": "2026-12-08T19:07:46+01:00",
   "historial": [
+   {
+    "hora": "2026-12-08T19:07:46+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 5,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Atlético Madrileño – Algeciras CF",
+     "Canal confirmado: Real Sociedad – Getafe CF",
+     "Canal confirmado: RCD Mallorca – Burgos CF",
+     "Canal confirmado: Córdoba CF – CD Castellón",
+     "Canal confirmado: Real Avilés Industrial – Mérida"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-rso-get",
+       "t": "Real Sociedad – Getafe CF · confirmado"
+      },
+      {
+       "id": "2627-2-18-mll-bur",
+       "t": "RCD Mallorca – Burgos CF · confirmado"
+      },
+      {
+       "id": "2627-2-18-cor-cas",
+       "t": "Córdoba CF – CD Castellón · confirmado"
+      },
+      {
+       "id": "2627-5-16-real-aviles-industrial-merida",
+       "t": "Real Avilés Industrial – Mérida · confirmado"
+      },
+      {
+       "id": "2627-5-17-atletico-madrileno-algeciras-cf",
+       "t": "Atlético Madrileño – Algeciras CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-5-17-atletico-madrileno-algeciras-cf",
+       "t": "Atlético Madrileño – Algeciras CF (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-08T18:09:10+01:00",
     "nuevos": 0,
@@ -29933,230 +30003,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-07T21:07:43+01:00",
-    "nuevos": 20,
-    "horas": 0,
-    "canales": 23,
-    "resultados": 3,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Granada CF – Athletic Club",
-     "Nuevo partido: Real Ávila – Real Madrid",
-     "Nuevo partido: Twente – FC Kairat",
-     "Nuevo partido: Ajax – Getafe CF",
-     "Nuevo partido: Atalanta – Mjällby AIF",
-     "Nuevo partido: SC Braga – Klubi Sportiv Egnatia",
-     "Nuevo partido: Gent – SK Brann",
-     "Nuevo partido: AS Monaco – Lincoln Red Imps",
-     "Nuevo partido: FKB Jablonec – FC Iberia 1999",
-     "Nuevo partido: Nordsjælland – KuPS",
-     "Resultado: Córdoba CF 4-1 UD Las Palmas",
-     "Canal confirmado: Real Betis – Real Racing Club",
-     "Canal confirmado: UD Las Palmas – Celta Fortuna",
-     "Canal confirmado: Real Madrid Castilla – Real Zaragoza",
-     "Resultado: Mirandés 1-1 CD Extremadura",
-     "Resultado: Mérida 0-1 Zamora"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-2-17-cor-lpa",
-       "t": "Córdoba CF 4-1 UD Las Palmas"
-      },
-      {
-       "id": "2627-5-15-mirandes-cd-extremadura",
-       "t": "Mirandés 1-1 CD Extremadura"
-      },
-      {
-       "id": "2627-5-15-merida-zamora",
-       "t": "Mérida 0-1 Zamora"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-16-bet-rac",
-       "t": "Real Betis – Real Racing Club · confirmado"
-      },
-      {
-       "id": "2627-2-18-lpa-clb",
-       "t": "UD Las Palmas – Celta Fortuna · confirmado"
-      },
-      {
-       "id": "2627-5-16-real-madrid-castilla-real-zaragoza",
-       "t": "Real Madrid Castilla – Real Zaragoza · confirmado"
-      },
-      {
-       "id": "2627-3-1-16-de-final-gra-ath",
-       "t": "Granada CF – Athletic Club"
-      },
-      {
-       "id": "2627-3-1-16-de-final-real-avila-rma",
-       "t": "Real Ávila – Real Madrid"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-twente-fc-kairat",
-       "t": "Twente – FC Kairat"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-ajax-get",
-       "t": "Ajax – Getafe CF"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-atalanta-mjallby-aif",
-       "t": "Atalanta – Mjällby AIF"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-sc-braga-klubi-sportiv-egnatia",
-       "t": "SC Braga – Klubi Sportiv Egnatia"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-gent-sk-brann",
-       "t": "Gent – SK Brann"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-as-monaco-lincoln-red-imps",
-       "t": "AS Monaco – Lincoln Red Imps"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fkb-jablonec-fc-iberia-1999",
-       "t": "FKB Jablonec – FC Iberia 1999"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-nordsjaelland-kups",
-       "t": "Nordsjælland – KuPS"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fc-midtjylland-hajduk-split",
-       "t": "FC Midtjylland – Hajduk Split"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-panathinaikos-brighton",
-       "t": "Panathinaikos – Brighton"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-lugano-sint-truiden-vv",
-       "t": "Lugano – Sint-Truiden VV"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-cska-sofia-fc-thun",
-       "t": "CSKA Sofia – FC Thun"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-crvena-zvezda-trabzonspor",
-       "t": "Crvena Zvezda – Trabzonspor"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-borac-banja-luka-riga-fc",
-       "t": "Borac Banja Luka – Riga FC"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-inter-club-d-escaldes-agf-aarhus",
-       "t": "Inter Club d'Escaldes – AGF Aarhus"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-pafos-fc-hearts",
-       "t": "Pafos FC – Hearts"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fcu-craiova-1948-kobenhavn",
-       "t": "FCU Craiova 1948 – København"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-kauno-zalgiris-freiburg",
-       "t": "Kauno Žalgiris – Freiburg"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-3-1-16-de-final-gra-ath",
-       "t": "Granada CF – Athletic Club (Copa)"
-      },
-      {
-       "id": "2627-3-1-16-de-final-real-avila-rma",
-       "t": "Real Ávila – Real Madrid (Copa)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-twente-fc-kairat",
-       "t": "Twente – FC Kairat (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-ajax-get",
-       "t": "Ajax – Getafe CF (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-atalanta-mjallby-aif",
-       "t": "Atalanta – Mjällby AIF (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-sc-braga-klubi-sportiv-egnatia",
-       "t": "SC Braga – Klubi Sportiv Egnatia (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-gent-sk-brann",
-       "t": "Gent – SK Brann (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-as-monaco-lincoln-red-imps",
-       "t": "AS Monaco – Lincoln Red Imps (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fkb-jablonec-fc-iberia-1999",
-       "t": "FKB Jablonec – FC Iberia 1999 (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-nordsjaelland-kups",
-       "t": "Nordsjælland – KuPS (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fc-midtjylland-hajduk-split",
-       "t": "FC Midtjylland – Hajduk Split (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-panathinaikos-brighton",
-       "t": "Panathinaikos – Brighton (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-lugano-sint-truiden-vv",
-       "t": "Lugano – Sint-Truiden VV (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-cska-sofia-fc-thun",
-       "t": "CSKA Sofia – FC Thun (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-crvena-zvezda-trabzonspor",
-       "t": "Crvena Zvezda – Trabzonspor (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-borac-banja-luka-riga-fc",
-       "t": "Borac Banja Luka – Riga FC (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-inter-club-d-escaldes-agf-aarhus",
-       "t": "Inter Club d'Escaldes – AGF Aarhus (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-pafos-fc-hearts",
-       "t": "Pafos FC – Hearts (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fcu-craiova-1948-kobenhavn",
-       "t": "FCU Craiova 1948 – København (Conference)"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-kauno-zalgiris-freiburg",
-       "t": "Kauno Žalgiris – Freiburg (Conference)"
-      }
-     ]
     }
    }
   ]
