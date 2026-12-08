@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T20:07:47+01:00",
+ "actualizado": "2026-12-08T21:07:44+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -25801,7 +25801,59 @@
    ],
    "provisional": false,
    "localAbbr": "VIK",
-   "visitanteAbbr": "FEY"
+   "visitanteAbbr": "FEY",
+   "marcador": [
+    3,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "13'",
+     "seg": 738,
+     "j": "Kristoffer Askildsen",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "19'",
+     "seg": 1128,
+     "j": "Peter Christiansen",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "25'",
+     "seg": 1467,
+     "j": "Givairo Read",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "77'",
+     "seg": 4614,
+     "j": "Gianni Stensness",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "87'",
+     "seg": 5219,
+     "j": "Luciano Valente",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-vil-sabah",
@@ -25816,7 +25868,86 @@
     "mlc2"
    ],
    "provisional": false,
-   "visitanteAbbr": "SBH"
+   "visitanteAbbr": "SBH",
+   "marcador": [
+    4,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "10'",
+     "seg": 559,
+     "j": "Ayoze Pérez",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "12'",
+     "seg": 715,
+     "j": "Ayoze Pérez",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "27'",
+     "seg": 1619,
+     "j": "Veljko Simic",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "65'",
+     "seg": 3870,
+     "j": "Steve Solvet",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "71'",
+     "seg": 4228,
+     "j": "Pape Gueye",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "87'",
+     "seg": 5199,
+     "j": "Carlos Romero",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "90'+5'",
+     "seg": 5400,
+     "j": "Júnior Almeida",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+5'",
+     "seg": 5400,
+     "j": "Georges Mikautadze",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-aek-atenas-galatasaray",
@@ -27165,7 +27296,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "HER",
    "visitanteAbbr": "IBI",
    "etiqueta": "Grupo 2"
@@ -27182,7 +27313,7 @@
    "canales": [
     "daznll"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-18-vll-ten",
@@ -27197,7 +27328,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-18-eld-and",
@@ -27777,6 +27908,25 @@
    "localAbbr": "ATM",
    "visitanteAbbr": "ALG",
    "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-5-17-ud-logrones-real-union",
+   "liga": 5,
+   "jornada": "17",
+   "inicio": "2026-12-18T20:30:00+01:00",
+   "local": "UD Logroñés",
+   "localId": "ud-logrones",
+   "visitante": "Real Unión",
+   "visitanteId": "real-union",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "LOG",
+   "visitanteAbbr": "RUN",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
   }
  ],
  "clasificacion": {
@@ -28853,17 +29003,6 @@
        "Real Zaragoza"
       ],
       [
-       "villarreal-b",
-       15,
-       7,
-       7,
-       1,
-       32,
-       18,
-       28,
-       "Villarreal B"
-      ],
-      [
        "cartagena",
        15,
        8,
@@ -28873,6 +29012,17 @@
        16,
        28,
        "Cartagena"
+      ],
+      [
+       "villarreal-b",
+       15,
+       7,
+       7,
+       1,
+       32,
+       18,
+       28,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -29029,17 +29179,6 @@
        "Águilas FC"
       ],
       [
-       "juventud-torremolinos",
-       15,
-       2,
-       5,
-       8,
-       15,
-       27,
-       11,
-       "Juventud Torremolinos"
-      ],
-      [
        "cd-teruel",
        15,
        2,
@@ -29049,6 +29188,17 @@
        20,
        11,
        "CD Teruel"
+      ],
+      [
+       "juventud-torremolinos",
+       15,
+       2,
+       5,
+       8,
+       15,
+       27,
+       11,
+       "Juventud Torremolinos"
       ],
       [
        "rayo-majadahonda",
@@ -29468,9 +29618,65 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-08T20:07:47+01:00",
-  "cambio": "2026-12-08T20:07:47+01:00",
+  "comprobado": "2026-12-08T21:07:44+01:00",
+  "cambio": "2026-12-08T21:07:44+01:00",
   "historial": [
+   {
+    "hora": "2026-12-08T21:07:44+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 2,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: UD Logroñés – Real Unión",
+     "Canal confirmado: Real Madrid – CA Osasuna",
+     "Canal confirmado: Real Valladolid – CD Tenerife",
+     "Canal confirmado: Hércules – UD Ibiza",
+     "Resultado: Villarreal CF 4-2 Sabah",
+     "Resultado: Viking 3-2 Feyenoord"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-4-fase-liga-j6-vil-sabah",
+       "t": "Villarreal CF 4-2 Sabah"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-viking-feyenoord",
+       "t": "Viking 3-2 Feyenoord"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-rma-osa",
+       "t": "Real Madrid – CA Osasuna · confirmado"
+      },
+      {
+       "id": "2627-2-18-vll-ten",
+       "t": "Real Valladolid – CD Tenerife · confirmado"
+      },
+      {
+       "id": "2627-5-16-hercules-ud-ibiza",
+       "t": "Hércules – UD Ibiza · confirmado"
+      },
+      {
+       "id": "2627-5-17-ud-logrones-real-union",
+       "t": "UD Logroñés – Real Unión"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-5-17-ud-logrones-real-union",
+       "t": "UD Logroñés – Real Unión (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-08T20:07:47+01:00",
     "nuevos": 0,
@@ -29982,24 +30188,6 @@
        "t": "Real Zaragoza 1-0 Águilas FC"
       }
      ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-07T22:50:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera"
-    ],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
      "canales": [],
      "horas": [],
      "nuevos": []
