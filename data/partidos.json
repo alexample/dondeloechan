@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T23:07:49+01:00",
+ "actualizado": "2026-12-10T00:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -26363,7 +26363,12 @@
    ],
    "provisional": false,
    "visitanteAbbr": "COM",
-   "goles": []
+   "goles": [],
+   "marcador": [
+    0,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-4-fase-liga-j6-slovan-bratislava-shakhtar-donetsk",
@@ -26692,7 +26697,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    2,
+    4
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-4-fase-liga-j6-borussia-dortmund-inter",
@@ -26738,7 +26748,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    2,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-4-fase-liga-j6-lask-fenerbahce",
@@ -26793,7 +26808,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    2,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-4-fase-liga-j6-liverpool-porto",
@@ -26839,7 +26859,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-4-fase-liga-j6-psv-atm",
@@ -26874,7 +26899,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-4-fase-liga-j6-rc-lens-bod-glimt",
@@ -26929,7 +26959,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    4,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-4-fase-liga-j6-stuttgart-lille",
@@ -26957,7 +26992,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    0,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-fc-kairat-fcu-craiova-1948",
@@ -29209,6 +29249,17 @@
    "tras": "Jornada 6",
    "filas": [
     [
+     "rma",
+     6,
+     6,
+     0,
+     0,
+     22,
+     10,
+     18,
+     "Real Madrid"
+    ],
+    [
      "bar",
      6,
      5,
@@ -29218,17 +29269,6 @@
      8,
      15,
      "FC Barcelona"
-    ],
-    [
-     "rma",
-     5,
-     5,
-     0,
-     0,
-     18,
-     8,
-     15,
-     "Real Madrid"
     ],
     [
      "psg",
@@ -29243,47 +29283,47 @@
     ],
     [
      "como",
-     5,
+     6,
      4,
-     0,
+     1,
      1,
      20,
      6,
-     12,
+     13,
      "Como"
     ],
     [
-     "liverpool",
-     5,
-     4,
-     0,
-     1,
-     17,
-     10,
-     12,
-     "Liverpool"
-    ],
-    [
      "bet",
-     5,
+     6,
      4,
-     0,
+     1,
      1,
      10,
      6,
-     12,
+     13,
      "Real Betis"
     ],
     [
-     "arsenal",
-     5,
-     3,
-     2,
-     0,
-     9,
+     "borussia-dortmund",
+     6,
      4,
-     11,
-     "Arsenal"
+     1,
+     1,
+     10,
+     7,
+     13,
+     "Borussia Dortmund"
+    ],
+    [
+     "liverpool",
+     6,
+     4,
+     0,
+     2,
+     18,
+     12,
+     12,
+     "Liverpool"
     ],
     [
      "sporting-cp",
@@ -29295,6 +29335,17 @@
      6,
      11,
      "Sporting CP"
+    ],
+    [
+     "arsenal",
+     6,
+     3,
+     2,
+     1,
+     11,
+     8,
+     11,
+     "Arsenal"
     ],
     [
      "aston-villa",
@@ -29319,17 +29370,6 @@
      "Manchester City"
     ],
     [
-     "borussia-dortmund",
-     5,
-     3,
-     1,
-     1,
-     8,
-     6,
-     10,
-     "Borussia Dortmund"
-    ],
-    [
      "galatasaray",
      6,
      3,
@@ -29342,14 +29382,25 @@
     ],
     [
      "inter",
-     5,
+     6,
      3,
      0,
-     2,
-     10,
-     6,
+     3,
+     11,
+     8,
      9,
      "Inter"
+    ],
+    [
+     "porto",
+     6,
+     3,
+     0,
+     3,
+     9,
+     8,
+     9,
+     "Porto"
     ],
     [
      "club-brugge",
@@ -29374,6 +29425,17 @@
      "Villarreal CF"
     ],
     [
+     "fenerbahce",
+     6,
+     2,
+     3,
+     1,
+     9,
+     13,
+     9,
+     "Fenerbahçe"
+    ],
+    [
      "bayern-munich",
      6,
      2,
@@ -29383,6 +29445,17 @@
      12,
      8,
      "Bayern Múnich"
+    ],
+    [
+     "atm",
+     6,
+     2,
+     2,
+     2,
+     7,
+     6,
+     8,
+     "Atlético de Madrid"
     ],
     [
      "manchester-united",
@@ -29396,17 +29469,6 @@
      "Manchester United"
     ],
     [
-     "fenerbahce",
-     5,
-     2,
-     2,
-     1,
-     7,
-     11,
-     8,
-     "Fenerbahçe"
-    ],
-    [
      "shakhtar-donetsk",
      6,
      2,
@@ -29418,26 +29480,26 @@
      "Shakhtar Donetsk"
     ],
     [
-     "stuttgart",
-     5,
+     "lask",
+     6,
      2,
      1,
-     2,
+     3,
+     12,
+     12,
      7,
-     6,
-     7,
-     "Stuttgart"
+     "LASK"
     ],
     [
-     "atm",
-     5,
+     "stuttgart",
+     6,
      2,
      1,
-     2,
-     6,
-     5,
+     3,
      7,
-     "Atlético de Madrid"
+     7,
+     7,
+     "Stuttgart"
     ],
     [
      "viking",
@@ -29473,13 +29535,24 @@
      "RB Leipzig"
     ],
     [
-     "bod-glimt",
-     5,
+     "lille",
+     6,
      2,
      1,
+     3,
+     7,
+     11,
+     7,
+     "Lille"
+    ],
+    [
+     "bod-glimt",
+     6,
      2,
+     1,
+     3,
      5,
-     9,
+     13,
      7,
      "Bodø/Glimt"
     ],
@@ -29495,26 +29568,26 @@
      "Roma"
     ],
     [
-     "lask",
-     5,
+     "rc-lens",
+     6,
      2,
      0,
-     3,
-     10,
-     10,
+     4,
+     9,
+     19,
      6,
-     "LASK"
+     "RC Lens"
     ],
     [
-     "porto",
-     5,
-     2,
-     0,
-     3,
-     7,
-     7,
+     "psv",
      6,
-     "Porto"
+     1,
+     2,
+     3,
+     5,
+     10,
+     5,
+     "PSV"
     ],
     [
      "slavia-praga",
@@ -29526,28 +29599,6 @@
      13,
      4,
      "Slavia Praga"
-    ],
-    [
-     "lille",
-     5,
-     1,
-     1,
-     3,
-     6,
-     11,
-     4,
-     "Lille"
-    ],
-    [
-     "psv",
-     5,
-     1,
-     1,
-     3,
-     4,
-     9,
-     4,
-     "PSV"
     ],
     [
      "aek-atenas",
@@ -29581,17 +29632,6 @@
      18,
      3,
      "Sabah"
-    ],
-    [
-     "rc-lens",
-     5,
-     1,
-     0,
-     4,
-     5,
-     19,
-     3,
-     "RC Lens"
     ],
     [
      "slovan-bratislava",
@@ -29848,17 +29888,6 @@
        "Real Zaragoza"
       ],
       [
-       "villarreal-b",
-       15,
-       7,
-       7,
-       1,
-       32,
-       18,
-       28,
-       "Villarreal B"
-      ],
-      [
        "cartagena",
        15,
        8,
@@ -29868,6 +29897,17 @@
        16,
        28,
        "Cartagena"
+      ],
+      [
+       "villarreal-b",
+       15,
+       7,
+       7,
+       1,
+       32,
+       18,
+       28,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -30024,17 +30064,6 @@
        "Águilas FC"
       ],
       [
-       "juventud-torremolinos",
-       15,
-       2,
-       5,
-       8,
-       15,
-       27,
-       11,
-       "Juventud Torremolinos"
-      ],
-      [
        "cd-teruel",
        15,
        2,
@@ -30044,6 +30073,17 @@
        20,
        11,
        "CD Teruel"
+      ],
+      [
+       "juventud-torremolinos",
+       15,
+       2,
+       5,
+       8,
+       15,
+       27,
+       11,
+       "Juventud Torremolinos"
       ],
       [
        "rayo-majadahonda",
@@ -30463,9 +30503,70 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-09T23:07:49+01:00",
-  "cambio": "2026-12-09T23:07:49+01:00",
+  "comprobado": "2026-12-10T00:07:47+01:00",
+  "cambio": "2026-12-10T00:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-10T00:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 8,
+    "tablas": [
+     "Primera Federación",
+     "Champions"
+    ],
+    "detalle": [
+     "Resultado: LASK 2-2 Fenerbahçe",
+     "Resultado: RC Lens 4-0 Bodø/Glimt",
+     "Resultado: PSV 1-1 Atlético de Madrid",
+     "Resultado: Stuttgart 0-1 Lille",
+     "Resultado: Borussia Dortmund 2-1 Inter",
+     "Resultado: Liverpool 1-2 Porto",
+     "Resultado: Arsenal 2-4 Real Madrid",
+     "Resultado: Real Betis 0-0 Como"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-4-fase-liga-j6-lask-fenerbahce",
+       "t": "LASK 2-2 Fenerbahçe"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-rc-lens-bod-glimt",
+       "t": "RC Lens 4-0 Bodø/Glimt"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-psv-atm",
+       "t": "PSV 1-1 Atlético de Madrid"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-stuttgart-lille",
+       "t": "Stuttgart 0-1 Lille"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-borussia-dortmund-inter",
+       "t": "Borussia Dortmund 2-1 Inter"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-liverpool-porto",
+       "t": "Liverpool 1-2 Porto"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-arsenal-rma",
+       "t": "Arsenal 2-4 Real Madrid"
+      },
+      {
+       "id": "2627-4-fase-liga-j6-bet-como",
+       "t": "Real Betis 0-0 Como"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-09T23:07:49+01:00",
     "nuevos": 0,
@@ -30969,22 +31070,6 @@
    },
    {
     "hora": "2026-12-09T03:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-09T02:07:45+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
