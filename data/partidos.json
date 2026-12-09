@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T16:07:50+01:00",
+ "actualizado": "2026-12-09T17:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28250,6 +28250,45 @@
    "localAbbr": "PFR",
    "visitanteAbbr": "BIL",
    "etiqueta": "Grupo 1"
+  },
+  {
+   "id": "2627-5-17-alcorcon-rayo-majadahonda",
+   "liga": 5,
+   "jornada": "17",
+   "inicio": "2026-12-19T16:30:00+01:00",
+   "local": "Alcorcón",
+   "localId": "alcorcon",
+   "visitante": "Rayo Majadahonda",
+   "visitanteId": "rayo-majadahonda",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "ALC",
+   "visitanteAbbr": "MAJ",
+   "etiqueta": "Grupo 2",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-17-real-zaragoza-hercules",
+   "liga": 5,
+   "jornada": "17",
+   "inicio": "2026-12-19T16:30:00+01:00",
+   "local": "Real Zaragoza",
+   "localId": "real-zaragoza",
+   "visitante": "Hércules",
+   "visitanteId": "hercules",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "ZAR",
+   "visitanteAbbr": "HER",
+   "etiqueta": "Grupo 2"
   }
  ],
  "clasificacion": {
@@ -29941,9 +29980,46 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-09T16:07:50+01:00",
-  "cambio": "2026-12-09T16:07:50+01:00",
+  "comprobado": "2026-12-09T17:07:47+01:00",
+  "cambio": "2026-12-09T17:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-09T17:07:47+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: Alcorcón – Rayo Majadahonda",
+     "Nuevo partido: Real Zaragoza – Hércules"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-5-17-alcorcon-rayo-majadahonda",
+       "t": "Alcorcón – Rayo Majadahonda"
+      },
+      {
+       "id": "2627-5-17-real-zaragoza-hercules",
+       "t": "Real Zaragoza – Hércules"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-5-17-alcorcon-rayo-majadahonda",
+       "t": "Alcorcón – Rayo Majadahonda (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-17-real-zaragoza-hercules",
+       "t": "Real Zaragoza – Hércules (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-09T16:07:50+01:00",
     "nuevos": 0,
@@ -30430,56 +30506,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-08T19:07:46+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 5,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Atlético Madrileño – Algeciras CF",
-     "Canal confirmado: Real Sociedad – Getafe CF",
-     "Canal confirmado: RCD Mallorca – Burgos CF",
-     "Canal confirmado: Córdoba CF – CD Castellón",
-     "Canal confirmado: Real Avilés Industrial – Mérida"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-rso-get",
-       "t": "Real Sociedad – Getafe CF · confirmado"
-      },
-      {
-       "id": "2627-2-18-mll-bur",
-       "t": "RCD Mallorca – Burgos CF · confirmado"
-      },
-      {
-       "id": "2627-2-18-cor-cas",
-       "t": "Córdoba CF – CD Castellón · confirmado"
-      },
-      {
-       "id": "2627-5-16-real-aviles-industrial-merida",
-       "t": "Real Avilés Industrial – Mérida · confirmado"
-      },
-      {
-       "id": "2627-5-17-atletico-madrileno-algeciras-cf",
-       "t": "Atlético Madrileño – Algeciras CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-17-atletico-madrileno-algeciras-cf",
-       "t": "Atlético Madrileño – Algeciras CF (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
