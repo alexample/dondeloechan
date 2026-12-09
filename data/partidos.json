@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T19:07:45+01:00",
+ "actualizado": "2026-12-09T20:07:50+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28451,13 +28451,13 @@
     ],
     [
      "ath",
-     14,
+     15,
      5,
-     5,
+     6,
      4,
      20,
      16,
-     20
+     21
     ],
     [
      "ala",
@@ -28480,6 +28480,16 @@
      20
     ],
     [
+     "ray",
+     15,
+     5,
+     4,
+     6,
+     18,
+     23,
+     19
+    ],
+    [
      "osa",
      15,
      5,
@@ -28496,16 +28506,6 @@
      6,
      5,
      19,
-     23,
-     18
-    ],
-    [
-     "ray",
-     14,
-     5,
-     3,
-     6,
-     18,
      23,
      18
     ],
@@ -30064,9 +30064,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-09T19:07:45+01:00",
-  "cambio": "2026-12-09T19:07:45+01:00",
+  "comprobado": "2026-12-09T20:07:50+01:00",
+  "cambio": "2026-12-09T20:07:50+01:00",
   "historial": [
+   {
+    "hora": "2026-12-09T20:07:50+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-09T19:07:45+01:00",
     "nuevos": 4,
@@ -30559,34 +30577,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-08T21:23:16+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 1,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: UD Ibiza – Real Murcia"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-17-ud-ibiza-real-murcia",
-       "t": "UD Ibiza – Real Murcia"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-17-ud-ibiza-real-murcia",
-       "t": "UD Ibiza – Real Murcia (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
