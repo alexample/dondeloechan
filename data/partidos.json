@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T20:07:50+01:00",
+ "actualizado": "2026-12-09T21:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -26362,7 +26362,8 @@
     "mlc3"
    ],
    "provisional": false,
-   "visitanteAbbr": "COM"
+   "visitanteAbbr": "COM",
+   "goles": []
   },
   {
    "id": "2627-4-fase-liga-j6-slovan-bratislava-shakhtar-donetsk",
@@ -26378,7 +26379,41 @@
    ],
    "provisional": false,
    "localAbbr": "SLO",
-   "visitanteAbbr": "SHA"
+   "visitanteAbbr": "SHA",
+   "marcador": [
+    0,
+    3
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "4'",
+     "seg": 190,
+     "j": "Alisson Santana",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "55'",
+     "seg": 3247,
+     "j": "Marlon Gomes",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "59'",
+     "seg": 3512,
+     "j": "Luca Meirelles",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-8-ray-ath",
@@ -27626,7 +27661,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-1-16-esp-cel",
@@ -27640,7 +27675,7 @@
    "canales": [
     "daznll"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-3-1-16-de-final-ce-europa-mal",
@@ -28373,6 +28408,26 @@
    "visitanteAbbr": "FAB",
    "etiqueta": "Grupo 1",
    "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite TVG; completo, en FANPLAY TV y FootballClub."
+  },
+  {
+   "id": "2627-5-17-cd-lugo-barakaldo-cf",
+   "liga": 5,
+   "jornada": "17",
+   "inicio": "2026-12-19T21:00:00+01:00",
+   "local": "CD Lugo",
+   "localId": "cd-lugo",
+   "visitante": "Barakaldo CF",
+   "visitanteId": "barakaldo-cf",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "LUG",
+   "visitanteAbbr": "BAR",
+   "etiqueta": "Grupo 1"
   }
  ],
  "clasificacion": {
@@ -28430,6 +28485,16 @@
      25
     ],
     [
+     "ath",
+     15,
+     6,
+     5,
+     4,
+     22,
+     16,
+     23
+    ],
+    [
      "rso",
      16,
      7,
@@ -28447,16 +28512,6 @@
      6,
      24,
      20,
-     21
-    ],
-    [
-     "ath",
-     15,
-     5,
-     6,
-     4,
-     20,
-     16,
      21
     ],
     [
@@ -28480,16 +28535,6 @@
      20
     ],
     [
-     "ray",
-     15,
-     5,
-     4,
-     6,
-     18,
-     23,
-     19
-    ],
-    [
      "osa",
      15,
      5,
@@ -28507,6 +28552,16 @@
      5,
      19,
      23,
+     18
+    ],
+    [
+     "ray",
+     15,
+     5,
+     3,
+     7,
+     18,
+     25,
      18
     ],
     [
@@ -28585,6 +28640,16 @@
    "tras": "Jornada 17",
    "filas": [
     [
+     "cas",
+     17,
+     11,
+     5,
+     1,
+     28,
+     5,
+     38
+    ],
+    [
      "alm",
      17,
      12,
@@ -28595,24 +28660,14 @@
      38
     ],
     [
-     "cas",
-     16,
-     11,
-     4,
-     1,
-     28,
-     5,
-     37
-    ],
-    [
      "gra",
-     16,
+     17,
      9,
-     4,
+     5,
      3,
      25,
      16,
-     31
+     32
     ],
     [
      "gir",
@@ -28635,6 +28690,26 @@
      30
     ],
     [
+     "eib",
+     17,
+     8,
+     5,
+     4,
+     26,
+     17,
+     29
+    ],
+    [
+     "mll",
+     17,
+     7,
+     8,
+     2,
+     19,
+     10,
+     29
+    ],
+    [
      "cor",
      17,
      9,
@@ -28643,26 +28718,6 @@
      35,
      27,
      29
-    ],
-    [
-     "eib",
-     16,
-     8,
-     4,
-     4,
-     26,
-     17,
-     28
-    ],
-    [
-     "mll",
-     16,
-     7,
-     7,
-     2,
-     19,
-     10,
-     28
     ],
     [
      "lpa",
@@ -28715,6 +28770,16 @@
      21
     ],
     [
+     "ten",
+     17,
+     4,
+     9,
+     4,
+     18,
+     22,
+     21
+    ],
+    [
      "eld",
      17,
      6,
@@ -28723,16 +28788,6 @@
      19,
      24,
      21
-    ],
-    [
-     "ten",
-     16,
-     4,
-     8,
-     4,
-     18,
-     22,
-     20
     ],
     [
      "leg",
@@ -28775,6 +28830,16 @@
      15
     ],
     [
+     "and",
+     17,
+     4,
+     3,
+     10,
+     21,
+     31,
+     15
+    ],
+    [
      "cad",
      17,
      3,
@@ -28782,16 +28847,6 @@
      9,
      24,
      26,
-     14
-    ],
-    [
-     "and",
-     16,
-     4,
-     2,
-     10,
-     21,
-     31,
      14
     ],
     [
@@ -29008,6 +29063,17 @@
      "Fenerbahçe"
     ],
     [
+     "shakhtar-donetsk",
+     6,
+     2,
+     1,
+     3,
+     7,
+     5,
+     7,
+     "Shakhtar Donetsk"
+    ],
+    [
      "stuttgart",
      5,
      2,
@@ -29107,17 +29173,6 @@
      "Porto"
     ],
     [
-     "shakhtar-donetsk",
-     5,
-     1,
-     1,
-     3,
-     4,
-     5,
-     4,
-     "Shakhtar Donetsk"
-    ],
-    [
      "slavia-praga",
      6,
      1,
@@ -29196,12 +29251,12 @@
     ],
     [
      "slovan-bratislava",
-     5,
+     6,
      0,
      0,
-     5,
+     6,
      1,
-     19,
+     22,
      0,
      "Slovan Bratislava"
     ]
@@ -30064,9 +30119,57 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-09T20:07:50+01:00",
-  "cambio": "2026-12-09T20:07:50+01:00",
+  "comprobado": "2026-12-09T21:07:43+01:00",
+  "cambio": "2026-12-09T21:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-09T21:07:43+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 1,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Champions"
+    ],
+    "detalle": [
+     "Nuevo partido: CD Lugo – Barakaldo CF",
+     "Canal confirmado: RCD Espanyol – RC Celta",
+     "Canal confirmado: CD Eldense – FC Andorra",
+     "Resultado: Slovan Bratislava 0-3 Shakhtar Donetsk"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-4-fase-liga-j6-slovan-bratislava-shakhtar-donetsk",
+       "t": "Slovan Bratislava 0-3 Shakhtar Donetsk"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-16-esp-cel",
+       "t": "RCD Espanyol – RC Celta · confirmado"
+      },
+      {
+       "id": "2627-2-18-eld-and",
+       "t": "CD Eldense – FC Andorra · confirmado"
+      },
+      {
+       "id": "2627-5-17-cd-lugo-barakaldo-cf",
+       "t": "CD Lugo – Barakaldo CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-5-17-cd-lugo-barakaldo-cf",
+       "t": "CD Lugo – Barakaldo CF (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-09T20:07:50+01:00",
     "nuevos": 0,
@@ -30556,22 +30659,6 @@
     ],
     "detalle": [],
     "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-08T22:07:44+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
     "items": {
      "resultados": [],
      "canales": [],
