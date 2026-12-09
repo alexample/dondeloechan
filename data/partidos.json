@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T17:07:47+01:00",
+ "actualizado": "2026-12-09T19:07:45+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28289,6 +28289,90 @@
    "localAbbr": "ZAR",
    "visitanteAbbr": "HER",
    "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-5-17-cp-cacereno-cd-coria",
+   "liga": 5,
+   "jornada": "17",
+   "inicio": "2026-12-19T18:45:00+01:00",
+   "local": "CP Cacereño",
+   "localId": "cp-cacereno",
+   "visitante": "CD Coria",
+   "visitanteId": "cd-coria",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "CAC",
+   "visitanteAbbr": "COR",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-17-cultural-leonesa-real-aviles-industrial",
+   "liga": 5,
+   "jornada": "17",
+   "inicio": "2026-12-19T18:45:00+01:00",
+   "local": "Cultural Leonesa",
+   "localId": "cultural-leonesa",
+   "visitante": "Real Avilés Industrial",
+   "visitanteId": "real-aviles-industrial",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "CUL",
+   "visitanteAbbr": "AVI",
+   "etiqueta": "Grupo 1"
+  },
+  {
+   "id": "2627-5-17-real-jaen-juventud-torremolinos",
+   "liga": 5,
+   "jornada": "17",
+   "inicio": "2026-12-19T18:45:00+01:00",
+   "local": "Real Jaén",
+   "localId": "real-jaen",
+   "visitante": "Juventud Torremolinos",
+   "visitanteId": "juventud-torremolinos",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "JAE",
+   "visitanteAbbr": "TOR",
+   "etiqueta": "Grupo 2",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-17-ud-ourense-deportivo-fabril",
+   "liga": 5,
+   "jornada": "17",
+   "inicio": "2026-12-19T18:45:00+01:00",
+   "local": "UD Ourense",
+   "localId": "ud-ourense",
+   "visitante": "Deportivo Fabril",
+   "visitanteId": "deportivo-fabril",
+   "canales": [
+    {
+     "name": "TVG",
+     "short": "TVG",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Galicia y en la web de la CRTVG."
+    },
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "OUR",
+   "visitanteAbbr": "FAB",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite TVG; completo, en FANPLAY TV y FootballClub."
   }
  ],
  "clasificacion": {
@@ -29980,9 +30064,64 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-09T18:07:50+01:00",
-  "cambio": "2026-12-09T17:07:47+01:00",
+  "comprobado": "2026-12-09T19:07:45+01:00",
+  "cambio": "2026-12-09T19:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-09T19:07:45+01:00",
+    "nuevos": 4,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: CP Cacereño – CD Coria",
+     "Nuevo partido: Real Jaén – Juventud Torremolinos",
+     "Nuevo partido: Cultural Leonesa – Real Avilés Industrial",
+     "Nuevo partido: UD Ourense – Deportivo Fabril"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-5-17-cp-cacereno-cd-coria",
+       "t": "CP Cacereño – CD Coria"
+      },
+      {
+       "id": "2627-5-17-real-jaen-juventud-torremolinos",
+       "t": "Real Jaén – Juventud Torremolinos"
+      },
+      {
+       "id": "2627-5-17-cultural-leonesa-real-aviles-industrial",
+       "t": "Cultural Leonesa – Real Avilés Industrial"
+      },
+      {
+       "id": "2627-5-17-ud-ourense-deportivo-fabril",
+       "t": "UD Ourense – Deportivo Fabril"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-5-17-cp-cacereno-cd-coria",
+       "t": "CP Cacereño – CD Coria (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-17-real-jaen-juventud-torremolinos",
+       "t": "Real Jaén – Juventud Torremolinos (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-17-cultural-leonesa-real-aviles-industrial",
+       "t": "Cultural Leonesa – Real Avilés Industrial (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-17-ud-ourense-deportivo-fabril",
+       "t": "UD Ourense – Deportivo Fabril (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-09T18:07:50+01:00",
     "nuevos": 0,
@@ -30446,62 +30585,6 @@
       {
        "id": "2627-5-17-ud-ibiza-real-murcia",
        "t": "UD Ibiza – Real Murcia (1ª RFEF)"
-      }
-     ]
-    }
-   },
-   {
-    "hora": "2026-12-08T21:07:44+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 4,
-    "resultados": 2,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: UD Logroñés – Real Unión",
-     "Canal confirmado: Real Madrid – CA Osasuna",
-     "Canal confirmado: Real Valladolid – CD Tenerife",
-     "Canal confirmado: Hércules – UD Ibiza",
-     "Resultado: Villarreal CF 4-2 Sabah",
-     "Resultado: Viking 3-2 Feyenoord"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-4-fase-liga-j6-vil-sabah",
-       "t": "Villarreal CF 4-2 Sabah"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-viking-feyenoord",
-       "t": "Viking 3-2 Feyenoord"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-16-rma-osa",
-       "t": "Real Madrid – CA Osasuna · confirmado"
-      },
-      {
-       "id": "2627-2-18-vll-ten",
-       "t": "Real Valladolid – CD Tenerife · confirmado"
-      },
-      {
-       "id": "2627-5-16-hercules-ud-ibiza",
-       "t": "Hércules – UD Ibiza · confirmado"
-      },
-      {
-       "id": "2627-5-17-ud-logrones-real-union",
-       "t": "UD Logroñés – Real Unión"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-17-ud-logrones-real-union",
-       "t": "UD Logroñés – Real Unión (1ª RFEF)"
       }
      ]
     }
