@@ -29920,9 +29920,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-09T06:41:53+01:00",
+  "comprobado": "2026-12-09T07:07:46+01:00",
   "cambio": "2026-12-09T05:07:44+01:00",
   "historial": [
+   {
+    "hora": "2026-12-09T07:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-09T06:41:53+01:00",
     "nuevos": 0,
@@ -30485,45 +30501,6 @@
      "resultados": [],
      "canales": [],
      "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-08T09:07:47+01:00",
-    "nuevos": 0,
-    "horas": 2,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nueva hora: Juventud Torremolinos – CE Europa, 12/12 16:00",
-     "Canal confirmado: Juventud Torremolinos – CE Europa",
-     "Nueva hora: Gimnàstic de Tarragona – Antequera, 12/12 18:45",
-     "Canal confirmado: Gimnàstic de Tarragona – Antequera"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-16-juventud-torremolinos-ce-europa",
-       "t": "Juventud Torremolinos – CE Europa · confirmado"
-      },
-      {
-       "id": "2627-5-16-gimnastic-de-tarragona-antequera",
-       "t": "Gimnàstic de Tarragona – Antequera · confirmado"
-      }
-     ],
-     "horas": [
-      {
-       "id": "2627-5-16-juventud-torremolinos-ce-europa",
-       "t": "Juventud Torremolinos – CE Europa: 12/12 a las 16:00"
-      },
-      {
-       "id": "2627-5-16-gimnastic-de-tarragona-antequera",
-       "t": "Gimnàstic de Tarragona – Antequera: 12/12 a las 18:45"
-      }
-     ],
      "nuevos": []
     }
    }
