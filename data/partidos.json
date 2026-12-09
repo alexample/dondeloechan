@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T13:07:41+01:00",
+ "actualizado": "2026-12-09T14:07:48+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -29325,17 +29325,6 @@
        "Real Zaragoza"
       ],
       [
-       "cartagena",
-       15,
-       8,
-       4,
-       3,
-       27,
-       16,
-       28,
-       "Cartagena"
-      ],
-      [
        "villarreal-b",
        15,
        7,
@@ -29345,6 +29334,17 @@
        18,
        28,
        "Villarreal B"
+      ],
+      [
+       "cartagena",
+       15,
+       8,
+       4,
+       3,
+       27,
+       16,
+       28,
+       "Cartagena"
       ],
       [
        "ud-ibiza",
@@ -29501,17 +29501,6 @@
        "Águilas FC"
       ],
       [
-       "cd-teruel",
-       15,
-       2,
-       5,
-       8,
-       6,
-       20,
-       11,
-       "CD Teruel"
-      ],
-      [
        "juventud-torremolinos",
        15,
        2,
@@ -29521,6 +29510,17 @@
        27,
        11,
        "Juventud Torremolinos"
+      ],
+      [
+       "cd-teruel",
+       15,
+       2,
+       5,
+       8,
+       6,
+       20,
+       11,
+       "CD Teruel"
       ],
       [
        "rayo-majadahonda",
@@ -29940,9 +29940,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-09T13:07:41+01:00",
-  "cambio": "2026-12-09T13:07:41+01:00",
+  "comprobado": "2026-12-09T14:07:48+01:00",
+  "cambio": "2026-12-09T14:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-09T14:07:48+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-09T13:07:41+01:00",
     "nuevos": 1,
@@ -30469,34 +30487,6 @@
       {
        "id": "2627-2-18-gra-gir",
        "t": "Granada CF – Girona FC · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-08T16:07:52+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: Real Murcia – Real Jaén",
-     "Canal confirmado: CD Extremadura – Arenas Club"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-16-real-murcia-real-jaen",
-       "t": "Real Murcia – Real Jaén · confirmado"
-      },
-      {
-       "id": "2627-5-16-cd-extremadura-arenas-club",
-       "t": "CD Extremadura – Arenas Club · confirmado"
       }
      ],
      "horas": [],
