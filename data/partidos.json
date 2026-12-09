@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T22:07:50+01:00",
+ "actualizado": "2026-12-09T23:07:49+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -26517,7 +26517,31 @@
     }
    ],
    "provisional": false,
-   "goles": []
+   "goles": [
+    {
+     "t": "r",
+     "min": "15'",
+     "seg": 872,
+     "j": "Aboubaka Soumahoro",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "30'",
+     "seg": 1796,
+     "j": "Hugo López",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-2-13-cas-eib",
@@ -26532,7 +26556,31 @@
     "daznhm"
    ],
    "provisional": false,
-   "goles": []
+   "goles": [
+    {
+     "t": "g",
+     "min": "6'",
+     "seg": 329,
+     "j": "Israel Suero",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "24'",
+     "seg": 1382,
+     "j": "Antonio Gala",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-2-13-gra-ten",
@@ -26548,7 +26596,31 @@
     "daznhm"
    ],
    "provisional": false,
-   "goles": []
+   "goles": [
+    {
+     "t": "g",
+     "min": "10'",
+     "seg": 572,
+     "j": "Anes Krdzalic",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "86'",
+     "seg": 5142,
+     "j": "Fabricio",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    0,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-4-fase-liga-j6-arsenal-rma",
@@ -26564,7 +26636,63 @@
     "mlcmulti"
    ],
    "provisional": false,
-   "localAbbr": "ARS"
+   "localAbbr": "ARS",
+   "goles": [
+    {
+     "t": "g",
+     "min": "2'",
+     "seg": 86,
+     "j": "Kylian Mbappé",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "4'",
+     "seg": 237,
+     "j": "Yan Diomande",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "13'",
+     "seg": 778,
+     "j": "Martin Ødegaard",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "19'",
+     "seg": 1112,
+     "j": "Kylian Mbappé",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "38'",
+     "seg": 2253,
+     "j": "Viktor Gyökeres",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45'+3'",
+     "seg": 2700,
+     "j": "Jude Bellingham",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-borussia-dortmund-inter",
@@ -26581,7 +26709,36 @@
    ],
    "provisional": false,
    "localAbbr": "BVB",
-   "visitanteAbbr": "INT"
+   "visitanteAbbr": "INT",
+   "goles": [
+    {
+     "t": "g",
+     "min": "44'",
+     "seg": 2628,
+     "j": "Federico Dimarco",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "63'",
+     "seg": 3752,
+     "j": "Serhou Guirassy",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+5'",
+     "seg": 5400,
+     "j": "Maximilian Beier",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-lask-fenerbahce",
@@ -26598,7 +26755,45 @@
    ],
    "provisional": false,
    "localAbbr": "LAS",
-   "visitanteAbbr": "FEN"
+   "visitanteAbbr": "FEN",
+   "goles": [
+    {
+     "t": "g",
+     "min": "26'",
+     "seg": 1547,
+     "j": "Matteo Guendouzi",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "58'",
+     "seg": 3448,
+     "j": "Samuel Adeniran",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "76'",
+     "seg": 4555,
+     "j": "Mason Greenwood",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "83'",
+     "seg": 4932,
+     "j": "Christoph Lang",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-liverpool-porto",
@@ -26615,7 +26810,36 @@
    ],
    "provisional": false,
    "localAbbr": "LIV",
-   "visitanteAbbr": "POR"
+   "visitanteAbbr": "POR",
+   "goles": [
+    {
+     "t": "g",
+     "min": "60'",
+     "seg": 3565,
+     "j": "Florian Wirtz",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "80'",
+     "seg": 4781,
+     "j": "Pepê",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "89'",
+     "seg": 5327,
+     "j": "Borja Sainz",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-psv-atm",
@@ -26630,7 +26854,27 @@
     "mlc2",
     "mlcmulti"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "20'",
+     "seg": 1167,
+     "j": "Alejandro Grimaldo",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "85'",
+     "seg": 5096,
+     "j": "Ricardo Pepi",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-rc-lens-bod-glimt",
@@ -26647,7 +26891,45 @@
    ],
    "provisional": false,
    "localAbbr": "LEN",
-   "visitanteAbbr": "BOD"
+   "visitanteAbbr": "BOD",
+   "goles": [
+    {
+     "t": "g",
+     "min": "20'",
+     "seg": 1163,
+     "j": "Florian Thauvin",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "34'",
+     "seg": 1985,
+     "j": "Franjo Ivanovic",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "61'",
+     "seg": 3610,
+     "j": "Andrija Bulatovic",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "68'",
+     "seg": 4080,
+     "j": "Florian Thauvin",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-4-fase-liga-j6-stuttgart-lille",
@@ -26664,7 +26946,18 @@
    ],
    "provisional": false,
    "localAbbr": "STU",
-   "visitanteAbbr": "LIL"
+   "visitanteAbbr": "LIL",
+   "goles": [
+    {
+     "t": "g",
+     "min": "3'",
+     "seg": 158,
+     "j": "Ayase Ueda",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-6-fase-liga-j5-fc-kairat-fcu-craiova-1948",
@@ -28717,7 +29010,7 @@
      4,
      4,
      25,
-     17,
+     18,
      31
     ],
     [
@@ -28796,7 +29089,7 @@
      5,
      8,
      4,
-     19,
+     20,
      22,
      23
     ],
@@ -30170,9 +30463,44 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-09T22:07:50+01:00",
-  "cambio": "2026-12-09T22:07:50+01:00",
+  "comprobado": "2026-12-09T23:07:49+01:00",
+  "cambio": "2026-12-09T23:07:49+01:00",
   "historial": [
+   {
+    "hora": "2026-12-09T23:07:49+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 3,
+    "tablas": [
+     "Segunda"
+    ],
+    "detalle": [
+     "Resultado: FC Andorra 1-0 RCD Mallorca",
+     "Resultado: CD Castellón 2-0 SD Eibar",
+     "Resultado: Granada CF 0-2 CD Tenerife"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-2-13-and-mll",
+       "t": "FC Andorra 1-0 RCD Mallorca"
+      },
+      {
+       "id": "2627-2-13-cas-eib",
+       "t": "CD Castellón 2-0 SD Eibar"
+      },
+      {
+       "id": "2627-2-13-gra-ten",
+       "t": "Granada CF 0-2 CD Tenerife"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-09T22:07:50+01:00",
     "nuevos": 0,
@@ -30657,22 +30985,6 @@
    },
    {
     "hora": "2026-12-09T02:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-09T01:07:42+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
