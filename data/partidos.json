@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T16:07:44+01:00",
+ "actualizado": "2026-12-10T17:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -29111,6 +29111,38 @@
    "localAbbr": "HUE",
    "visitanteAbbr": "RMC",
    "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-1-17-cel-atm",
+   "liga": 1,
+   "jornada": "17",
+   "inicio": "2026-12-20T16:15:00+01:00",
+   "local": "RC Celta",
+   "localId": "cel",
+   "visitante": "Atlético de Madrid",
+   "visitanteId": "atm",
+   "canales": [
+    "mliga",
+    "mplus7",
+    "orange1"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-19-ten-ovi",
+   "liga": 2,
+   "jornada": "19",
+   "inicio": "2026-12-20T16:15:00+01:00",
+   "local": "CD Tenerife",
+   "localId": "ten",
+   "visitante": "Real Oviedo",
+   "visitanteId": "ovi",
+   "canales": [
+    "hyper",
+    "daznhm",
+    "orange2"
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
@@ -30802,9 +30834,46 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-10T16:07:44+01:00",
-  "cambio": "2026-12-10T16:07:44+01:00",
+  "comprobado": "2026-12-10T17:07:47+01:00",
+  "cambio": "2026-12-10T17:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-10T17:07:47+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: RC Celta – Atlético de Madrid",
+     "Nuevo partido: CD Tenerife – Real Oviedo"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-cel-atm",
+       "t": "RC Celta – Atlético de Madrid"
+      },
+      {
+       "id": "2627-2-19-ten-ovi",
+       "t": "CD Tenerife – Real Oviedo"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-17-cel-atm",
+       "t": "RC Celta – Atlético de Madrid (Primera)"
+      },
+      {
+       "id": "2627-2-19-ten-ovi",
+       "t": "CD Tenerife – Real Oviedo (Segunda)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-10T16:07:44+01:00",
     "nuevos": 3,
@@ -31473,61 +31542,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-09T19:07:45+01:00",
-    "nuevos": 4,
-    "horas": 0,
-    "canales": 4,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: CP Cacereño – CD Coria",
-     "Nuevo partido: Real Jaén – Juventud Torremolinos",
-     "Nuevo partido: Cultural Leonesa – Real Avilés Industrial",
-     "Nuevo partido: UD Ourense – Deportivo Fabril"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-17-cp-cacereno-cd-coria",
-       "t": "CP Cacereño – CD Coria"
-      },
-      {
-       "id": "2627-5-17-real-jaen-juventud-torremolinos",
-       "t": "Real Jaén – Juventud Torremolinos"
-      },
-      {
-       "id": "2627-5-17-cultural-leonesa-real-aviles-industrial",
-       "t": "Cultural Leonesa – Real Avilés Industrial"
-      },
-      {
-       "id": "2627-5-17-ud-ourense-deportivo-fabril",
-       "t": "UD Ourense – Deportivo Fabril"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-17-cp-cacereno-cd-coria",
-       "t": "CP Cacereño – CD Coria (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-17-real-jaen-juventud-torremolinos",
-       "t": "Real Jaén – Juventud Torremolinos (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-17-cultural-leonesa-real-aviles-industrial",
-       "t": "Cultural Leonesa – Real Avilés Industrial (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-17-ud-ourense-deportivo-fabril",
-       "t": "UD Ourense – Deportivo Fabril (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
