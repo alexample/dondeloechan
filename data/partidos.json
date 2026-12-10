@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T19:07:44+01:00",
+ "actualizado": "2026-12-10T20:07:53+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30342,17 +30342,6 @@
        "Real Zaragoza"
       ],
       [
-       "cartagena",
-       15,
-       8,
-       4,
-       3,
-       27,
-       16,
-       28,
-       "Cartagena"
-      ],
-      [
        "villarreal-b",
        15,
        7,
@@ -30362,6 +30351,17 @@
        18,
        28,
        "Villarreal B"
+      ],
+      [
+       "cartagena",
+       15,
+       8,
+       4,
+       3,
+       27,
+       16,
+       28,
+       "Cartagena"
       ],
       [
        "ud-ibiza",
@@ -30518,17 +30518,6 @@
        "Águilas FC"
       ],
       [
-       "cd-teruel",
-       15,
-       2,
-       5,
-       8,
-       6,
-       20,
-       11,
-       "CD Teruel"
-      ],
-      [
        "juventud-torremolinos",
        15,
        2,
@@ -30538,6 +30527,17 @@
        27,
        11,
        "Juventud Torremolinos"
+      ],
+      [
+       "cd-teruel",
+       15,
+       2,
+       5,
+       8,
+       6,
+       20,
+       11,
+       "CD Teruel"
       ],
       [
        "rayo-majadahonda",
@@ -30957,9 +30957,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-10T19:07:44+01:00",
-  "cambio": "2026-12-10T19:07:44+01:00",
+  "comprobado": "2026-12-10T20:07:53+01:00",
+  "cambio": "2026-12-10T20:07:53+01:00",
   "historial": [
+   {
+    "hora": "2026-12-10T20:07:53+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-10T19:07:44+01:00",
     "nuevos": 7,
@@ -31673,32 +31691,6 @@
     "avisos": 23,
     "items": {
      "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-09T21:53:37+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 1,
-    "tablas": [
-     "Primera",
-     "Segunda"
-    ],
-    "detalle": [
-     "Resultado: Rayo Vallecano 0-5 Athletic Club"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-8-ray-ath",
-       "t": "Rayo Vallecano 0-5 Athletic Club"
-      }
-     ],
      "canales": [],
      "horas": [],
      "nuevos": []
