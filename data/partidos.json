@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T07:07:50+01:00",
+ "actualizado": "2026-12-10T08:07:48+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -27403,6 +27403,7 @@
    "visitanteId": "ala",
    "canales": [
     "mliga",
+    "mliga3",
     "daznll",
     "daznfree"
    ],
@@ -27459,7 +27460,9 @@
    "visitante": "Rayo Vallecano",
    "visitanteId": "ray",
    "canales": [
-    "mliga"
+    "mliga",
+    "mliga2",
+    "mliga3"
    ],
    "provisional": false
   },
@@ -27566,7 +27569,8 @@
    "visitante": "FC Barcelona",
    "visitanteId": "bar",
    "canales": [
-    "mliga"
+    "mliga",
+    "mliga3"
    ],
    "provisional": false
   },
@@ -27898,6 +27902,7 @@
    "visitanteId": "ath",
    "canales": [
     "mliga",
+    "mliga2",
     "mplus7",
     "orange1"
    ],
@@ -28188,21 +28193,6 @@
    "localAbbr": "REU"
   },
   {
-   "id": "2627-3-1-16-de-final-rayo-majadahonda-osa",
-   "liga": 3,
-   "jornada": "1/16 de Final",
-   "inicio": "2026-12-16T20:00:00+01:00",
-   "local": "Rayo Majadahonda",
-   "localId": "rayo-majadahonda",
-   "visitante": "CA Osasuna",
-   "visitanteId": "osa",
-   "canales": [
-    "mcopa"
-   ],
-   "provisional": true,
-   "localAbbr": "MAJ"
-  },
-  {
    "id": "2627-3-1-16-de-final-arosa-sc-atm",
    "liga": 3,
    "jornada": "1/16 de Final",
@@ -28231,6 +28221,21 @@
    ],
    "provisional": true,
    "localAbbr": "MIR"
+  },
+  {
+   "id": "2627-3-1-16-de-final-rayo-majadahonda-osa",
+   "liga": 3,
+   "jornada": "1/16 de Final",
+   "inicio": "2026-12-16T21:00:00+01:00",
+   "local": "Rayo Majadahonda",
+   "localId": "rayo-majadahonda",
+   "visitante": "CA Osasuna",
+   "visitanteId": "osa",
+   "canales": [
+    "mcopa"
+   ],
+   "provisional": true,
+   "localAbbr": "MAJ"
   },
   {
    "id": "2627-3-1-16-de-final-ue-sant-andreu-val",
@@ -30636,9 +30641,49 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-10T07:07:50+01:00",
-  "cambio": "2026-12-10T07:07:50+01:00",
+  "comprobado": "2026-12-10T08:07:48+01:00",
+  "cambio": "2026-12-10T08:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-10T08:07:48+01:00",
+    "nuevos": 0,
+    "horas": 1,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nueva hora: Rayo Majadahonda – CA Osasuna, 16/12 21:00"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-16-lev-ala",
+       "t": "Levante UD – Deportivo Alavés"
+      },
+      {
+       "id": "2627-1-16-vil-ray",
+       "t": "Villarreal CF – Rayo Vallecano"
+      },
+      {
+       "id": "2627-1-16-mal-bar",
+       "t": "Málaga CF – FC Barcelona"
+      },
+      {
+       "id": "2627-1-16-dep-ath",
+       "t": "RC Deportivo – Athletic Club"
+      }
+     ],
+     "horas": [
+      {
+       "id": "2627-3-1-16-de-final-rayo-majadahonda-osa",
+       "t": "Rayo Majadahonda – CA Osasuna: 16/12 a las 21:00"
+      }
+     ],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-10T07:07:50+01:00",
     "nuevos": 0,
@@ -31276,22 +31321,6 @@
     ],
     "detalle": [],
     "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-09T09:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
     "items": {
      "resultados": [],
      "canales": [],
