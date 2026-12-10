@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T21:07:50+01:00",
+ "actualizado": "2026-12-10T23:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -27488,7 +27488,23 @@
    ],
    "provisional": false,
    "localAbbr": "AGF",
-   "visitanteAbbr": "TWE"
+   "visitanteAbbr": "TWE",
+   "goles": [
+    {
+     "t": "g",
+     "min": "71'",
+     "seg": 4243,
+     "j": "Frederik Emmery",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-brighton-as-monaco",
@@ -27505,7 +27521,50 @@
    ],
    "provisional": false,
    "localAbbr": "BRI",
-   "visitanteAbbr": "MON"
+   "visitanteAbbr": "MON",
+   "goles": [
+    {
+     "t": "g",
+     "min": "6'",
+     "seg": 330,
+     "j": "Ibrahim Osman",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "54'",
+     "seg": 3189,
+     "j": "Yasin Ayari",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "73'",
+     "seg": 4363,
+     "j": "Edan Diop",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "75'",
+     "seg": 4449,
+     "j": "Edan Diop",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    2,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-fc-thun-gent",
@@ -27522,7 +27581,59 @@
    ],
    "provisional": false,
    "localAbbr": "THU",
-   "visitanteAbbr": "GEN"
+   "visitanteAbbr": "GEN",
+   "goles": [
+    {
+     "t": "g",
+     "min": "21'",
+     "seg": 1243,
+     "j": "Nils Reichmuth",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "30'",
+     "seg": 1745,
+     "j": "Nils Reichmuth",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "34'",
+     "seg": 1995,
+     "j": "Ibrahima Cisse",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "36'",
+     "seg": 2136,
+     "j": "Tiago Araújo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "74'",
+     "seg": 4420,
+     "j": "Siebe van der Heyden",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    2,
+    3
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-hajduk-split-nordsjaelland",
@@ -27539,7 +27650,59 @@
    ],
    "provisional": false,
    "localAbbr": "HAJ",
-   "visitanteAbbr": "NOR"
+   "visitanteAbbr": "NOR",
+   "goles": [
+    {
+     "t": "g",
+     "min": "34'",
+     "seg": 2007,
+     "j": "Mark Brink Christensen",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "45'+2'",
+     "seg": 2700,
+     "j": "Dennis Hadzikadunic",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45'+4'",
+     "seg": 2700,
+     "j": "Ibrahim Adel",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "68'",
+     "seg": 4053,
+     "j": "Hjalte Boe Rasmussen",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "75'",
+     "seg": 4498,
+     "j": "Runar Norheim",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    0,
+    4
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-hearts-borac-banja-luka",
@@ -27556,7 +27719,23 @@
    ],
    "provisional": false,
    "localAbbr": "HEA",
-   "visitanteAbbr": "BOR"
+   "visitanteAbbr": "BOR",
+   "goles": [
+    {
+     "t": "g",
+     "min": "90'+3'",
+     "seg": 5400,
+     "j": "Joshua McPake",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-klubi-sportiv-egnatia-kauno-zalgiris",
@@ -27573,7 +27752,59 @@
    ],
    "provisional": false,
    "localAbbr": "KLU",
-   "visitanteAbbr": "KAU"
+   "visitanteAbbr": "KAU",
+   "goles": [
+    {
+     "t": "r",
+     "min": "7'",
+     "seg": 382,
+     "j": "Lirim Kastrati",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "23'",
+     "seg": 1377,
+     "j": "Daniel Claude Junior Adjessa",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "59'",
+     "seg": 3484,
+     "j": "Motiejus Burba",
+     "lado": "L",
+     "pen": false,
+     "pp": true
+    },
+    {
+     "t": "g",
+     "min": "66'",
+     "seg": 3920,
+     "j": "Gabriel Debeljuh",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+4'",
+     "seg": 5400,
+     "j": "Geralb Smajli",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    3,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-mjallby-aif-pafos-fc",
@@ -27590,7 +27821,23 @@
    ],
    "provisional": false,
    "localAbbr": "MJA",
-   "visitanteAbbr": "PAF"
+   "visitanteAbbr": "PAF",
+   "goles": [
+    {
+     "t": "g",
+     "min": "21'",
+     "seg": 1229,
+     "j": "Anderson Silva",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    0,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-sint-truiden-vv-ajax",
@@ -27607,7 +27854,32 @@
    ],
    "provisional": false,
    "localAbbr": "SIN",
-   "visitanteAbbr": "AJA"
+   "visitanteAbbr": "AJA",
+   "goles": [
+    {
+     "t": "g",
+     "min": "52'",
+     "seg": 3074,
+     "j": "Samed Bazdar",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "82'",
+     "seg": 4863,
+     "j": "Samed Bazdar",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-16-rayo-majadahonda-sd-huesca",
@@ -29574,6 +29846,26 @@
    "provisional": true
   },
   {
+   "id": "2627-5-17-villarreal-b-ue-sant-andreu",
+   "liga": 5,
+   "jornada": "17",
+   "inicio": "2026-12-20T20:30:00+01:00",
+   "local": "Villarreal B",
+   "localId": "villarreal-b",
+   "visitante": "UE Sant Andreu",
+   "visitanteId": "ue-sant-andreu",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "VIB",
+   "visitanteAbbr": "SAN",
+   "etiqueta": "Grupo 2"
+  },
+  {
    "id": "2627-1-17-dep-rma",
    "liga": 1,
    "jornada": "17",
@@ -30678,17 +30970,6 @@
        "Real Zaragoza"
       ],
       [
-       "villarreal-b",
-       15,
-       7,
-       7,
-       1,
-       32,
-       18,
-       28,
-       "Villarreal B"
-      ],
-      [
        "cartagena",
        15,
        8,
@@ -30698,6 +30979,17 @@
        16,
        28,
        "Cartagena"
+      ],
+      [
+       "villarreal-b",
+       15,
+       7,
+       7,
+       1,
+       32,
+       18,
+       28,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -30854,17 +31146,6 @@
        "Águilas FC"
       ],
       [
-       "juventud-torremolinos",
-       15,
-       2,
-       5,
-       8,
-       15,
-       27,
-       11,
-       "Juventud Torremolinos"
-      ],
-      [
        "cd-teruel",
        15,
        2,
@@ -30874,6 +31155,17 @@
        20,
        11,
        "CD Teruel"
+      ],
+      [
+       "juventud-torremolinos",
+       15,
+       2,
+       5,
+       8,
+       15,
+       27,
+       11,
+       "Juventud Torremolinos"
       ],
       [
        "rayo-majadahonda",
@@ -30895,14 +31187,25 @@
    "filas": [
     [
      "as-monaco",
+     5,
      4,
-     4,
+     1,
      0,
-     0,
-     10,
-     3,
      12,
+     5,
+     13,
      "AS Monaco"
+    ],
+    [
+     "sint-truiden-vv",
+     5,
+     4,
+     1,
+     0,
+     8,
+     1,
+     13,
+     "Sint-Truiden VV"
     ],
     [
      "trabzonspor",
@@ -30928,13 +31231,13 @@
     ],
     [
      "brighton",
-     4,
+     5,
      3,
-     1,
+     2,
      0,
-     9,
-     0,
-     10,
+     11,
+     2,
+     11,
      "Brighton"
     ],
     [
@@ -30960,17 +31263,6 @@
      "Lugano"
     ],
     [
-     "sint-truiden-vv",
-     4,
-     3,
-     1,
-     0,
-     6,
-     1,
-     10,
-     "Sint-Truiden VV"
-    ],
-    [
      "universitatea-craiova",
      5,
      3,
@@ -30994,25 +31286,14 @@
     ],
     [
      "ajax",
-     4,
+     5,
      3,
      0,
-     1,
+     2,
      13,
-     3,
+     5,
      9,
      "Ajax"
-    ],
-    [
-     "twente",
-     4,
-     3,
-     0,
-     1,
-     9,
-     4,
-     9,
-     "Twente"
     ],
     [
      "panathinaikos",
@@ -31024,6 +31305,39 @@
      8,
      9,
      "Panathinaikos"
+    ],
+    [
+     "twente",
+     5,
+     3,
+     0,
+     2,
+     9,
+     5,
+     9,
+     "Twente"
+    ],
+    [
+     "nordsjaelland",
+     5,
+     2,
+     2,
+     1,
+     10,
+     7,
+     8,
+     "Nordsjælland"
+    ],
+    [
+     "agf-aarhus",
+     5,
+     2,
+     2,
+     1,
+     6,
+     3,
+     8,
+     "AGF Aarhus"
     ],
     [
      "kobenhavn",
@@ -31048,15 +31362,26 @@
      "Crvena Zvezda"
     ],
     [
-     "mjallby-aif",
-     4,
-     2,
-     1,
-     1,
+     "klubi-sportiv-egnatia",
      5,
      2,
+     2,
+     1,
      7,
-     "Mjällby AIF"
+     6,
+     8,
+     "Klubi Sportiv Egnatia"
+    ],
+    [
+     "gent",
+     5,
+     2,
+     2,
+     1,
+     5,
+     5,
+     8,
+     "Gent"
     ],
     [
      "sc-braga",
@@ -31068,6 +31393,17 @@
      4,
      7,
      "SC Braga"
+    ],
+    [
+     "mjallby-aif",
+     5,
+     2,
+     1,
+     2,
+     5,
+     3,
+     7,
+     "Mjällby AIF"
     ],
     [
      "fc-midtjylland",
@@ -31082,36 +31418,14 @@
     ],
     [
      "hajduk-split",
-     4,
+     5,
      2,
      0,
-     2,
      3,
-     4,
+     3,
+     8,
      6,
      "Hajduk Split"
-    ],
-    [
-     "agf-aarhus",
-     4,
-     1,
-     2,
-     1,
-     5,
-     3,
-     5,
-     "AGF Aarhus"
-    ],
-    [
-     "nordsjaelland",
-     4,
-     1,
-     2,
-     1,
-     6,
-     7,
-     5,
-     "Nordsjælland"
     ],
     [
      "fkb-jablonec",
@@ -31123,28 +31437,6 @@
      6,
      5,
      "FKB Jablonec"
-    ],
-    [
-     "klubi-sportiv-egnatia",
-     4,
-     1,
-     2,
-     1,
-     4,
-     5,
-     5,
-     "Klubi Sportiv Egnatia"
-    ],
-    [
-     "gent",
-     4,
-     1,
-     2,
-     1,
-     2,
-     3,
-     5,
-     "Gent"
     ],
     [
      "fc-kairat",
@@ -31191,24 +31483,46 @@
      "FC Iberia 1999"
     ],
     [
-     "borac-banja-luka",
-     4,
+     "hearts",
+     5,
      1,
-     0,
+     1,
      3,
      5,
-     7,
+     9,
+     4,
+     "Hearts"
+    ],
+    [
+     "pafos-fc",
+     5,
+     1,
+     1,
+     3,
+     4,
+     9,
+     4,
+     "Pafos FC"
+    ],
+    [
+     "borac-banja-luka",
+     5,
+     1,
+     0,
+     4,
+     5,
+     8,
      3,
      "Borac Banja Luka"
     ],
     [
      "fc-thun",
-     4,
+     5,
      1,
      0,
-     3,
-     3,
-     7,
+     4,
+     5,
+     10,
      3,
      "FC Thun"
     ],
@@ -31247,36 +31561,14 @@
     ],
     [
      "kauno-zalgiris",
-     4,
+     5,
      1,
      0,
-     3,
-     3,
-     11,
+     4,
+     4,
+     14,
      3,
      "Kauno Žalgiris"
-    ],
-    [
-     "hearts",
-     4,
-     0,
-     1,
-     3,
-     4,
-     9,
-     1,
-     "Hearts"
-    ],
-    [
-     "pafos-fc",
-     4,
-     0,
-     1,
-     3,
-     3,
-     9,
-     1,
-     "Pafos FC"
     ],
     [
      "kups",
@@ -31293,9 +31585,81 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-10T22:07:50+01:00",
-  "cambio": "2026-12-10T21:07:50+01:00",
+  "comprobado": "2026-12-10T23:07:43+01:00",
+  "cambio": "2026-12-10T23:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-10T23:07:43+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 1,
+    "resultados": 8,
+    "tablas": [
+     "Primera Federación",
+     "Conference"
+    ],
+    "detalle": [
+     "Nuevo partido: Villarreal B – UE Sant Andreu",
+     "Resultado: AGF Aarhus 1-0 Twente",
+     "Resultado: Brighton 2-2 AS Monaco",
+     "Resultado: Klubi Sportiv Egnatia 3-1 Kauno Žalgiris",
+     "Resultado: FC Thun 2-3 Gent",
+     "Resultado: Hajduk Split 0-4 Nordsjælland",
+     "Resultado: Hearts 1-0 Borac Banja Luka",
+     "Resultado: Mjällby AIF 0-1 Pafos FC",
+     "Resultado: Sint-Truiden VV 2-0 Ajax"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-6-fase-liga-j5-agf-aarhus-twente",
+       "t": "AGF Aarhus 1-0 Twente"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-brighton-as-monaco",
+       "t": "Brighton 2-2 AS Monaco"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-klubi-sportiv-egnatia-kauno-zalgiris",
+       "t": "Klubi Sportiv Egnatia 3-1 Kauno Žalgiris"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-fc-thun-gent",
+       "t": "FC Thun 2-3 Gent"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-hajduk-split-nordsjaelland",
+       "t": "Hajduk Split 0-4 Nordsjælland"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-hearts-borac-banja-luka",
+       "t": "Hearts 1-0 Borac Banja Luka"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-mjallby-aif-pafos-fc",
+       "t": "Mjällby AIF 0-1 Pafos FC"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-sint-truiden-vv-ajax",
+       "t": "Sint-Truiden VV 2-0 Ajax"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-5-17-villarreal-b-ue-sant-andreu",
+       "t": "Villarreal B – UE Sant Andreu"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-5-17-villarreal-b-ue-sant-andreu",
+       "t": "Villarreal B – UE Sant Andreu (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-10T22:07:50+01:00",
     "nuevos": 0,
@@ -32019,67 +32383,6 @@
     "avisos": 10,
     "items": {
      "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-10T00:07:47+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 8,
-    "tablas": [
-     "Primera Federación",
-     "Champions"
-    ],
-    "detalle": [
-     "Resultado: LASK 2-2 Fenerbahçe",
-     "Resultado: RC Lens 4-0 Bodø/Glimt",
-     "Resultado: PSV 1-1 Atlético de Madrid",
-     "Resultado: Stuttgart 0-1 Lille",
-     "Resultado: Borussia Dortmund 2-1 Inter",
-     "Resultado: Liverpool 1-2 Porto",
-     "Resultado: Arsenal 2-4 Real Madrid",
-     "Resultado: Real Betis 0-0 Como"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-4-fase-liga-j6-lask-fenerbahce",
-       "t": "LASK 2-2 Fenerbahçe"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-rc-lens-bod-glimt",
-       "t": "RC Lens 4-0 Bodø/Glimt"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-psv-atm",
-       "t": "PSV 1-1 Atlético de Madrid"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-stuttgart-lille",
-       "t": "Stuttgart 0-1 Lille"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-borussia-dortmund-inter",
-       "t": "Borussia Dortmund 2-1 Inter"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-liverpool-porto",
-       "t": "Liverpool 1-2 Porto"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-arsenal-rma",
-       "t": "Arsenal 2-4 Real Madrid"
-      },
-      {
-       "id": "2627-4-fase-liga-j6-bet-como",
-       "t": "Real Betis 0-0 Como"
-      }
-     ],
      "canales": [],
      "horas": [],
      "nuevos": []
