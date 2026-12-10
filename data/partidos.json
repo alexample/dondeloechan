@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T20:07:53+01:00",
+ "actualizado": "2026-12-10T21:07:50+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -27030,7 +27030,23 @@
    ],
    "provisional": false,
    "localAbbr": "IBE",
-   "visitanteAbbr": "CRV"
+   "visitanteAbbr": "CRV",
+   "goles": [
+    {
+     "t": "g",
+     "min": "60'",
+     "seg": 3586,
+     "j": "Mohammad Abu Fani",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    0,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-freiburg-panathinaikos",
@@ -27047,7 +27063,41 @@
    ],
    "provisional": false,
    "localAbbr": "FRE",
-   "visitanteAbbr": "PAN"
+   "visitanteAbbr": "PAN",
+   "goles": [
+    {
+     "t": "g",
+     "min": "32'",
+     "seg": 1896,
+     "j": "Elmin Rastoder",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "49'",
+     "seg": 2934,
+     "j": "Matthias Ginter",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "53'",
+     "seg": 3123,
+     "j": "Igor Matanovic",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    2,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-get-inter-club-d-escaldes",
@@ -27063,7 +27113,59 @@
     "mlc3"
    ],
    "provisional": false,
-   "visitanteAbbr": "INT"
+   "visitanteAbbr": "INT",
+   "goles": [
+    {
+     "t": "g",
+     "min": "22'",
+     "seg": 1297,
+     "j": "Faysal Choaib",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "54'",
+     "seg": 3208,
+     "j": "Ramón Terrats",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "60'",
+     "seg": 3557,
+     "j": "Ramón Terrats",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "63'",
+     "seg": 3735,
+     "j": "Enes Ünal",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "71'",
+     "seg": 4241,
+     "j": "Zaid Romero",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    4,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-kobenhavn-lugano",
@@ -27080,7 +27182,32 @@
    ],
    "provisional": false,
    "localAbbr": "KOB",
-   "visitanteAbbr": "LUG"
+   "visitanteAbbr": "LUG",
+   "goles": [
+    {
+     "t": "g",
+     "min": "5'",
+     "seg": 295,
+     "j": "Dereck Moncada",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "10'",
+     "seg": 554,
+     "j": "Andreas Cornelius",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-kups-cska-sofia",
@@ -27097,7 +27224,32 @@
    ],
    "provisional": false,
    "localAbbr": "KUP",
-   "visitanteAbbr": "CSK"
+   "visitanteAbbr": "CSK",
+   "goles": [
+    {
+     "t": "g",
+     "min": "15'",
+     "seg": 842,
+     "j": "Santiago Godoy",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "84'",
+     "seg": 5001,
+     "j": "Petteri Pennanen",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    0,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-lincoln-red-imps-fc-midtjylland",
@@ -27114,7 +27266,50 @@
    ],
    "provisional": false,
    "localAbbr": "LIN",
-   "visitanteAbbr": "MID"
+   "visitanteAbbr": "MID",
+   "goles": [
+    {
+     "t": "g",
+     "min": "17'",
+     "seg": 1008,
+     "j": "Friday Etim",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "60'",
+     "seg": 3579,
+     "j": "Mileta Rajovic",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "80'",
+     "seg": 4743,
+     "j": "Rasmus Kristensen",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "89'",
+     "seg": 5326,
+     "j": "Stanley Iheanacho",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    0,
+    4
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-riga-fc-atalanta",
@@ -27131,7 +27326,77 @@
    ],
    "provisional": false,
    "localAbbr": "RIG",
-   "visitanteAbbr": "ATA"
+   "visitanteAbbr": "ATA",
+   "goles": [
+    {
+     "t": "g",
+     "min": "14'",
+     "seg": 798,
+     "j": "Éderson",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "38'",
+     "seg": 2262,
+     "j": "Jon Rowe",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "53'",
+     "seg": 3125,
+     "j": "Charles De Ketelaere",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "64'",
+     "seg": 3815,
+     "j": "Jon Rowe",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "75'",
+     "seg": 4485,
+     "j": "Lazar Samardzic",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "88'",
+     "seg": 5225,
+     "j": "Raivis Andris Jurkovskis",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+3'",
+     "seg": 5400,
+     "j": "Éderson",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    1,
+    6
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-sk-brann-sc-braga",
@@ -27148,7 +27413,23 @@
    ],
    "provisional": false,
    "localAbbr": "BRA",
-   "visitanteAbbr": "BRA"
+   "visitanteAbbr": "BRA",
+   "goles": [
+    {
+     "t": "g",
+     "min": "73'",
+     "seg": 4331,
+     "j": "Ulrick Mathisen",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-trabzonspor-fkb-jablonec",
@@ -27165,7 +27446,32 @@
    ],
    "provisional": false,
    "localAbbr": "TRA",
-   "visitanteAbbr": "FKB"
+   "visitanteAbbr": "FKB",
+   "goles": [
+    {
+     "t": "g",
+     "min": "34'",
+     "seg": 2019,
+     "j": "Paul Onuachu",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+1'",
+     "seg": 5400,
+     "j": "Fabinho",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    }
+   ],
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-6-fase-liga-j5-agf-aarhus-twente",
@@ -28146,7 +28452,7 @@
     },
     "rtveplay"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ZAR"
   },
   {
@@ -29264,6 +29570,36 @@
    "canales": [
     "hyper",
     "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-1-17-dep-rma",
+   "liga": 1,
+   "jornada": "17",
+   "inicio": "2026-12-20T21:00:00+01:00",
+   "local": "RC Deportivo",
+   "localId": "dep",
+   "visitante": "Real Madrid",
+   "visitanteId": "rma",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-19-cas-gra",
+   "liga": 2,
+   "jornada": "19",
+   "inicio": "2026-12-20T21:00:00+01:00",
+   "local": "CD Castellón",
+   "localId": "cas",
+   "visitante": "Granada CF",
+   "visitanteId": "gra",
+   "canales": [
+    "hyper",
+    "daznhm",
+    "orange2"
    ],
    "provisional": true
   }
@@ -30569,6 +30905,28 @@
      "AS Monaco"
     ],
     [
+     "trabzonspor",
+     5,
+     4,
+     0,
+     1,
+     10,
+     4,
+     12,
+     "Trabzonspor"
+    ],
+    [
+     "freiburg",
+     5,
+     4,
+     0,
+     1,
+     8,
+     7,
+     12,
+     "Freiburg"
+    ],
+    [
      "brighton",
      4,
      3,
@@ -30578,6 +30936,28 @@
      0,
      10,
      "Brighton"
+    ],
+    [
+     "atalanta",
+     5,
+     3,
+     1,
+     1,
+     13,
+     7,
+     10,
+     "Atalanta"
+    ],
+    [
+     "lugano",
+     5,
+     3,
+     1,
+     1,
+     12,
+     7,
+     10,
+     "Lugano"
     ],
     [
      "sint-truiden-vv",
@@ -30602,6 +30982,17 @@
      "Universitatea Craiova"
     ],
     [
+     "sk-brann",
+     5,
+     3,
+     1,
+     1,
+     9,
+     7,
+     10,
+     "SK Brann"
+    ],
+    [
      "ajax",
      4,
      3,
@@ -30611,28 +31002,6 @@
      3,
      9,
      "Ajax"
-    ],
-    [
-     "panathinaikos",
-     4,
-     3,
-     0,
-     1,
-     11,
-     6,
-     9,
-     "Panathinaikos"
-    ],
-    [
-     "lugano",
-     4,
-     3,
-     0,
-     1,
-     11,
-     6,
-     9,
-     "Lugano"
     ],
     [
      "twente",
@@ -30646,37 +31015,37 @@
      "Twente"
     ],
     [
-     "trabzonspor",
-     4,
+     "panathinaikos",
+     5,
      3,
      0,
-     1,
+     2,
+     12,
      8,
-     4,
      9,
-     "Trabzonspor"
+     "Panathinaikos"
     ],
     [
-     "freiburg",
-     4,
-     3,
-     0,
-     1,
-     6,
-     6,
-     9,
-     "Freiburg"
-    ],
-    [
-     "sc-braga",
-     4,
+     "kobenhavn",
+     5,
+     2,
      2,
      1,
-     1,
+     8,
      6,
-     3,
+     8,
+     "København"
+    ],
+    [
+     "crvena-zvezda",
+     5,
+     2,
+     2,
+     1,
+     8,
      7,
-     "SC Braga"
+     8,
+     "Crvena Zvezda"
     ],
     [
      "mjallby-aif",
@@ -30690,37 +31059,26 @@
      "Mjällby AIF"
     ],
     [
-     "kobenhavn",
-     4,
+     "sc-braga",
+     5,
      2,
      1,
-     1,
+     2,
+     6,
+     4,
      7,
-     5,
-     7,
-     "København"
+     "SC Braga"
     ],
     [
-     "sk-brann",
-     4,
+     "fc-midtjylland",
+     5,
      2,
      1,
-     1,
+     2,
+     8,
      8,
      7,
-     7,
-     "SK Brann"
-    ],
-    [
-     "atalanta",
-     4,
-     2,
-     1,
-     1,
-     7,
-     6,
-     7,
-     "Atalanta"
+     "FC Midtjylland"
     ],
     [
      "hajduk-split",
@@ -30745,28 +31103,6 @@
      "AGF Aarhus"
     ],
     [
-     "fkb-jablonec",
-     4,
-     1,
-     2,
-     1,
-     5,
-     4,
-     5,
-     "FKB Jablonec"
-    ],
-    [
-     "crvena-zvezda",
-     4,
-     1,
-     2,
-     1,
-     7,
-     7,
-     5,
-     "Crvena Zvezda"
-    ],
-    [
      "nordsjaelland",
      4,
      1,
@@ -30776,6 +31112,17 @@
      7,
      5,
      "Nordsjælland"
+    ],
+    [
+     "fkb-jablonec",
+     5,
+     1,
+     2,
+     2,
+     5,
+     6,
+     5,
+     "FKB Jablonec"
     ],
     [
      "klubi-sportiv-egnatia",
@@ -30811,26 +31158,37 @@
      "FC Kairat"
     ],
     [
-     "fc-iberia-1999",
-     4,
-     1,
-     1,
-     2,
-     3,
+     "get",
      5,
+     1,
+     1,
+     3,
+     7,
+     9,
      4,
-     "FC Iberia 1999"
+     "Getafe CF"
     ],
     [
-     "fc-midtjylland",
-     4,
+     "cska-sofia",
+     5,
      1,
      1,
-     2,
-     4,
+     3,
+     6,
      8,
      4,
-     "FC Midtjylland"
+     "CSKA Sofia"
+    ],
+    [
+     "fc-iberia-1999",
+     5,
+     1,
+     1,
+     3,
+     3,
+     6,
+     4,
+     "FC Iberia 1999"
     ],
     [
      "borac-banja-luka",
@@ -30844,39 +31202,6 @@
      "Borac Banja Luka"
     ],
     [
-     "riga-fc",
-     4,
-     0,
-     3,
-     1,
-     3,
-     5,
-     3,
-     "Riga FC"
-    ],
-    [
-     "inter-club-d-escaldes",
-     4,
-     1,
-     0,
-     3,
-     4,
-     7,
-     3,
-     "Inter Club d'Escaldes"
-    ],
-    [
-     "lincoln-red-imps",
-     4,
-     1,
-     0,
-     3,
-     4,
-     8,
-     3,
-     "Lincoln Red Imps"
-    ],
-    [
      "fc-thun",
      4,
      1,
@@ -30886,6 +31211,39 @@
      7,
      3,
      "FC Thun"
+    ],
+    [
+     "inter-club-d-escaldes",
+     5,
+     1,
+     0,
+     4,
+     5,
+     11,
+     3,
+     "Inter Club d'Escaldes"
+    ],
+    [
+     "riga-fc",
+     5,
+     0,
+     3,
+     2,
+     4,
+     11,
+     3,
+     "Riga FC"
+    ],
+    [
+     "lincoln-red-imps",
+     5,
+     1,
+     0,
+     4,
+     4,
+     12,
+     3,
+     "Lincoln Red Imps"
     ],
     [
      "kauno-zalgiris",
@@ -30899,17 +31257,6 @@
      "Kauno Žalgiris"
     ],
     [
-     "cska-sofia",
-     4,
-     0,
-     1,
-     3,
-     5,
-     8,
-     1,
-     "CSKA Sofia"
-    ],
-    [
      "hearts",
      4,
      0,
@@ -30919,17 +31266,6 @@
      9,
      1,
      "Hearts"
-    ],
-    [
-     "get",
-     4,
-     0,
-     1,
-     3,
-     3,
-     8,
-     1,
-     "Getafe CF"
     ],
     [
      "pafos-fc",
@@ -30944,12 +31280,12 @@
     ],
     [
      "kups",
-     4,
+     5,
      0,
      1,
-     3,
+     4,
      2,
-     10,
+     11,
      1,
      "KuPS"
     ]
@@ -30957,9 +31293,99 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-10T20:07:53+01:00",
-  "cambio": "2026-12-10T20:07:53+01:00",
+  "comprobado": "2026-12-10T21:07:50+01:00",
+  "cambio": "2026-12-10T21:07:50+01:00",
   "historial": [
+   {
+    "hora": "2026-12-10T21:07:50+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 9,
+    "tablas": [
+     "Conference"
+    ],
+    "detalle": [
+     "Nuevo partido: RC Deportivo – Real Madrid",
+     "Nuevo partido: CD Castellón – Granada CF",
+     "Canal confirmado: Real Zaragoza – FC Barcelona",
+     "Resultado: København 1-1 Lugano",
+     "Resultado: Getafe CF 4-1 Inter Club d'Escaldes",
+     "Resultado: FC Iberia 1999 0-1 Crvena Zvezda",
+     "Resultado: KuPS 0-1 CSKA Sofia",
+     "Resultado: Lincoln Red Imps 0-4 FC Midtjylland",
+     "Resultado: Riga FC 1-6 Atalanta",
+     "Resultado: Freiburg 2-1 Panathinaikos",
+     "Resultado: SK Brann 1-0 SC Braga",
+     "Resultado: Trabzonspor 2-0 FKB Jablonec"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-6-fase-liga-j5-kobenhavn-lugano",
+       "t": "København 1-1 Lugano"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-get-inter-club-d-escaldes",
+       "t": "Getafe CF 4-1 Inter Club d'Escaldes"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-fc-iberia-1999-crvena-zvezda",
+       "t": "FC Iberia 1999 0-1 Crvena Zvezda"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-kups-cska-sofia",
+       "t": "KuPS 0-1 CSKA Sofia"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-lincoln-red-imps-fc-midtjylland",
+       "t": "Lincoln Red Imps 0-4 FC Midtjylland"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-riga-fc-atalanta",
+       "t": "Riga FC 1-6 Atalanta"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-freiburg-panathinaikos",
+       "t": "Freiburg 2-1 Panathinaikos"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-sk-brann-sc-braga",
+       "t": "SK Brann 1-0 SC Braga"
+      },
+      {
+       "id": "2627-6-fase-liga-j5-trabzonspor-fkb-jablonec",
+       "t": "Trabzonspor 2-0 FKB Jablonec"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-17-dep-rma",
+       "t": "RC Deportivo – Real Madrid"
+      },
+      {
+       "id": "2627-2-19-cas-gra",
+       "t": "CD Castellón – Granada CF"
+      },
+      {
+       "id": "2627-3-1-16-de-final-real-zaragoza-bar",
+       "t": "Real Zaragoza – FC Barcelona · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-17-dep-rma",
+       "t": "RC Deportivo – Real Madrid (Primera)"
+      },
+      {
+       "id": "2627-2-19-cas-gra",
+       "t": "CD Castellón – Granada CF (Segunda)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-10T20:07:53+01:00",
     "nuevos": 0,
@@ -31673,24 +32099,6 @@
        "t": "Granada CF 0-2 CD Tenerife"
       }
      ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-09T22:07:50+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
      "canales": [],
      "horas": [],
      "nuevos": []
