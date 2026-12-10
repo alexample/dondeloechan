@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T00:07:47+01:00",
+ "actualizado": "2026-12-10T02:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28671,6 +28671,65 @@
    "etiqueta": "Grupo 1"
   },
   {
+   "id": "2627-1-17-sev-rac",
+   "liga": 1,
+   "jornada": "17",
+   "inicio": "2026-12-19T14:00:00+01:00",
+   "local": "Sevilla FC",
+   "localId": "sev",
+   "visitante": "Real Racing Club",
+   "visitanteId": "rac",
+   "canales": [
+    "daznll",
+    "daznfree"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-19-sab-lpa",
+   "liga": 2,
+   "jornada": "19",
+   "inicio": "2026-12-19T14:00:00+01:00",
+   "local": "CE Sabadell",
+   "localId": "sab",
+   "visitante": "UD Las Palmas",
+   "visitanteId": "lpa",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-1-17-val-esp",
+   "liga": 1,
+   "jornada": "17",
+   "inicio": "2026-12-19T16:15:00+01:00",
+   "local": "Valencia CF",
+   "localId": "val",
+   "visitante": "RCD Espanyol",
+   "visitanteId": "esp",
+   "canales": [
+    "mliga"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-19-ceu-eib",
+   "liga": 2,
+   "jornada": "19",
+   "inicio": "2026-12-19T16:15:00+01:00",
+   "local": "AD Ceuta FC",
+   "localId": "ceu",
+   "visitante": "SD Eibar",
+   "visitanteId": "eib",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
+  },
+  {
    "id": "2627-5-17-alcorcon-rayo-majadahonda",
    "liga": 5,
    "jornada": "17",
@@ -28708,6 +28767,50 @@
    "localAbbr": "ZAR",
    "visitanteAbbr": "HER",
    "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-1-17-osa-vil",
+   "liga": 1,
+   "jornada": "17",
+   "inicio": "2026-12-19T18:30:00+01:00",
+   "local": "CA Osasuna",
+   "localId": "osa",
+   "visitante": "Villarreal CF",
+   "visitanteId": "vil",
+   "canales": [
+    "mliga"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-19-bur-gir",
+   "liga": 2,
+   "jornada": "19",
+   "inicio": "2026-12-19T18:30:00+01:00",
+   "local": "Burgos CF",
+   "localId": "bur",
+   "visitante": "Girona FC",
+   "visitanteId": "gir",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-19-rsb-cor",
+   "liga": 2,
+   "jornada": "19",
+   "inicio": "2026-12-19T18:30:00+01:00",
+   "local": "Real Sociedad B",
+   "localId": "rsb",
+   "visitante": "Córdoba CF",
+   "visitanteId": "cor",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
   },
   {
    "id": "2627-5-17-cp-cacereno-cd-coria",
@@ -28792,6 +28895,36 @@
    "visitanteAbbr": "FAB",
    "etiqueta": "Grupo 1",
    "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite TVG; completo, en FANPLAY TV y FootballClub."
+  },
+  {
+   "id": "2627-1-17-bar-rso",
+   "liga": 1,
+   "jornada": "17",
+   "inicio": "2026-12-19T21:00:00+01:00",
+   "local": "FC Barcelona",
+   "localId": "bar",
+   "visitante": "Real Sociedad",
+   "visitanteId": "rso",
+   "canales": [
+    "mliga"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-19-alm-vll",
+   "liga": 2,
+   "jornada": "19",
+   "inicio": "2026-12-19T21:00:00+01:00",
+   "local": "UD Almería",
+   "localId": "alm",
+   "visitante": "Real Valladolid",
+   "visitanteId": "vll",
+   "canales": [
+    "hyper",
+    "daznhm",
+    "orange2"
+   ],
+   "provisional": true
   },
   {
    "id": "2627-5-17-cd-lugo-barakaldo-cf",
@@ -30503,9 +30636,109 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-10T01:07:43+01:00",
-  "cambio": "2026-12-10T00:07:47+01:00",
+  "comprobado": "2026-12-10T02:07:43+01:00",
+  "cambio": "2026-12-10T02:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-10T02:07:43+01:00",
+    "nuevos": 9,
+    "horas": 0,
+    "canales": 9,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: Sevilla FC – Real Racing Club",
+     "Nuevo partido: Valencia CF – RCD Espanyol",
+     "Nuevo partido: CA Osasuna – Villarreal CF",
+     "Nuevo partido: FC Barcelona – Real Sociedad",
+     "Nuevo partido: CE Sabadell – UD Las Palmas",
+     "Nuevo partido: AD Ceuta FC – SD Eibar",
+     "Nuevo partido: Burgos CF – Girona FC",
+     "Nuevo partido: Real Sociedad B – Córdoba CF",
+     "Nuevo partido: UD Almería – Real Valladolid"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-sev-rac",
+       "t": "Sevilla FC – Real Racing Club"
+      },
+      {
+       "id": "2627-1-17-val-esp",
+       "t": "Valencia CF – RCD Espanyol"
+      },
+      {
+       "id": "2627-1-17-osa-vil",
+       "t": "CA Osasuna – Villarreal CF"
+      },
+      {
+       "id": "2627-1-17-bar-rso",
+       "t": "FC Barcelona – Real Sociedad"
+      },
+      {
+       "id": "2627-2-19-sab-lpa",
+       "t": "CE Sabadell – UD Las Palmas"
+      },
+      {
+       "id": "2627-2-19-ceu-eib",
+       "t": "AD Ceuta FC – SD Eibar"
+      },
+      {
+       "id": "2627-2-19-bur-gir",
+       "t": "Burgos CF – Girona FC"
+      },
+      {
+       "id": "2627-2-19-rsb-cor",
+       "t": "Real Sociedad B – Córdoba CF"
+      },
+      {
+       "id": "2627-2-19-alm-vll",
+       "t": "UD Almería – Real Valladolid"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-17-sev-rac",
+       "t": "Sevilla FC – Real Racing Club (Primera)"
+      },
+      {
+       "id": "2627-1-17-val-esp",
+       "t": "Valencia CF – RCD Espanyol (Primera)"
+      },
+      {
+       "id": "2627-1-17-osa-vil",
+       "t": "CA Osasuna – Villarreal CF (Primera)"
+      },
+      {
+       "id": "2627-1-17-bar-rso",
+       "t": "FC Barcelona – Real Sociedad (Primera)"
+      },
+      {
+       "id": "2627-2-19-sab-lpa",
+       "t": "CE Sabadell – UD Las Palmas (Segunda)"
+      },
+      {
+       "id": "2627-2-19-ceu-eib",
+       "t": "AD Ceuta FC – SD Eibar (Segunda)"
+      },
+      {
+       "id": "2627-2-19-bur-gir",
+       "t": "Burgos CF – Girona FC (Segunda)"
+      },
+      {
+       "id": "2627-2-19-rsb-cor",
+       "t": "Real Sociedad B – Córdoba CF (Segunda)"
+      },
+      {
+       "id": "2627-2-19-alm-vll",
+       "t": "UD Almería – Real Valladolid (Segunda)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-10T01:07:43+01:00",
     "nuevos": 0,
@@ -31059,24 +31292,6 @@
     ],
     "detalle": [],
     "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-09T04:07:51+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 30,
     "items": {
      "resultados": [],
      "canales": [],
