@@ -31293,9 +31293,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-10T21:07:50+01:00",
+  "comprobado": "2026-12-10T22:07:50+01:00",
   "cambio": "2026-12-10T21:07:50+01:00",
   "historial": [
+   {
+    "hora": "2026-12-10T22:07:50+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-10T21:07:50+01:00",
     "nuevos": 2,
@@ -32062,41 +32078,6 @@
       {
        "id": "2627-4-fase-liga-j6-bet-como",
        "t": "Real Betis 0-0 Como"
-      }
-     ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-09T23:07:49+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 3,
-    "tablas": [
-     "Segunda"
-    ],
-    "detalle": [
-     "Resultado: FC Andorra 1-0 RCD Mallorca",
-     "Resultado: CD Castellón 2-0 SD Eibar",
-     "Resultado: Granada CF 0-2 CD Tenerife"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-2-13-and-mll",
-       "t": "FC Andorra 1-0 RCD Mallorca"
-      },
-      {
-       "id": "2627-2-13-cas-eib",
-       "t": "CD Castellón 2-0 SD Eibar"
-      },
-      {
-       "id": "2627-2-13-gra-ten",
-       "t": "Granada CF 0-2 CD Tenerife"
       }
      ],
      "canales": [],
