@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T12:07:46+01:00",
+ "actualizado": "2026-12-10T14:07:50+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -29003,6 +29003,56 @@
    "localAbbr": "RFE",
    "visitanteAbbr": "ZAM",
    "etiqueta": "Grupo 1"
+  },
+  {
+   "id": "2627-1-17-ray-mal",
+   "liga": 1,
+   "jornada": "17",
+   "inicio": "2026-12-20T14:00:00+01:00",
+   "local": "Rayo Vallecano",
+   "localId": "ray",
+   "visitante": "Málaga CF",
+   "visitanteId": "mal",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-19-alb-mll",
+   "liga": 2,
+   "jornada": "19",
+   "inicio": "2026-12-20T14:00:00+01:00",
+   "local": "Albacete BP",
+   "localId": "alb",
+   "visitante": "RCD Mallorca",
+   "visitanteId": "mll",
+   "canales": [
+    "hyper",
+    "daznhm",
+    {
+     "name": "IB3",
+     "short": "IB3",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de las Illes Balears y en ib3.org."
+    },
+    {
+     "name": "Replay YouTube",
+     "short": "REP",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de ver en directo y en su web."
+    },
+    {
+     "name": "Replay",
+     "short": "REP",
+     "op": "free",
+     "dial": "",
+     "how": "Gratis por internet, en su web o aplicación."
+    }
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
@@ -30079,17 +30129,6 @@
        "Real Zaragoza"
       ],
       [
-       "cartagena",
-       15,
-       8,
-       4,
-       3,
-       27,
-       16,
-       28,
-       "Cartagena"
-      ],
-      [
        "villarreal-b",
        15,
        7,
@@ -30099,6 +30138,17 @@
        18,
        28,
        "Villarreal B"
+      ],
+      [
+       "cartagena",
+       15,
+       8,
+       4,
+       3,
+       27,
+       16,
+       28,
+       "Cartagena"
       ],
       [
        "ud-ibiza",
@@ -30255,17 +30305,6 @@
        "Águilas FC"
       ],
       [
-       "cd-teruel",
-       15,
-       2,
-       5,
-       8,
-       6,
-       20,
-       11,
-       "CD Teruel"
-      ],
-      [
        "juventud-torremolinos",
        15,
        2,
@@ -30275,6 +30314,17 @@
        27,
        11,
        "Juventud Torremolinos"
+      ],
+      [
+       "cd-teruel",
+       15,
+       2,
+       5,
+       8,
+       6,
+       20,
+       11,
+       "CD Teruel"
       ],
       [
        "rayo-majadahonda",
@@ -30694,9 +30744,48 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-10T13:07:47+01:00",
-  "cambio": "2026-12-10T12:07:46+01:00",
+  "comprobado": "2026-12-10T14:07:50+01:00",
+  "cambio": "2026-12-10T14:07:50+01:00",
   "historial": [
+   {
+    "hora": "2026-12-10T14:07:50+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Rayo Vallecano – Málaga CF",
+     "Nuevo partido: Albacete BP – RCD Mallorca"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-ray-mal",
+       "t": "Rayo Vallecano – Málaga CF"
+      },
+      {
+       "id": "2627-2-19-alb-mll",
+       "t": "Albacete BP – RCD Mallorca"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-17-ray-mal",
+       "t": "Rayo Vallecano – Málaga CF (Primera)"
+      },
+      {
+       "id": "2627-2-19-alb-mll",
+       "t": "Albacete BP – RCD Mallorca (Segunda)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-10T13:07:47+01:00",
     "nuevos": 0,
@@ -31370,22 +31459,6 @@
        "t": "Real Zaragoza – Hércules (1ª RFEF)"
       }
      ]
-    }
-   },
-   {
-    "hora": "2026-12-09T16:07:50+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
     }
    }
   ]
