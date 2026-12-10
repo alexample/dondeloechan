@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T18:07:47+01:00",
+ "actualizado": "2026-12-10T19:07:44+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -29143,6 +29143,129 @@
     "orange2"
    ],
    "provisional": true
+  },
+  {
+   "id": "2627-5-17-ce-europa-gimnastic-de-tarragona",
+   "liga": 5,
+   "jornada": "17",
+   "inicio": "2026-12-20T18:00:00+01:00",
+   "local": "CE Europa",
+   "localId": "ce-europa",
+   "visitante": "Gimnàstic de Tarragona",
+   "visitanteId": "gimnastic-de-tarragona",
+   "canales": [
+    {
+     "name": "Esport3",
+     "short": "E3",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Cataluña y en 3Cat."
+    },
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "EUR",
+   "visitanteAbbr": "NAS",
+   "etiqueta": "Grupo 2",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite Esport3; completo, en FANPLAY TV y FootballClub."
+  },
+  {
+   "id": "2627-5-17-merida-cd-extremadura",
+   "liga": 5,
+   "jornada": "17",
+   "inicio": "2026-12-20T18:15:00+01:00",
+   "local": "Mérida",
+   "localId": "merida",
+   "visitante": "CD Extremadura",
+   "visitanteId": "cd-extremadura",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "MER",
+   "visitanteAbbr": "EXT",
+   "etiqueta": "Grupo 1"
+  },
+  {
+   "id": "2627-5-17-pontevedra-mirandes",
+   "liga": 5,
+   "jornada": "17",
+   "inicio": "2026-12-20T18:15:00+01:00",
+   "local": "Pontevedra",
+   "localId": "pontevedra",
+   "visitante": "Mirandés",
+   "visitanteId": "mirandes",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "PON",
+   "visitanteAbbr": "MIR",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-1-17-ala-elc",
+   "liga": 1,
+   "jornada": "17",
+   "inicio": "2026-12-20T18:30:00+01:00",
+   "local": "Deportivo Alavés",
+   "localId": "ala",
+   "visitante": "Elche CF",
+   "visitanteId": "elc",
+   "canales": [
+    "mliga"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-1-17-get-lev",
+   "liga": 1,
+   "jornada": "17",
+   "inicio": "2026-12-20T18:30:00+01:00",
+   "local": "Getafe CF",
+   "localId": "get",
+   "visitante": "Levante UD",
+   "visitanteId": "lev",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-19-and-cad",
+   "liga": 2,
+   "jornada": "19",
+   "inicio": "2026-12-20T18:30:00+01:00",
+   "local": "FC Andorra",
+   "localId": "and",
+   "visitante": "Cádiz CF",
+   "visitanteId": "cad",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-19-spo-leg",
+   "liga": 2,
+   "jornada": "19",
+   "inicio": "2026-12-20T18:30:00+01:00",
+   "local": "Real Sporting",
+   "localId": "spo",
+   "visitante": "CD Leganés",
+   "visitanteId": "leg",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
@@ -30219,17 +30342,6 @@
        "Real Zaragoza"
       ],
       [
-       "villarreal-b",
-       15,
-       7,
-       7,
-       1,
-       32,
-       18,
-       28,
-       "Villarreal B"
-      ],
-      [
        "cartagena",
        15,
        8,
@@ -30239,6 +30351,17 @@
        16,
        28,
        "Cartagena"
+      ],
+      [
+       "villarreal-b",
+       15,
+       7,
+       7,
+       1,
+       32,
+       18,
+       28,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -30395,17 +30518,6 @@
        "Águilas FC"
       ],
       [
-       "juventud-torremolinos",
-       15,
-       2,
-       5,
-       8,
-       15,
-       27,
-       11,
-       "Juventud Torremolinos"
-      ],
-      [
        "cd-teruel",
        15,
        2,
@@ -30415,6 +30527,17 @@
        20,
        11,
        "CD Teruel"
+      ],
+      [
+       "juventud-torremolinos",
+       15,
+       2,
+       5,
+       8,
+       15,
+       27,
+       11,
+       "Juventud Torremolinos"
       ],
       [
        "rayo-majadahonda",
@@ -30432,7 +30555,7 @@
    }
   },
   "6": {
-   "tras": "Jornada 4",
+   "tras": "Jornada 5",
    "filas": [
     [
      "as-monaco",
@@ -30466,6 +30589,17 @@
      1,
      10,
      "Sint-Truiden VV"
+    ],
+    [
+     "universitatea-craiova",
+     5,
+     3,
+     1,
+     1,
+     9,
+     6,
+     10,
+     "Universitatea Craiova"
     ],
     [
      "ajax",
@@ -30589,17 +30723,6 @@
      "Atalanta"
     ],
     [
-     "universitatea-craiova",
-     4,
-     2,
-     1,
-     1,
-     6,
-     6,
-     7,
-     "Universitatea Craiova"
-    ],
-    [
      "hajduk-split",
      4,
      2,
@@ -30678,12 +30801,12 @@
     ],
     [
      "fc-kairat",
-     4,
+     5,
      1,
      2,
-     1,
+     2,
      4,
-     7,
+     10,
      5,
      "FC Kairat"
     ],
@@ -30834,9 +30957,94 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-10T18:07:47+01:00",
-  "cambio": "2026-12-10T18:07:47+01:00",
+  "comprobado": "2026-12-10T19:07:44+01:00",
+  "cambio": "2026-12-10T19:07:44+01:00",
   "historial": [
+   {
+    "hora": "2026-12-10T19:07:44+01:00",
+    "nuevos": 7,
+    "horas": 0,
+    "canales": 7,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación",
+     "Conference"
+    ],
+    "detalle": [
+     "Nuevo partido: Deportivo Alavés – Elche CF",
+     "Nuevo partido: Getafe CF – Levante UD",
+     "Nuevo partido: FC Andorra – Cádiz CF",
+     "Nuevo partido: Real Sporting – CD Leganés",
+     "Nuevo partido: CE Europa – Gimnàstic de Tarragona",
+     "Nuevo partido: Pontevedra – Mirandés",
+     "Nuevo partido: Mérida – CD Extremadura"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-ala-elc",
+       "t": "Deportivo Alavés – Elche CF"
+      },
+      {
+       "id": "2627-1-17-get-lev",
+       "t": "Getafe CF – Levante UD"
+      },
+      {
+       "id": "2627-2-19-and-cad",
+       "t": "FC Andorra – Cádiz CF"
+      },
+      {
+       "id": "2627-2-19-spo-leg",
+       "t": "Real Sporting – CD Leganés"
+      },
+      {
+       "id": "2627-5-17-ce-europa-gimnastic-de-tarragona",
+       "t": "CE Europa – Gimnàstic de Tarragona"
+      },
+      {
+       "id": "2627-5-17-pontevedra-mirandes",
+       "t": "Pontevedra – Mirandés"
+      },
+      {
+       "id": "2627-5-17-merida-cd-extremadura",
+       "t": "Mérida – CD Extremadura"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-17-ala-elc",
+       "t": "Deportivo Alavés – Elche CF (Primera)"
+      },
+      {
+       "id": "2627-1-17-get-lev",
+       "t": "Getafe CF – Levante UD (Primera)"
+      },
+      {
+       "id": "2627-2-19-and-cad",
+       "t": "FC Andorra – Cádiz CF (Segunda)"
+      },
+      {
+       "id": "2627-2-19-spo-leg",
+       "t": "Real Sporting – CD Leganés (Segunda)"
+      },
+      {
+       "id": "2627-5-17-ce-europa-gimnastic-de-tarragona",
+       "t": "CE Europa – Gimnàstic de Tarragona (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-17-pontevedra-mirandes",
+       "t": "Pontevedra – Mirandés (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-17-merida-cd-extremadura",
+       "t": "Mérida – CD Extremadura (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-10T18:07:47+01:00",
     "nuevos": 0,
@@ -31494,54 +31702,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-09T21:07:43+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 1,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Champions"
-    ],
-    "detalle": [
-     "Nuevo partido: CD Lugo – Barakaldo CF",
-     "Canal confirmado: RCD Espanyol – RC Celta",
-     "Canal confirmado: CD Eldense – FC Andorra",
-     "Resultado: Slovan Bratislava 0-3 Shakhtar Donetsk"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-4-fase-liga-j6-slovan-bratislava-shakhtar-donetsk",
-       "t": "Slovan Bratislava 0-3 Shakhtar Donetsk"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-16-esp-cel",
-       "t": "RCD Espanyol – RC Celta · confirmado"
-      },
-      {
-       "id": "2627-2-18-eld-and",
-       "t": "CD Eldense – FC Andorra · confirmado"
-      },
-      {
-       "id": "2627-5-17-cd-lugo-barakaldo-cf",
-       "t": "CD Lugo – Barakaldo CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-17-cd-lugo-barakaldo-cf",
-       "t": "CD Lugo – Barakaldo CF (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
