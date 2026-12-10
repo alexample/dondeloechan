@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T10:07:50+01:00",
+ "actualizado": "2026-12-10T11:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30026,17 +30026,6 @@
        "Real Zaragoza"
       ],
       [
-       "villarreal-b",
-       15,
-       7,
-       7,
-       1,
-       32,
-       18,
-       28,
-       "Villarreal B"
-      ],
-      [
        "cartagena",
        15,
        8,
@@ -30046,6 +30035,17 @@
        16,
        28,
        "Cartagena"
+      ],
+      [
+       "villarreal-b",
+       15,
+       7,
+       7,
+       1,
+       32,
+       18,
+       28,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -30202,17 +30202,6 @@
        "Águilas FC"
       ],
       [
-       "juventud-torremolinos",
-       15,
-       2,
-       5,
-       8,
-       15,
-       27,
-       11,
-       "Juventud Torremolinos"
-      ],
-      [
        "cd-teruel",
        15,
        2,
@@ -30222,6 +30211,17 @@
        20,
        11,
        "CD Teruel"
+      ],
+      [
+       "juventud-torremolinos",
+       15,
+       2,
+       5,
+       8,
+       15,
+       27,
+       11,
+       "Juventud Torremolinos"
       ],
       [
        "rayo-majadahonda",
@@ -30641,9 +30641,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-10T10:32:50+01:00",
-  "cambio": "2026-12-10T10:07:50+01:00",
+  "comprobado": "2026-12-10T11:07:46+01:00",
+  "cambio": "2026-12-10T11:07:46+01:00",
   "historial": [
+   {
+    "hora": "2026-12-10T11:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-10T10:32:50+01:00",
     "nuevos": 0,
@@ -31298,36 +31316,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-09T13:07:41+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 1,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Ponferradina – Bilbao Athletic"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-17-ponferradina-bilbao-athletic",
-       "t": "Ponferradina – Bilbao Athletic"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-17-ponferradina-bilbao-athletic",
-       "t": "Ponferradina – Bilbao Athletic (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
