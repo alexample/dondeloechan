@@ -31585,9 +31585,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-11T04:23:58+01:00",
+  "comprobado": "2026-12-11T05:07:48+01:00",
   "cambio": "2026-12-11T04:23:58+01:00",
   "historial": [
+   {
+    "hora": "2026-12-11T05:07:48+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-11T04:23:58+01:00",
     "nuevos": 0,
@@ -32293,24 +32309,6 @@
        "t": "Rayo Majadahonda – CA Osasuna: 16/12 a las 21:00"
       }
      ],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-10T07:07:50+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
      "nuevos": []
     }
    }
