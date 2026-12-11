@@ -31600,9 +31600,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-11T17:07:43+01:00",
+  "comprobado": "2026-12-11T18:07:41+01:00",
   "cambio": "2026-12-11T17:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-11T18:07:41+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-11T17:07:43+01:00",
     "nuevos": 0,
@@ -32267,91 +32283,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-10T19:07:44+01:00",
-    "nuevos": 7,
-    "horas": 0,
-    "canales": 7,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación",
-     "Conference"
-    ],
-    "detalle": [
-     "Nuevo partido: Deportivo Alavés – Elche CF",
-     "Nuevo partido: Getafe CF – Levante UD",
-     "Nuevo partido: FC Andorra – Cádiz CF",
-     "Nuevo partido: Real Sporting – CD Leganés",
-     "Nuevo partido: CE Europa – Gimnàstic de Tarragona",
-     "Nuevo partido: Pontevedra – Mirandés",
-     "Nuevo partido: Mérida – CD Extremadura"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-17-ala-elc",
-       "t": "Deportivo Alavés – Elche CF"
-      },
-      {
-       "id": "2627-1-17-get-lev",
-       "t": "Getafe CF – Levante UD"
-      },
-      {
-       "id": "2627-2-19-and-cad",
-       "t": "FC Andorra – Cádiz CF"
-      },
-      {
-       "id": "2627-2-19-spo-leg",
-       "t": "Real Sporting – CD Leganés"
-      },
-      {
-       "id": "2627-5-17-ce-europa-gimnastic-de-tarragona",
-       "t": "CE Europa – Gimnàstic de Tarragona"
-      },
-      {
-       "id": "2627-5-17-pontevedra-mirandes",
-       "t": "Pontevedra – Mirandés"
-      },
-      {
-       "id": "2627-5-17-merida-cd-extremadura",
-       "t": "Mérida – CD Extremadura"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-17-ala-elc",
-       "t": "Deportivo Alavés – Elche CF (Primera)"
-      },
-      {
-       "id": "2627-1-17-get-lev",
-       "t": "Getafe CF – Levante UD (Primera)"
-      },
-      {
-       "id": "2627-2-19-and-cad",
-       "t": "FC Andorra – Cádiz CF (Segunda)"
-      },
-      {
-       "id": "2627-2-19-spo-leg",
-       "t": "Real Sporting – CD Leganés (Segunda)"
-      },
-      {
-       "id": "2627-5-17-ce-europa-gimnastic-de-tarragona",
-       "t": "CE Europa – Gimnàstic de Tarragona (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-17-pontevedra-mirandes",
-       "t": "Pontevedra – Mirandés (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-17-merida-cd-extremadura",
-       "t": "Mérida – CD Extremadura (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
