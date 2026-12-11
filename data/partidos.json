@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T00:07:50+01:00",
+ "actualizado": "2026-12-11T01:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30970,17 +30970,6 @@
        "Real Zaragoza"
       ],
       [
-       "villarreal-b",
-       15,
-       7,
-       7,
-       1,
-       32,
-       18,
-       28,
-       "Villarreal B"
-      ],
-      [
        "cartagena",
        15,
        8,
@@ -30990,6 +30979,17 @@
        16,
        28,
        "Cartagena"
+      ],
+      [
+       "villarreal-b",
+       15,
+       7,
+       7,
+       1,
+       32,
+       18,
+       28,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -31146,17 +31146,6 @@
        "Águilas FC"
       ],
       [
-       "juventud-torremolinos",
-       15,
-       2,
-       5,
-       8,
-       15,
-       27,
-       11,
-       "Juventud Torremolinos"
-      ],
-      [
        "cd-teruel",
        15,
        2,
@@ -31166,6 +31155,17 @@
        20,
        11,
        "CD Teruel"
+      ],
+      [
+       "juventud-torremolinos",
+       15,
+       2,
+       5,
+       8,
+       15,
+       27,
+       11,
+       "Juventud Torremolinos"
       ],
       [
        "rayo-majadahonda",
@@ -31585,9 +31585,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-11T00:07:50+01:00",
-  "cambio": "2026-12-11T00:07:50+01:00",
+  "comprobado": "2026-12-11T01:07:43+01:00",
+  "cambio": "2026-12-11T01:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-11T01:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 12,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-11T00:07:50+01:00",
     "nuevos": 0,
@@ -32288,106 +32306,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-10T02:07:43+01:00",
-    "nuevos": 9,
-    "horas": 0,
-    "canales": 9,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: Sevilla FC – Real Racing Club",
-     "Nuevo partido: Valencia CF – RCD Espanyol",
-     "Nuevo partido: CA Osasuna – Villarreal CF",
-     "Nuevo partido: FC Barcelona – Real Sociedad",
-     "Nuevo partido: CE Sabadell – UD Las Palmas",
-     "Nuevo partido: AD Ceuta FC – SD Eibar",
-     "Nuevo partido: Burgos CF – Girona FC",
-     "Nuevo partido: Real Sociedad B – Córdoba CF",
-     "Nuevo partido: UD Almería – Real Valladolid"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-17-sev-rac",
-       "t": "Sevilla FC – Real Racing Club"
-      },
-      {
-       "id": "2627-1-17-val-esp",
-       "t": "Valencia CF – RCD Espanyol"
-      },
-      {
-       "id": "2627-1-17-osa-vil",
-       "t": "CA Osasuna – Villarreal CF"
-      },
-      {
-       "id": "2627-1-17-bar-rso",
-       "t": "FC Barcelona – Real Sociedad"
-      },
-      {
-       "id": "2627-2-19-sab-lpa",
-       "t": "CE Sabadell – UD Las Palmas"
-      },
-      {
-       "id": "2627-2-19-ceu-eib",
-       "t": "AD Ceuta FC – SD Eibar"
-      },
-      {
-       "id": "2627-2-19-bur-gir",
-       "t": "Burgos CF – Girona FC"
-      },
-      {
-       "id": "2627-2-19-rsb-cor",
-       "t": "Real Sociedad B – Córdoba CF"
-      },
-      {
-       "id": "2627-2-19-alm-vll",
-       "t": "UD Almería – Real Valladolid"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-17-sev-rac",
-       "t": "Sevilla FC – Real Racing Club (Primera)"
-      },
-      {
-       "id": "2627-1-17-val-esp",
-       "t": "Valencia CF – RCD Espanyol (Primera)"
-      },
-      {
-       "id": "2627-1-17-osa-vil",
-       "t": "CA Osasuna – Villarreal CF (Primera)"
-      },
-      {
-       "id": "2627-1-17-bar-rso",
-       "t": "FC Barcelona – Real Sociedad (Primera)"
-      },
-      {
-       "id": "2627-2-19-sab-lpa",
-       "t": "CE Sabadell – UD Las Palmas (Segunda)"
-      },
-      {
-       "id": "2627-2-19-ceu-eib",
-       "t": "AD Ceuta FC – SD Eibar (Segunda)"
-      },
-      {
-       "id": "2627-2-19-bur-gir",
-       "t": "Burgos CF – Girona FC (Segunda)"
-      },
-      {
-       "id": "2627-2-19-rsb-cor",
-       "t": "Real Sociedad B – Córdoba CF (Segunda)"
-      },
-      {
-       "id": "2627-2-19-alm-vll",
-       "t": "UD Almería – Real Valladolid (Segunda)"
-      }
-     ]
     }
    }
   ]
