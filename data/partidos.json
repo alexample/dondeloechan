@@ -31600,9 +31600,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-11T19:07:52+01:00",
+  "comprobado": "2026-12-11T20:07:50+01:00",
   "cambio": "2026-12-11T19:07:52+01:00",
   "historial": [
+   {
+    "hora": "2026-12-11T20:07:50+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-11T19:07:52+01:00",
     "nuevos": 0,
@@ -32205,96 +32221,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-10T21:07:50+01:00",
-    "nuevos": 2,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 9,
-    "tablas": [
-     "Conference"
-    ],
-    "detalle": [
-     "Nuevo partido: RC Deportivo – Real Madrid",
-     "Nuevo partido: CD Castellón – Granada CF",
-     "Canal confirmado: Real Zaragoza – FC Barcelona",
-     "Resultado: København 1-1 Lugano",
-     "Resultado: Getafe CF 4-1 Inter Club d'Escaldes",
-     "Resultado: FC Iberia 1999 0-1 Crvena Zvezda",
-     "Resultado: KuPS 0-1 CSKA Sofia",
-     "Resultado: Lincoln Red Imps 0-4 FC Midtjylland",
-     "Resultado: Riga FC 1-6 Atalanta",
-     "Resultado: Freiburg 2-1 Panathinaikos",
-     "Resultado: SK Brann 1-0 SC Braga",
-     "Resultado: Trabzonspor 2-0 FKB Jablonec"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-6-fase-liga-j5-kobenhavn-lugano",
-       "t": "København 1-1 Lugano"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-get-inter-club-d-escaldes",
-       "t": "Getafe CF 4-1 Inter Club d'Escaldes"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-fc-iberia-1999-crvena-zvezda",
-       "t": "FC Iberia 1999 0-1 Crvena Zvezda"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-kups-cska-sofia",
-       "t": "KuPS 0-1 CSKA Sofia"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-lincoln-red-imps-fc-midtjylland",
-       "t": "Lincoln Red Imps 0-4 FC Midtjylland"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-riga-fc-atalanta",
-       "t": "Riga FC 1-6 Atalanta"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-freiburg-panathinaikos",
-       "t": "Freiburg 2-1 Panathinaikos"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-sk-brann-sc-braga",
-       "t": "SK Brann 1-0 SC Braga"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-trabzonspor-fkb-jablonec",
-       "t": "Trabzonspor 2-0 FKB Jablonec"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-17-dep-rma",
-       "t": "RC Deportivo – Real Madrid"
-      },
-      {
-       "id": "2627-2-19-cas-gra",
-       "t": "CD Castellón – Granada CF"
-      },
-      {
-       "id": "2627-3-1-16-de-final-real-zaragoza-bar",
-       "t": "Real Zaragoza – FC Barcelona · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-17-dep-rma",
-       "t": "RC Deportivo – Real Madrid (Primera)"
-      },
-      {
-       "id": "2627-2-19-cas-gra",
-       "t": "CD Castellón – Granada CF (Segunda)"
-      }
-     ]
     }
    }
   ]
