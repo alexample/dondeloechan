@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T23:07:41+01:00",
+ "actualizado": "2026-12-12T00:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28021,7 +28021,12 @@
    "provisional": false,
    "localAbbr": "SAN",
    "visitanteAbbr": "ALC",
-   "etiqueta": "Grupo 2"
+   "etiqueta": "Grupo 2",
+   "marcador": [
+    0,
+    6
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-16-cartagena-atletico-madrileno",
@@ -31072,7 +31077,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 15",
+     "tras": "Jornada 16",
      "filas": [
       [
        "real-zaragoza",
@@ -31086,15 +31091,15 @@
        "Real Zaragoza"
       ],
       [
-       "villarreal-b",
-       15,
+       "alcorcon",
+       16,
        7,
-       7,
+       8,
        1,
        32,
-       18,
-       28,
-       "Villarreal B"
+       15,
+       29,
+       "Alcorcón"
       ],
       [
        "cartagena",
@@ -31108,6 +31113,17 @@
        "Cartagena"
       ],
       [
+       "villarreal-b",
+       15,
+       7,
+       7,
+       1,
+       32,
+       18,
+       28,
+       "Villarreal B"
+      ],
+      [
        "ud-ibiza",
        15,
        8,
@@ -31117,17 +31133,6 @@
        15,
        27,
        "UD Ibiza"
-      ],
-      [
-       "alcorcon",
-       15,
-       6,
-       8,
-       1,
-       26,
-       15,
-       26,
-       "Alcorcón"
       ],
       [
        "real-murcia",
@@ -31153,12 +31158,12 @@
       ],
       [
        "ue-sant-andreu",
-       15,
+       16,
        6,
        4,
-       5,
+       6,
        23,
-       17,
+       23,
        22,
        "UE Sant Andreu"
       ],
@@ -31174,17 +31179,6 @@
        "Real Madrid Castilla"
       ],
       [
-       "sd-huesca",
-       16,
-       5,
-       6,
-       5,
-       18,
-       21,
-       21,
-       "SD Huesca"
-      ],
-      [
        "hercules",
        15,
        6,
@@ -31194,6 +31188,17 @@
        19,
        21,
        "Hércules"
+      ],
+      [
+       "sd-huesca",
+       16,
+       5,
+       6,
+       5,
+       18,
+       21,
+       21,
+       "SD Huesca"
       ],
       [
        "antequera",
@@ -31262,6 +31267,17 @@
        "Águilas FC"
       ],
       [
+       "cd-teruel",
+       15,
+       2,
+       5,
+       8,
+       6,
+       20,
+       11,
+       "CD Teruel"
+      ],
+      [
        "rayo-majadahonda",
        16,
        3,
@@ -31282,17 +31298,6 @@
        27,
        11,
        "Juventud Torremolinos"
-      ],
-      [
-       "cd-teruel",
-       15,
-       2,
-       5,
-       8,
-       6,
-       20,
-       11,
-       "CD Teruel"
       ]
      ]
     }
@@ -31701,9 +31706,34 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-11T23:07:41+01:00",
-  "cambio": "2026-12-11T23:07:41+01:00",
+  "comprobado": "2026-12-12T00:07:46+01:00",
+  "cambio": "2026-12-12T00:07:46+01:00",
   "historial": [
+   {
+    "hora": "2026-12-12T00:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 1,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: UE Sant Andreu 0-6 Alcorcón"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-16-ue-sant-andreu-alcorcon",
+       "t": "UE Sant Andreu 0-6 Alcorcón"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-11T23:07:41+01:00",
     "nuevos": 0,
@@ -32308,24 +32338,6 @@
     ],
     "detalle": [],
     "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-11T02:07:48+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 23,
     "items": {
      "resultados": [],
      "canales": [],
