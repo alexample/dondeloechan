@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T19:07:52+01:00",
+ "actualizado": "2026-12-11T21:07:45+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -27899,7 +27899,12 @@
    "provisional": false,
    "localAbbr": "MAJ",
    "visitanteAbbr": "HUE",
-   "etiqueta": "Grupo 2"
+   "etiqueta": "Grupo 2",
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-2-18-alm-alb",
@@ -28784,7 +28789,7 @@
    "canales": [
     "mliga"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ARO"
   },
   {
@@ -28799,7 +28804,7 @@
    "canales": [
     "mliga3"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "MIR"
   },
   {
@@ -28814,7 +28819,7 @@
    "canales": [
     "mlc3"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "MAJ"
   },
   {
@@ -28829,7 +28834,7 @@
    "canales": [
     "mliga2"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "SAN"
   },
   {
@@ -29909,6 +29914,35 @@
     "orange2"
    ],
    "provisional": true
+  },
+  {
+   "id": "2627-2-19-clb-eld",
+   "liga": 2,
+   "jornada": "19",
+   "inicio": "2026-12-21T20:30:00+01:00",
+   "local": "Celta Fortuna",
+   "localId": "clb",
+   "visitante": "CD Eldense",
+   "visitanteId": "eld",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-1-17-ath-bet",
+   "liga": 1,
+   "jornada": "17",
+   "inicio": "2026-12-21T21:00:00+01:00",
+   "local": "Athletic Club",
+   "localId": "ath",
+   "visitante": "Real Betis",
+   "visitanteId": "bet",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
@@ -29957,13 +29991,13 @@
     ],
     [
      "sev",
-     15,
+     16,
      7,
-     4,
+     5,
      4,
      28,
      23,
-     25
+     26
     ],
     [
      "ath",
@@ -30097,13 +30131,13 @@
     ],
     [
      "elc",
-     15,
+     16,
      2,
-     5,
+     6,
      8,
      17,
      26,
-     11
+     12
     ],
     [
      "mal",
@@ -30118,7 +30152,7 @@
    ]
   },
   "2": {
-   "tras": "Jornada 17",
+   "tras": "Jornada 18",
    "filas": [
     [
      "cas",
@@ -30132,13 +30166,13 @@
     ],
     [
      "alm",
-     17,
+     18,
      12,
-     2,
      3,
-     30,
-     15,
-     38
+     3,
+     31,
+     16,
+     39
     ],
     [
      "gra",
@@ -30282,13 +30316,13 @@
     ],
     [
      "alb",
-     17,
-     5,
-     2,
-     10,
      18,
-     25,
-     17
+     5,
+     3,
+     10,
+     19,
+     26,
+     18
     ],
     [
      "and",
@@ -31074,12 +31108,12 @@
       ],
       [
        "sd-huesca",
-       15,
+       16,
        5,
        6,
-       4,
+       5,
        18,
-       19,
+       21,
        21,
        "SD Huesca"
       ],
@@ -31161,6 +31195,17 @@
        "Águilas FC"
       ],
       [
+       "rayo-majadahonda",
+       16,
+       3,
+       2,
+       11,
+       11,
+       20,
+       11,
+       "Rayo Majadahonda"
+      ],
+      [
        "juventud-torremolinos",
        15,
        2,
@@ -31181,17 +31226,6 @@
        20,
        11,
        "CD Teruel"
-      ],
-      [
-       "rayo-majadahonda",
-       15,
-       2,
-       2,
-       11,
-       9,
-       20,
-       8,
-       "Rayo Majadahonda"
       ]
      ]
     }
@@ -31600,9 +31634,76 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-11T20:07:50+01:00",
-  "cambio": "2026-12-11T19:07:52+01:00",
+  "comprobado": "2026-12-11T21:07:45+01:00",
+  "cambio": "2026-12-11T21:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-11T21:07:45+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 6,
+    "resultados": 1,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Athletic Club – Real Betis",
+     "Nuevo partido: Celta Fortuna – CD Eldense",
+     "Canal confirmado: Mirandés – RC Deportivo",
+     "Canal confirmado: UE Sant Andreu – Valencia CF",
+     "Canal confirmado: Arosa SC – Atlético de Madrid",
+     "Canal confirmado: Rayo Majadahonda – CA Osasuna",
+     "Resultado: Rayo Majadahonda 2-0 SD Huesca"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-16-rayo-majadahonda-sd-huesca",
+       "t": "Rayo Majadahonda 2-0 SD Huesca"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-1-17-ath-bet",
+       "t": "Athletic Club – Real Betis"
+      },
+      {
+       "id": "2627-2-19-clb-eld",
+       "t": "Celta Fortuna – CD Eldense"
+      },
+      {
+       "id": "2627-3-1-16-de-final-mirandes-dep",
+       "t": "Mirandés – RC Deportivo · confirmado"
+      },
+      {
+       "id": "2627-3-1-16-de-final-ue-sant-andreu-val",
+       "t": "UE Sant Andreu – Valencia CF · confirmado"
+      },
+      {
+       "id": "2627-3-1-16-de-final-arosa-sc-atm",
+       "t": "Arosa SC – Atlético de Madrid · confirmado"
+      },
+      {
+       "id": "2627-3-1-16-de-final-rayo-majadahonda-osa",
+       "t": "Rayo Majadahonda – CA Osasuna · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-17-ath-bet",
+       "t": "Athletic Club – Real Betis (Primera)"
+      },
+      {
+       "id": "2627-2-19-clb-eld",
+       "t": "Celta Fortuna – CD Eldense (Segunda)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-11T20:07:50+01:00",
     "nuevos": 0,
@@ -32205,22 +32306,6 @@
        "t": "Villarreal B – UE Sant Andreu (1ª RFEF)"
       }
      ]
-    }
-   },
-   {
-    "hora": "2026-12-10T22:07:50+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
     }
    }
   ]
