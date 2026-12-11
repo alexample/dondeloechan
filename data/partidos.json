@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T21:07:45+01:00",
+ "actualizado": "2026-12-11T21:49:23+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30155,6 +30155,16 @@
    "tras": "Jornada 18",
    "filas": [
     [
+     "alm",
+     18,
+     13,
+     2,
+     3,
+     32,
+     16,
+     41
+    ],
+    [
      "cas",
      17,
      12,
@@ -30163,16 +30173,6 @@
      30,
      5,
      40
-    ],
-    [
-     "alm",
-     18,
-     12,
-     3,
-     3,
-     31,
-     16,
-     39
     ],
     [
      "gra",
@@ -30318,11 +30318,11 @@
      "alb",
      18,
      5,
-     3,
-     10,
+     2,
+     11,
      19,
-     26,
-     18
+     27,
+     17
     ],
     [
      "and",
@@ -31634,9 +31634,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-11T21:07:45+01:00",
-  "cambio": "2026-12-11T21:07:45+01:00",
+  "comprobado": "2026-12-11T21:49:23+01:00",
+  "cambio": "2026-12-11T21:49:23+01:00",
   "historial": [
+   {
+    "hora": "2026-12-11T21:49:23+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Segunda"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-11T21:07:45+01:00",
     "nuevos": 2,
@@ -32234,78 +32252,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-10T23:07:43+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 1,
-    "resultados": 8,
-    "tablas": [
-     "Primera Federación",
-     "Conference"
-    ],
-    "detalle": [
-     "Nuevo partido: Villarreal B – UE Sant Andreu",
-     "Resultado: AGF Aarhus 1-0 Twente",
-     "Resultado: Brighton 2-2 AS Monaco",
-     "Resultado: Klubi Sportiv Egnatia 3-1 Kauno Žalgiris",
-     "Resultado: FC Thun 2-3 Gent",
-     "Resultado: Hajduk Split 0-4 Nordsjælland",
-     "Resultado: Hearts 1-0 Borac Banja Luka",
-     "Resultado: Mjällby AIF 0-1 Pafos FC",
-     "Resultado: Sint-Truiden VV 2-0 Ajax"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-6-fase-liga-j5-agf-aarhus-twente",
-       "t": "AGF Aarhus 1-0 Twente"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-brighton-as-monaco",
-       "t": "Brighton 2-2 AS Monaco"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-klubi-sportiv-egnatia-kauno-zalgiris",
-       "t": "Klubi Sportiv Egnatia 3-1 Kauno Žalgiris"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-fc-thun-gent",
-       "t": "FC Thun 2-3 Gent"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-hajduk-split-nordsjaelland",
-       "t": "Hajduk Split 0-4 Nordsjælland"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-hearts-borac-banja-luka",
-       "t": "Hearts 1-0 Borac Banja Luka"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-mjallby-aif-pafos-fc",
-       "t": "Mjällby AIF 0-1 Pafos FC"
-      },
-      {
-       "id": "2627-6-fase-liga-j5-sint-truiden-vv-ajax",
-       "t": "Sint-Truiden VV 2-0 Ajax"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-5-17-villarreal-b-ue-sant-andreu",
-       "t": "Villarreal B – UE Sant Andreu"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-17-villarreal-b-ue-sant-andreu",
-       "t": "Villarreal B – UE Sant Andreu (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
