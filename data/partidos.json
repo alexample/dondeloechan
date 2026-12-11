@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T04:23:58+01:00",
+ "actualizado": "2026-12-11T06:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30970,17 +30970,6 @@
        "Real Zaragoza"
       ],
       [
-       "villarreal-b",
-       15,
-       7,
-       7,
-       1,
-       32,
-       18,
-       28,
-       "Villarreal B"
-      ],
-      [
        "cartagena",
        15,
        8,
@@ -30990,6 +30979,17 @@
        16,
        28,
        "Cartagena"
+      ],
+      [
+       "villarreal-b",
+       15,
+       7,
+       7,
+       1,
+       32,
+       18,
+       28,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -31146,17 +31146,6 @@
        "Águilas FC"
       ],
       [
-       "juventud-torremolinos",
-       15,
-       2,
-       5,
-       8,
-       15,
-       27,
-       11,
-       "Juventud Torremolinos"
-      ],
-      [
        "cd-teruel",
        15,
        2,
@@ -31166,6 +31155,17 @@
        20,
        11,
        "CD Teruel"
+      ],
+      [
+       "juventud-torremolinos",
+       15,
+       2,
+       5,
+       8,
+       15,
+       27,
+       11,
+       "Juventud Torremolinos"
       ],
       [
        "rayo-majadahonda",
@@ -31585,9 +31585,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-11T05:07:48+01:00",
-  "cambio": "2026-12-11T04:23:58+01:00",
+  "comprobado": "2026-12-11T06:07:42+01:00",
+  "cambio": "2026-12-11T06:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-11T06:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-11T05:07:48+01:00",
     "nuevos": 0,
@@ -32269,46 +32287,6 @@
      "resultados": [],
      "canales": [],
      "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-10T08:07:48+01:00",
-    "nuevos": 0,
-    "horas": 1,
-    "canales": 4,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nueva hora: Rayo Majadahonda – CA Osasuna, 16/12 21:00"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD – Deportivo Alavés"
-      },
-      {
-       "id": "2627-1-16-vil-ray",
-       "t": "Villarreal CF – Rayo Vallecano"
-      },
-      {
-       "id": "2627-1-16-mal-bar",
-       "t": "Málaga CF – FC Barcelona"
-      },
-      {
-       "id": "2627-1-16-dep-ath",
-       "t": "RC Deportivo – Athletic Club"
-      }
-     ],
-     "horas": [
-      {
-       "id": "2627-3-1-16-de-final-rayo-majadahonda-osa",
-       "t": "Rayo Majadahonda – CA Osasuna: 16/12 a las 21:00"
-      }
-     ],
      "nuevos": []
     }
    }
