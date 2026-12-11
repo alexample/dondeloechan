@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T14:07:43+01:00",
+ "actualizado": "2026-12-11T15:07:45+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28654,9 +28654,9 @@
    "visitante": "Málaga CF",
    "visitanteId": "mal",
    "canales": [
-    "mcopa"
+    "mlc2"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "EUR"
   },
   {
@@ -28669,9 +28669,9 @@
    "visitante": "Real Betis",
    "visitanteId": "bet",
    "canales": [
-    "mcopa"
+    "mliga2"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ZAM"
   },
   {
@@ -28699,9 +28699,9 @@
    "visitante": "Sevilla FC",
    "visitanteId": "sev",
    "canales": [
-    "mcopa"
+    "mliga"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "CAR"
   },
   {
@@ -28737,7 +28737,7 @@
    "visitante": "Albacete BP",
    "visitanteId": "alb",
    "canales": [
-    "mcopa"
+    "mliga4"
    ],
    "provisional": true
   },
@@ -28751,7 +28751,7 @@
    "visitante": "Deportivo Alavés",
    "visitanteId": "ala",
    "canales": [
-    "mcopa"
+    "mlc2"
    ],
    "provisional": true
   },
@@ -28780,7 +28780,7 @@
    "visitante": "Atlético de Madrid",
    "visitanteId": "atm",
    "canales": [
-    "mcopa"
+    "mliga"
    ],
    "provisional": true,
    "localAbbr": "ARO"
@@ -28795,7 +28795,7 @@
    "visitante": "RC Deportivo",
    "visitanteId": "dep",
    "canales": [
-    "mcopa"
+    "mliga3"
    ],
    "provisional": true,
    "localAbbr": "MIR"
@@ -28810,7 +28810,7 @@
    "visitante": "CA Osasuna",
    "visitanteId": "osa",
    "canales": [
-    "mcopa"
+    "mlc3"
    ],
    "provisional": true,
    "localAbbr": "MAJ"
@@ -28825,7 +28825,7 @@
    "visitante": "Valencia CF",
    "visitanteId": "val",
    "canales": [
-    "mcopa"
+    "mliga2"
    ],
    "provisional": true,
    "localAbbr": "SAN"
@@ -31585,9 +31585,66 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-11T14:07:43+01:00",
-  "cambio": "2026-12-11T14:07:43+01:00",
+  "comprobado": "2026-12-11T15:07:45+01:00",
+  "cambio": "2026-12-11T15:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-11T15:07:45+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 9,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Zamora – Real Betis",
+     "Canal confirmado: CE Europa – Málaga CF",
+     "Canal confirmado: Cartagena – Sevilla FC"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-3-1-16-de-final-zamora-bet",
+       "t": "Zamora – Real Betis · confirmado"
+      },
+      {
+       "id": "2627-3-1-16-de-final-ce-europa-mal",
+       "t": "CE Europa – Málaga CF · confirmado"
+      },
+      {
+       "id": "2627-3-1-16-de-final-cartagena-sev",
+       "t": "Cartagena – Sevilla FC · confirmado"
+      },
+      {
+       "id": "2627-3-1-16-de-final-gir-ala",
+       "t": "Girona FC – Deportivo Alavés"
+      },
+      {
+       "id": "2627-3-1-16-de-final-cas-alb",
+       "t": "CD Castellón – Albacete BP"
+      },
+      {
+       "id": "2627-3-1-16-de-final-mirandes-dep",
+       "t": "Mirandés – RC Deportivo"
+      },
+      {
+       "id": "2627-3-1-16-de-final-ue-sant-andreu-val",
+       "t": "UE Sant Andreu – Valencia CF"
+      },
+      {
+       "id": "2627-3-1-16-de-final-arosa-sc-atm",
+       "t": "Arosa SC – Atlético de Madrid"
+      },
+      {
+       "id": "2627-3-1-16-de-final-rayo-majadahonda-osa",
+       "t": "Rayo Majadahonda – CA Osasuna"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-11T14:07:43+01:00",
     "nuevos": 0,
@@ -32196,52 +32253,6 @@
       {
        "id": "2627-2-19-ten-ovi",
        "t": "CD Tenerife – Real Oviedo (Segunda)"
-      }
-     ]
-    }
-   },
-   {
-    "hora": "2026-12-10T16:07:44+01:00",
-    "nuevos": 3,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: SD Huesca – Real Madrid Castilla",
-     "Nuevo partido: Arenas Club – Unionistas de Salamanca",
-     "Nuevo partido: Antequera – Águilas FC"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-17-sd-huesca-real-madrid-castilla",
-       "t": "SD Huesca – Real Madrid Castilla"
-      },
-      {
-       "id": "2627-5-17-arenas-club-unionistas-de-salamanca",
-       "t": "Arenas Club – Unionistas de Salamanca"
-      },
-      {
-       "id": "2627-5-17-antequera-aguilas-fc",
-       "t": "Antequera – Águilas FC"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-17-sd-huesca-real-madrid-castilla",
-       "t": "SD Huesca – Real Madrid Castilla (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-17-arenas-club-unionistas-de-salamanca",
-       "t": "Arenas Club – Unionistas de Salamanca (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-17-antequera-aguilas-fc",
-       "t": "Antequera – Águilas FC (1ª RFEF)"
       }
      ]
     }
