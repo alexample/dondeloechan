@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T21:49:23+01:00",
+ "actualizado": "2026-12-11T22:07:45+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30160,8 +30160,8 @@
      13,
      2,
      3,
-     32,
-     16,
+     33,
+     17,
      41
     ],
     [
@@ -30320,8 +30320,8 @@
      5,
      2,
      11,
-     19,
-     27,
+     20,
+     28,
      17
     ],
     [
@@ -31634,9 +31634,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-11T21:49:23+01:00",
-  "cambio": "2026-12-11T21:49:23+01:00",
+  "comprobado": "2026-12-11T22:07:45+01:00",
+  "cambio": "2026-12-11T22:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-11T22:07:45+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Segunda"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-11T21:49:23+01:00",
     "nuevos": 0,
@@ -32229,24 +32247,6 @@
     ],
     "detalle": [],
     "avisos": 12,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-11T00:07:50+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 23,
     "items": {
      "resultados": [],
      "canales": [],
