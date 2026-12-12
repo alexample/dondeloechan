@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T15:07:42+01:00",
+ "actualizado": "2026-12-12T16:07:41+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28068,7 +28068,72 @@
     "daznll",
     "daznfree"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "5'",
+     "seg": 291,
+     "j": "Petar Ratkov",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "18'",
+     "seg": 1059,
+     "j": "Petar Ratkov",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "51'",
+     "seg": 3030,
+     "j": "Petar Ratkov",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "56'",
+     "seg": 3304,
+     "j": "Toni Martínez",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "64'",
+     "seg": 3840,
+     "j": "Toni Martínez",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "90'+3'",
+     "seg": 5400,
+     "j": "Antonio Sivera",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+12'",
+     "seg": 5400,
+     "j": "Toni Martínez",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-18-leg-ceu",
@@ -28083,7 +28148,68 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    3,
+    3
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "21'",
+     "seg": 1206,
+     "j": "Anuar",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "42'",
+     "seg": 2468,
+     "j": "Álex Sancris",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "48'",
+     "seg": 2861,
+     "j": "Álex Sancris",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "51'",
+     "seg": 3050,
+     "j": "Kuki Zalazar",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "67'",
+     "seg": 4015,
+     "j": "Ignasi Miquel",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'",
+     "seg": 5398,
+     "j": "Alejandro Camacho",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-juventud-torremolinos-ce-europa",
@@ -30110,11 +30236,11 @@
      "ala",
      16,
      5,
-     5,
      6,
-     22,
-     23,
-     20
+     5,
+     25,
+     24,
+     21
     ],
     [
      "rac",
@@ -30177,16 +30303,6 @@
      16
     ],
     [
-     "lev",
-     16,
-     3,
-     6,
-     7,
-     21,
-     27,
-     15
-    ],
-    [
      "cel",
      15,
      2,
@@ -30194,6 +30310,16 @@
      6,
      13,
      18,
+     13
+    ],
+    [
+     "lev",
+     16,
+     2,
+     7,
+     7,
+     22,
+     30,
      13
     ],
     [
@@ -30387,8 +30513,8 @@
      5,
      5,
      8,
-     18,
-     28,
+     20,
+     30,
      20
     ],
     [
@@ -30447,8 +30573,8 @@
      1,
      4,
      13,
-     14,
-     39,
+     16,
+     41,
      7
     ]
    ]
@@ -31082,7 +31208,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 15",
+     "tras": "Jornada 16",
      "filas": [
       [
        "real-zaragoza",
@@ -31184,17 +31310,6 @@
        "Real Madrid Castilla"
       ],
       [
-       "sd-huesca",
-       16,
-       5,
-       6,
-       5,
-       18,
-       21,
-       21,
-       "SD Huesca"
-      ],
-      [
        "hercules",
        15,
        6,
@@ -31204,6 +31319,17 @@
        19,
        21,
        "Hércules"
+      ],
+      [
+       "sd-huesca",
+       16,
+       5,
+       6,
+       5,
+       18,
+       21,
+       21,
+       "SD Huesca"
       ],
       [
        "antequera",
@@ -31272,6 +31398,17 @@
        "Águilas FC"
       ],
       [
+       "cd-teruel",
+       15,
+       2,
+       5,
+       8,
+       6,
+       20,
+       11,
+       "CD Teruel"
+      ],
+      [
        "rayo-majadahonda",
        16,
        3,
@@ -31292,17 +31429,6 @@
        27,
        11,
        "Juventud Torremolinos"
-      ],
-      [
-       "cd-teruel",
-       15,
-       2,
-       5,
-       8,
-       6,
-       20,
-       11,
-       "CD Teruel"
       ]
      ]
     }
@@ -31711,9 +31837,36 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-12T15:07:42+01:00",
-  "cambio": "2026-12-12T15:07:42+01:00",
+  "comprobado": "2026-12-12T16:07:41+01:00",
+  "cambio": "2026-12-12T16:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-12T16:07:41+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 1,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: CD Leganés 3-3 AD Ceuta FC"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-2-18-leg-ceu",
+       "t": "CD Leganés 3-3 AD Ceuta FC"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-12T15:07:42+01:00",
     "nuevos": 0,
@@ -32187,127 +32340,6 @@
     "items": {
      "resultados": [],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-11T17:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 26,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-16-vil-ray",
-       "t": "Villarreal CF – Rayo Vallecano"
-      },
-      {
-       "id": "2627-1-16-rso-get",
-       "t": "Real Sociedad – Getafe CF"
-      },
-      {
-       "id": "2627-2-18-alm-alb",
-       "t": "UD Almería – Albacete BP"
-      },
-      {
-       "id": "2627-2-18-lpa-clb",
-       "t": "UD Las Palmas – Celta Fortuna"
-      },
-      {
-       "id": "2627-2-18-mll-bur",
-       "t": "RCD Mallorca – Burgos CF"
-      },
-      {
-       "id": "2627-3-1-16-de-final-cad-spo",
-       "t": "Cádiz CF – Real Sporting"
-      },
-      {
-       "id": "2627-3-1-16-de-final-gra-ath",
-       "t": "Granada CF – Athletic Club"
-      },
-      {
-       "id": "2627-3-1-16-de-final-real-avila-rma",
-       "t": "Real Ávila – Real Madrid"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-twente-fc-kairat",
-       "t": "Twente – FC Kairat"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-ajax-get",
-       "t": "Ajax – Getafe CF"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-atalanta-mjallby-aif",
-       "t": "Atalanta – Mjällby AIF"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-sc-braga-klubi-sportiv-egnatia",
-       "t": "SC Braga – Klubi Sportiv Egnatia"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-gent-sk-brann",
-       "t": "Gent – SK Brann"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-as-monaco-lincoln-red-imps",
-       "t": "AS Monaco – Lincoln Red Imps"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fkb-jablonec-fc-iberia-1999",
-       "t": "FKB Jablonec – FC Iberia 1999"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-nordsjaelland-kups",
-       "t": "Nordsjælland – KuPS"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fc-midtjylland-hajduk-split",
-       "t": "FC Midtjylland – Hajduk Split"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-panathinaikos-brighton",
-       "t": "Panathinaikos – Brighton"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-lugano-sint-truiden-vv",
-       "t": "Lugano – Sint-Truiden VV"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-cska-sofia-fc-thun",
-       "t": "CSKA Sofia – FC Thun"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-crvena-zvezda-trabzonspor",
-       "t": "Crvena Zvezda – Trabzonspor"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-borac-banja-luka-riga-fc",
-       "t": "Borac Banja Luka – Riga FC"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-inter-club-d-escaldes-agf-aarhus",
-       "t": "Inter Club d'Escaldes – AGF Aarhus"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-pafos-fc-hearts",
-       "t": "Pafos FC – Hearts"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fcu-craiova-1948-kobenhavn",
-       "t": "FCU Craiova 1948 – København"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-kauno-zalgiris-freiburg",
-       "t": "Kauno Žalgiris – Freiburg"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
