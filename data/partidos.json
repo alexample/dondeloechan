@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T18:07:41+01:00",
+ "actualizado": "2026-12-12T19:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28240,7 +28240,6 @@
    "localAbbr": "TOR",
    "visitanteAbbr": "EUR",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     0,
     1
@@ -28289,7 +28288,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-2-18-cad-sab",
@@ -28305,7 +28309,50 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    2,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "11'",
+     "seg": 622,
+     "j": "Ibon Sánchez",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "38'",
+     "seg": 2280,
+     "j": "Antonio Cordero",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "54'",
+     "seg": 3223,
+     "j": "Alain Ribeiro",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "57'",
+     "seg": 3398,
+     "j": "Miquel Codina",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-algeciras-cf-cd-teruel",
@@ -28344,7 +28391,12 @@
    "provisional": false,
    "localAbbr": "LUG",
    "visitanteAbbr": "CUL",
-   "etiqueta": "Grupo 1"
+   "etiqueta": "Grupo 1",
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-16-mirandes-deportivo-fabril",
@@ -28363,7 +28415,12 @@
    "localAbbr": "MIR",
    "visitanteAbbr": "FAB",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    0,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-16-zamora-barakaldo-cf",
@@ -29106,7 +29163,7 @@
    "canales": [
     "mliga3"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-3-1-16-de-final-gra-ath",
@@ -30190,17 +30247,17 @@
  ],
  "clasificacion": {
   "1": {
-   "tras": "Jornada 16",
+   "tras": "Jornada 17",
    "filas": [
     [
      "bar",
+     17,
      16,
-     15,
      0,
      1,
-     62,
+     64,
      18,
-     45
+     48
     ],
     [
      "rma",
@@ -30384,12 +30441,12 @@
     ],
     [
      "mal",
-     15,
+     16,
      0,
      5,
-     10,
+     11,
      13,
-     34,
+     36,
      5
     ]
    ]
@@ -30498,6 +30555,16 @@
      24
     ],
     [
+     "ovi",
+     18,
+     6,
+     5,
+     7,
+     22,
+     24,
+     23
+    ],
+    [
      "ten",
      17,
      5,
@@ -30525,16 +30592,6 @@
      4,
      15,
      16,
-     22
-    ],
-    [
-     "ovi",
-     17,
-     6,
-     4,
-     7,
-     22,
-     24,
      22
     ],
     [
@@ -30579,13 +30636,13 @@
     ],
     [
      "rsb",
-     17,
+     18,
      4,
-     4,
+     5,
      9,
      20,
      30,
-     16
+     17
     ],
     [
      "cad",
@@ -31027,13 +31084,13 @@
      "filas": [
       [
        "cd-lugo",
-       15,
+       16,
        11,
+       3,
        2,
-       2,
-       25,
-       13,
-       35,
+       26,
+       14,
+       36,
        "CD Lugo"
       ],
       [
@@ -31071,12 +31128,12 @@
       ],
       [
        "mirandes",
-       15,
+       16,
        7,
        3,
-       5,
+       6,
        20,
-       15,
+       16,
        24,
        "Mirandés"
       ],
@@ -31159,13 +31216,13 @@
       ],
       [
        "cultural-leonesa",
-       15,
-       5,
-       4,
-       6,
        16,
-       13,
-       19,
+       5,
+       5,
+       6,
+       17,
+       14,
+       20,
        "Cultural Leonesa"
       ],
       [
@@ -31202,6 +31259,17 @@
        "CD Coria"
       ],
       [
+       "deportivo-fabril",
+       16,
+       4,
+       4,
+       8,
+       20,
+       28,
+       16,
+       "Deportivo Fabril"
+      ],
+      [
        "unionistas-de-salamanca",
        15,
        5,
@@ -31224,17 +31292,6 @@
        "Arenas Club"
       ],
       [
-       "deportivo-fabril",
-       15,
-       3,
-       4,
-       8,
-       19,
-       28,
-       13,
-       "Deportivo Fabril"
-      ],
-      [
        "ud-ourense",
        15,
        2,
@@ -31248,7 +31305,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 15",
+     "tras": "Jornada 16",
      "filas": [
       [
        "real-zaragoza",
@@ -31350,17 +31407,6 @@
        "Real Madrid Castilla"
       ],
       [
-       "sd-huesca",
-       16,
-       5,
-       6,
-       5,
-       18,
-       21,
-       21,
-       "SD Huesca"
-      ],
-      [
        "hercules",
        15,
        6,
@@ -31370,6 +31416,17 @@
        19,
        21,
        "Hércules"
+      ],
+      [
+       "sd-huesca",
+       16,
+       5,
+       6,
+       5,
+       18,
+       21,
+       21,
+       "SD Huesca"
       ],
       [
        "antequera",
@@ -31438,6 +31495,17 @@
        "Águilas FC"
       ],
       [
+       "cd-teruel",
+       15,
+       2,
+       5,
+       8,
+       6,
+       20,
+       11,
+       "CD Teruel"
+      ],
+      [
        "rayo-majadahonda",
        16,
        3,
@@ -31458,17 +31526,6 @@
        28,
        11,
        "Juventud Torremolinos"
-      ],
-      [
-       "cd-teruel",
-       15,
-       2,
-       5,
-       8,
-       6,
-       20,
-       11,
-       "CD Teruel"
       ]
      ]
     }
@@ -31877,9 +31934,57 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-12T18:07:41+01:00",
-  "cambio": "2026-12-12T18:07:41+01:00",
+  "comprobado": "2026-12-12T19:07:46+01:00",
+  "cambio": "2026-12-12T19:07:46+01:00",
   "historial": [
+   {
+    "hora": "2026-12-12T19:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 1,
+    "resultados": 4,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Villarreal CF 2-0 Rayo Vallecano",
+     "Resultado: Cádiz CF 2-2 CE Sabadell",
+     "Canal confirmado: Cádiz CF – Real Sporting",
+     "Resultado: Mirandés 0-1 Deportivo Fabril",
+     "Resultado: CD Lugo 1-1 Cultural Leonesa"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-16-vil-ray",
+       "t": "Villarreal CF 2-0 Rayo Vallecano"
+      },
+      {
+       "id": "2627-2-18-cad-sab",
+       "t": "Cádiz CF 2-2 CE Sabadell"
+      },
+      {
+       "id": "2627-5-16-mirandes-deportivo-fabril",
+       "t": "Mirandés 0-1 Deportivo Fabril"
+      },
+      {
+       "id": "2627-5-16-cd-lugo-cultural-leonesa",
+       "t": "CD Lugo 1-1 Cultural Leonesa"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-3-1-16-de-final-cad-spo",
+       "t": "Cádiz CF – Real Sporting · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-12T18:07:41+01:00",
     "nuevos": 0,
@@ -32373,22 +32478,6 @@
        "t": "Celta Fortuna – CD Eldense (Segunda)"
       }
      ]
-    }
-   },
-   {
-    "hora": "2026-12-11T20:07:50+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
     }
    }
   ]
