@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T22:07:41+01:00",
+ "actualizado": "2026-12-12T23:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28715,7 +28715,32 @@
    "canales": [
     "daznll"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "30'",
+     "seg": 1752,
+     "j": "Yassir Zabiri",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "66'",
+     "seg": 3922,
+     "j": "Isco",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-18-lpa-clb",
@@ -28759,7 +28784,32 @@
      "how": "Gratis por internet, en su web o aplicación."
     }
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "86'",
+     "seg": 5128,
+     "j": "Ángel Arcos",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'",
+     "seg": 5366,
+     "j": "Jefté",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-real-madrid-castilla-real-zaragoza",
@@ -30411,11 +30461,11 @@
      "bet",
      16,
      9,
-     3,
      4,
-     27,
+     3,
+     28,
      23,
-     30
+     31
     ],
     [
      "sev",
@@ -30448,16 +30498,6 @@
      23
     ],
     [
-     "rac",
-     16,
-     7,
-     2,
-     7,
-     25,
-     35,
-     23
-    ],
-    [
      "rso",
      16,
      7,
@@ -30475,6 +30515,16 @@
      5,
      25,
      24,
+     21
+    ],
+    [
+     "rac",
+     16,
+     6,
+     3,
+     7,
+     25,
+     36,
      21
     ],
     [
@@ -30668,8 +30718,8 @@
      8,
      3,
      7,
-     26,
      27,
+     28,
      27
     ],
     [
@@ -30768,8 +30818,8 @@
      3,
      7,
      8,
-     22,
-     30,
+     23,
+     31,
      16
     ],
     [
@@ -31491,17 +31541,6 @@
        "UD Ibiza"
       ],
       [
-       "real-murcia",
-       15,
-       7,
-       2,
-       6,
-       17,
-       16,
-       23,
-       "Real Murcia"
-      ],
-      [
        "antequera",
        16,
        6,
@@ -31511,6 +31550,17 @@
        20,
        23,
        "Antequera"
+      ],
+      [
+       "real-murcia",
+       15,
+       7,
+       2,
+       6,
+       17,
+       16,
+       23,
+       "Real Murcia"
       ],
       [
        "real-jaen",
@@ -31546,17 +31596,6 @@
        "Real Madrid Castilla"
       ],
       [
-       "hercules",
-       15,
-       6,
-       3,
-       6,
-       15,
-       19,
-       21,
-       "Hércules"
-      ],
-      [
        "sd-huesca",
        16,
        5,
@@ -31566,6 +31605,17 @@
        21,
        21,
        "SD Huesca"
+      ],
+      [
+       "hercules",
+       15,
+       6,
+       3,
+       6,
+       15,
+       19,
+       21,
+       "Hércules"
       ],
       [
        "atletico-madrileno",
@@ -32062,9 +32112,41 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-12T22:07:41+01:00",
-  "cambio": "2026-12-12T22:07:41+01:00",
+  "comprobado": "2026-12-12T23:07:47+01:00",
+  "cambio": "2026-12-12T23:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-12T23:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 2,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Real Betis 1-1 Real Racing Club",
+     "Resultado: UD Las Palmas 1-1 Celta Fortuna"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-16-bet-rac",
+       "t": "Real Betis 1-1 Real Racing Club"
+      },
+      {
+       "id": "2627-2-18-lpa-clb",
+       "t": "UD Las Palmas 1-1 Celta Fortuna"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-12T22:07:41+01:00",
     "nuevos": 0,
@@ -32665,36 +32747,6 @@
       {
        "id": "2627-5-16-ue-sant-andreu-alcorcon",
        "t": "UE Sant Andreu 0-6 Alcorcón"
-      }
-     ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-11T23:07:41+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 2,
-    "tablas": [
-     "Segunda"
-    ],
-    "detalle": [
-     "Resultado: Elche CF 0-0 Sevilla FC",
-     "Resultado: UD Almería 3-3 Albacete BP"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-16-elc-sev",
-       "t": "Elche CF 0-0 Sevilla FC"
-      },
-      {
-       "id": "2627-2-18-alm-alb",
-       "t": "UD Almería 3-3 Albacete BP"
       }
      ],
      "canales": [],
