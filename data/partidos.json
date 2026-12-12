@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T17:07:41+01:00",
+ "actualizado": "2026-12-12T18:07:41+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28240,7 +28240,12 @@
    "localAbbr": "TOR",
    "visitanteAbbr": "EUR",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    0,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-1-16-vil-ray",
@@ -28255,7 +28260,36 @@
     "mliga2",
     "mliga3"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "18'",
+     "seg": 1036,
+     "j": "Nicolas Pépé",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "81'",
+     "seg": 4811,
+     "j": "Pedro Díaz",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+1'",
+     "seg": 5400,
+     "j": "Pape Gueye",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-18-cad-sab",
@@ -28348,7 +28382,8 @@
    "localAbbr": "ZAM",
    "visitanteAbbr": "BAR",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "estado": "aplazado"
   },
   {
    "id": "2627-1-16-mal-bar",
@@ -30213,7 +30248,7 @@
      7,
      3,
      6,
-     25,
+     26,
      20,
      24
     ],
@@ -30284,7 +30319,7 @@
      3,
      8,
      18,
-     29,
+     30,
      18
     ],
     [
@@ -30483,6 +30518,16 @@
      22
     ],
     [
+     "sab",
+     18,
+     4,
+     10,
+     4,
+     15,
+     16,
+     22
+    ],
+    [
      "ovi",
      17,
      6,
@@ -30491,16 +30536,6 @@
      22,
      24,
      22
-    ],
-    [
-     "sab",
-     18,
-     4,
-     9,
-     5,
-     13,
-     16,
-     21
     ],
     [
      "eld",
@@ -30533,16 +30568,6 @@
      18
     ],
     [
-     "cad",
-     18,
-     4,
-     5,
-     9,
-     26,
-     26,
-     17
-    ],
-    [
      "and",
      17,
      5,
@@ -30561,6 +30586,16 @@
      20,
      30,
      16
+    ],
+    [
+     "cad",
+     18,
+     3,
+     6,
+     9,
+     26,
+     28,
+     15
     ],
     [
      "clb",
@@ -31213,7 +31248,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 16",
+     "tras": "Jornada 15",
      "filas": [
       [
        "real-zaragoza",
@@ -31315,17 +31350,6 @@
        "Real Madrid Castilla"
       ],
       [
-       "hercules",
-       15,
-       6,
-       3,
-       6,
-       15,
-       19,
-       21,
-       "Hércules"
-      ],
-      [
        "sd-huesca",
        16,
        5,
@@ -31335,6 +31359,17 @@
        21,
        21,
        "SD Huesca"
+      ],
+      [
+       "hercules",
+       15,
+       6,
+       3,
+       6,
+       15,
+       19,
+       21,
+       "Hércules"
       ],
       [
        "antequera",
@@ -31359,6 +31394,17 @@
        "Atlético Madrileño"
       ],
       [
+       "ce-europa",
+       16,
+       6,
+       1,
+       9,
+       15,
+       27,
+       19,
+       "CE Europa"
+      ],
+      [
        "gimnastic-de-tarragona",
        15,
        4,
@@ -31381,17 +31427,6 @@
        "Algeciras CF"
       ],
       [
-       "ce-europa",
-       15,
-       5,
-       1,
-       9,
-       14,
-       27,
-       16,
-       "CE Europa"
-      ],
-      [
        "aguilas-fc",
        15,
        2,
@@ -31401,17 +31436,6 @@
        23,
        12,
        "Águilas FC"
-      ],
-      [
-       "cd-teruel",
-       15,
-       2,
-       5,
-       8,
-       6,
-       20,
-       11,
-       "CD Teruel"
       ],
       [
        "rayo-majadahonda",
@@ -31426,14 +31450,25 @@
       ],
       [
        "juventud-torremolinos",
+       16,
+       2,
+       5,
+       9,
+       15,
+       28,
+       11,
+       "Juventud Torremolinos"
+      ],
+      [
+       "cd-teruel",
        15,
        2,
        5,
        8,
-       15,
-       27,
+       6,
+       20,
        11,
-       "Juventud Torremolinos"
+       "CD Teruel"
       ]
      ]
     }
@@ -31842,9 +31877,36 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-12T17:07:41+01:00",
-  "cambio": "2026-12-12T17:07:41+01:00",
+  "comprobado": "2026-12-12T18:07:41+01:00",
+  "cambio": "2026-12-12T18:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-12T18:07:41+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 2,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Juventud Torremolinos 0-1 CE Europa"
+    ],
+    "avisos": 32,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-16-juventud-torremolinos-ce-europa",
+       "t": "Juventud Torremolinos 0-1 CE Europa"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-12T17:07:41+01:00",
     "nuevos": 0,
@@ -32325,36 +32387,6 @@
     "items": {
      "resultados": [],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-11T19:07:52+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Canal confirmado: Girona FC – Deportivo Alavés",
-     "Canal confirmado: CD Castellón – Albacete BP"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-3-1-16-de-final-gir-ala",
-       "t": "Girona FC – Deportivo Alavés · confirmado"
-      },
-      {
-       "id": "2627-3-1-16-de-final-cas-alb",
-       "t": "CD Castellón – Albacete BP · confirmado"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
