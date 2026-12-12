@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T12:02:03+01:00",
+ "actualizado": "2026-12-12T14:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30103,12 +30103,12 @@
     ],
     [
      "ala",
-     15,
+     16,
      5,
      5,
-     5,
+     6,
      22,
-     21,
+     22,
      20
     ],
     [
@@ -30172,6 +30172,16 @@
      16
     ],
     [
+     "lev",
+     16,
+     3,
+     6,
+     7,
+     20,
+     27,
+     15
+    ],
+    [
      "cel",
      15,
      2,
@@ -30190,16 +30200,6 @@
      8,
      24,
      13
-    ],
-    [
-     "lev",
-     15,
-     2,
-     6,
-     7,
-     19,
-     27,
-     12
     ],
     [
      "elc",
@@ -30378,13 +30378,13 @@
     ],
     [
      "leg",
-     17,
+     18,
      5,
-     4,
+     5,
      8,
      17,
      27,
-     19
+     20
     ],
     [
      "alb",
@@ -30438,13 +30438,13 @@
     ],
     [
      "ceu",
-     17,
+     18,
      1,
-     3,
+     4,
      13,
      13,
      38,
-     6
+     7
     ]
    ]
   },
@@ -31077,7 +31077,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 15",
+     "tras": "Jornada 16",
      "filas": [
       [
        "real-zaragoza",
@@ -31102,17 +31102,6 @@
        "Alcorcón"
       ],
       [
-       "villarreal-b",
-       15,
-       7,
-       7,
-       1,
-       32,
-       18,
-       28,
-       "Villarreal B"
-      ],
-      [
        "cartagena",
        15,
        8,
@@ -31122,6 +31111,17 @@
        16,
        28,
        "Cartagena"
+      ],
+      [
+       "villarreal-b",
+       15,
+       7,
+       7,
+       1,
+       32,
+       18,
+       28,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -31179,17 +31179,6 @@
        "Real Madrid Castilla"
       ],
       [
-       "sd-huesca",
-       16,
-       5,
-       6,
-       5,
-       18,
-       21,
-       21,
-       "SD Huesca"
-      ],
-      [
        "hercules",
        15,
        6,
@@ -31199,6 +31188,17 @@
        19,
        21,
        "Hércules"
+      ],
+      [
+       "sd-huesca",
+       16,
+       5,
+       6,
+       5,
+       18,
+       21,
+       21,
+       "SD Huesca"
       ],
       [
        "antequera",
@@ -31267,6 +31267,17 @@
        "Águilas FC"
       ],
       [
+       "cd-teruel",
+       15,
+       2,
+       5,
+       8,
+       6,
+       20,
+       11,
+       "CD Teruel"
+      ],
+      [
        "rayo-majadahonda",
        16,
        3,
@@ -31287,17 +31298,6 @@
        27,
        11,
        "Juventud Torremolinos"
-      ],
-      [
-       "cd-teruel",
-       15,
-       2,
-       5,
-       8,
-       6,
-       20,
-       11,
-       "CD Teruel"
       ]
      ]
     }
@@ -31706,9 +31706,29 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-12T13:07:56+01:00",
-  "cambio": "2026-12-12T12:02:03+01:00",
+  "comprobado": "2026-12-12T14:07:42+01:00",
+  "cambio": "2026-12-12T14:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-12T14:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-12T13:07:56+01:00",
     "nuevos": 0,
@@ -32272,63 +32292,6 @@
     "items": {
      "resultados": [],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-11T15:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 9,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: Zamora – Real Betis",
-     "Canal confirmado: CE Europa – Málaga CF",
-     "Canal confirmado: Cartagena – Sevilla FC"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-3-1-16-de-final-zamora-bet",
-       "t": "Zamora – Real Betis · confirmado"
-      },
-      {
-       "id": "2627-3-1-16-de-final-ce-europa-mal",
-       "t": "CE Europa – Málaga CF · confirmado"
-      },
-      {
-       "id": "2627-3-1-16-de-final-cartagena-sev",
-       "t": "Cartagena – Sevilla FC · confirmado"
-      },
-      {
-       "id": "2627-3-1-16-de-final-gir-ala",
-       "t": "Girona FC – Deportivo Alavés"
-      },
-      {
-       "id": "2627-3-1-16-de-final-cas-alb",
-       "t": "CD Castellón – Albacete BP"
-      },
-      {
-       "id": "2627-3-1-16-de-final-mirandes-dep",
-       "t": "Mirandés – RC Deportivo"
-      },
-      {
-       "id": "2627-3-1-16-de-final-ue-sant-andreu-val",
-       "t": "UE Sant Andreu – Valencia CF"
-      },
-      {
-       "id": "2627-3-1-16-de-final-arosa-sc-atm",
-       "t": "Arosa SC – Atlético de Madrid"
-      },
-      {
-       "id": "2627-3-1-16-de-final-rayo-majadahonda-osa",
-       "t": "Rayo Majadahonda – CA Osasuna"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
