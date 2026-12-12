@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T00:07:46+01:00",
+ "actualizado": "2026-12-12T12:02:03+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -31077,7 +31077,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 16",
+     "tras": "Jornada 15",
      "filas": [
       [
        "real-zaragoza",
@@ -31102,17 +31102,6 @@
        "Alcorcón"
       ],
       [
-       "cartagena",
-       15,
-       8,
-       4,
-       3,
-       27,
-       16,
-       28,
-       "Cartagena"
-      ],
-      [
        "villarreal-b",
        15,
        7,
@@ -31122,6 +31111,17 @@
        18,
        28,
        "Villarreal B"
+      ],
+      [
+       "cartagena",
+       15,
+       8,
+       4,
+       3,
+       27,
+       16,
+       28,
+       "Cartagena"
       ],
       [
        "ud-ibiza",
@@ -31179,17 +31179,6 @@
        "Real Madrid Castilla"
       ],
       [
-       "hercules",
-       15,
-       6,
-       3,
-       6,
-       15,
-       19,
-       21,
-       "Hércules"
-      ],
-      [
        "sd-huesca",
        16,
        5,
@@ -31199,6 +31188,17 @@
        21,
        21,
        "SD Huesca"
+      ],
+      [
+       "hercules",
+       15,
+       6,
+       3,
+       6,
+       15,
+       19,
+       21,
+       "Hércules"
       ],
       [
        "antequera",
@@ -31267,17 +31267,6 @@
        "Águilas FC"
       ],
       [
-       "cd-teruel",
-       15,
-       2,
-       5,
-       8,
-       6,
-       20,
-       11,
-       "CD Teruel"
-      ],
-      [
        "rayo-majadahonda",
        16,
        3,
@@ -31298,6 +31287,17 @@
        27,
        11,
        "Juventud Torremolinos"
+      ],
+      [
+       "cd-teruel",
+       15,
+       2,
+       5,
+       8,
+       6,
+       20,
+       11,
+       "CD Teruel"
       ]
      ]
     }
@@ -31706,9 +31706,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-12T11:07:45+01:00",
-  "cambio": "2026-12-12T00:07:46+01:00",
+  "comprobado": "2026-12-12T12:02:03+01:00",
+  "cambio": "2026-12-12T12:02:03+01:00",
   "historial": [
+   {
+    "hora": "2026-12-12T12:02:03+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-12T11:07:45+01:00",
     "nuevos": 0,
@@ -32310,24 +32328,6 @@
     ],
     "detalle": [],
     "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-11T13:07:50+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 23,
     "items": {
      "resultados": [],
      "canales": [],
