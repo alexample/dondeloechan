@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T19:07:46+01:00",
+ "actualizado": "2026-12-12T20:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28371,7 +28371,12 @@
    "localAbbr": "ALG",
    "visitanteAbbr": "TER",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    2,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-16-cd-lugo-cultural-leonesa",
@@ -28415,7 +28420,6 @@
    "localAbbr": "MIR",
    "visitanteAbbr": "FAB",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     0,
     1
@@ -30255,7 +30259,7 @@
      16,
      0,
      1,
-     64,
+     65,
      18,
      48
     ],
@@ -30446,7 +30450,7 @@
      5,
      11,
      13,
-     36,
+     37,
      5
     ]
    ]
@@ -30545,6 +30549,16 @@
      26
     ],
     [
+     "ovi",
+     18,
+     7,
+     4,
+     7,
+     23,
+     24,
+     25
+    ],
+    [
      "spo",
      17,
      7,
@@ -30553,16 +30567,6 @@
      16,
      20,
      24
-    ],
-    [
-     "ovi",
-     18,
-     6,
-     5,
-     7,
-     22,
-     24,
-     23
     ],
     [
      "ten",
@@ -30638,11 +30642,11 @@
      "rsb",
      18,
      4,
-     5,
-     9,
+     4,
+     10,
      20,
-     30,
-     17
+     31,
+     16
     ],
     [
      "cad",
@@ -31305,7 +31309,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 16",
+     "tras": "Jornada 15",
      "filas": [
       [
        "real-zaragoza",
@@ -31407,17 +31411,6 @@
        "Real Madrid Castilla"
       ],
       [
-       "hercules",
-       15,
-       6,
-       3,
-       6,
-       15,
-       19,
-       21,
-       "Hércules"
-      ],
-      [
        "sd-huesca",
        16,
        5,
@@ -31427,6 +31420,17 @@
        21,
        21,
        "SD Huesca"
+      ],
+      [
+       "hercules",
+       15,
+       6,
+       3,
+       6,
+       15,
+       19,
+       21,
+       "Hércules"
       ],
       [
        "antequera",
@@ -31462,6 +31466,17 @@
        "CE Europa"
       ],
       [
+       "algeciras-cf",
+       16,
+       5,
+       3,
+       8,
+       21,
+       27,
+       18,
+       "Algeciras CF"
+      ],
+      [
        "gimnastic-de-tarragona",
        15,
        4,
@@ -31471,17 +31486,6 @@
        22,
        17,
        "Gimnàstic de Tarragona"
-      ],
-      [
-       "algeciras-cf",
-       15,
-       5,
-       2,
-       8,
-       19,
-       25,
-       17,
-       "Algeciras CF"
       ],
       [
        "aguilas-fc",
@@ -31496,13 +31500,13 @@
       ],
       [
        "cd-teruel",
-       15,
+       16,
        2,
-       5,
-       8,
        6,
-       20,
-       11,
+       8,
+       8,
+       22,
+       12,
        "CD Teruel"
       ],
       [
@@ -31934,9 +31938,36 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-12T19:07:46+01:00",
-  "cambio": "2026-12-12T19:07:46+01:00",
+  "comprobado": "2026-12-12T20:07:43+01:00",
+  "cambio": "2026-12-12T20:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-12T20:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 1,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Algeciras CF 2-2 CD Teruel"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-16-algeciras-cf-cd-teruel",
+       "t": "Algeciras CF 2-2 CD Teruel"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-12T19:07:46+01:00",
     "nuevos": 0,
@@ -32411,73 +32442,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-11T21:07:45+01:00",
-    "nuevos": 2,
-    "horas": 0,
-    "canales": 6,
-    "resultados": 1,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Athletic Club – Real Betis",
-     "Nuevo partido: Celta Fortuna – CD Eldense",
-     "Canal confirmado: Mirandés – RC Deportivo",
-     "Canal confirmado: UE Sant Andreu – Valencia CF",
-     "Canal confirmado: Arosa SC – Atlético de Madrid",
-     "Canal confirmado: Rayo Majadahonda – CA Osasuna",
-     "Resultado: Rayo Majadahonda 2-0 SD Huesca"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-5-16-rayo-majadahonda-sd-huesca",
-       "t": "Rayo Majadahonda 2-0 SD Huesca"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-1-17-ath-bet",
-       "t": "Athletic Club – Real Betis"
-      },
-      {
-       "id": "2627-2-19-clb-eld",
-       "t": "Celta Fortuna – CD Eldense"
-      },
-      {
-       "id": "2627-3-1-16-de-final-mirandes-dep",
-       "t": "Mirandés – RC Deportivo · confirmado"
-      },
-      {
-       "id": "2627-3-1-16-de-final-ue-sant-andreu-val",
-       "t": "UE Sant Andreu – Valencia CF · confirmado"
-      },
-      {
-       "id": "2627-3-1-16-de-final-arosa-sc-atm",
-       "t": "Arosa SC – Atlético de Madrid · confirmado"
-      },
-      {
-       "id": "2627-3-1-16-de-final-rayo-majadahonda-osa",
-       "t": "Rayo Majadahonda – CA Osasuna · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-17-ath-bet",
-       "t": "Athletic Club – Real Betis (Primera)"
-      },
-      {
-       "id": "2627-2-19-clb-eld",
-       "t": "Celta Fortuna – CD Eldense (Segunda)"
-      }
-     ]
     }
    }
   ]
