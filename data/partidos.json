@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T21:07:42+01:00",
+ "actualizado": "2026-12-12T22:07:41+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28596,7 +28596,6 @@
    "localAbbr": "AGU",
    "visitanteAbbr": "VIB",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     3,
     1
@@ -28620,7 +28619,6 @@
    "localAbbr": "COR",
    "visitanteAbbr": "LOG",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     1,
     1
@@ -28644,7 +28642,6 @@
    "localAbbr": "NAS",
    "visitanteAbbr": "ANT",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     0,
     2
@@ -28675,7 +28672,6 @@
    "localAbbr": "RUN",
    "visitanteAbbr": "PON",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite TVG; completo, en FANPLAY TV y FootballClub.",
    "marcador": [
     2,
     0
@@ -30415,11 +30411,11 @@
      "bet",
      16,
      9,
-     4,
      3,
+     4,
      27,
-     22,
-     31
+     23,
+     30
     ],
     [
      "sev",
@@ -30452,6 +30448,16 @@
      23
     ],
     [
+     "rac",
+     16,
+     7,
+     2,
+     7,
+     25,
+     35,
+     23
+    ],
+    [
      "rso",
      16,
      7,
@@ -30469,16 +30475,6 @@
      5,
      25,
      24,
-     21
-    ],
-    [
-     "rac",
-     16,
-     6,
-     3,
-     7,
-     24,
-     35,
      21
     ],
     [
@@ -31495,17 +31491,6 @@
        "UD Ibiza"
       ],
       [
-       "antequera",
-       16,
-       6,
-       5,
-       5,
-       24,
-       20,
-       23,
-       "Antequera"
-      ],
-      [
        "real-murcia",
        15,
        7,
@@ -31515,6 +31500,17 @@
        16,
        23,
        "Real Murcia"
+      ],
+      [
+       "antequera",
+       16,
+       6,
+       5,
+       5,
+       24,
+       20,
+       23,
+       "Antequera"
       ],
       [
        "real-jaen",
@@ -31550,17 +31546,6 @@
        "Real Madrid Castilla"
       ],
       [
-       "sd-huesca",
-       16,
-       5,
-       6,
-       5,
-       18,
-       21,
-       21,
-       "SD Huesca"
-      ],
-      [
        "hercules",
        15,
        6,
@@ -31570,6 +31555,17 @@
        19,
        21,
        "Hércules"
+      ],
+      [
+       "sd-huesca",
+       16,
+       5,
+       6,
+       5,
+       18,
+       21,
+       21,
+       "SD Huesca"
       ],
       [
        "atletico-madrileno",
@@ -32066,9 +32062,28 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-12T21:07:42+01:00",
-  "cambio": "2026-12-12T21:07:42+01:00",
+  "comprobado": "2026-12-12T22:07:41+01:00",
+  "cambio": "2026-12-12T22:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-12T22:07:41+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-12T21:07:42+01:00",
     "nuevos": 0,
@@ -32682,24 +32697,6 @@
        "t": "UD Almería 3-3 Albacete BP"
       }
      ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-11T22:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Segunda"
-    ],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
      "canales": [],
      "horas": [],
      "nuevos": []
