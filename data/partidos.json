@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T20:07:43+01:00",
+ "actualizado": "2026-12-12T21:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28371,7 +28371,6 @@
    "localAbbr": "ALG",
    "visitanteAbbr": "TER",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     2,
     2
@@ -28459,7 +28458,68 @@
     "mliga",
     "mliga3"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    0,
+    6
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "15'",
+     "seg": 899,
+     "j": "Fermín López",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "33'",
+     "seg": 1966,
+     "j": "Fermín López",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45'+4'",
+     "seg": 2700,
+     "j": "Raphinha",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "76'",
+     "seg": 4560,
+     "j": "Gabriel Jesus",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "80'",
+     "seg": 4743,
+     "j": "Gabriel Jesus",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "85'",
+     "seg": 5060,
+     "j": "Karim Adeyemi",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-18-ovi-rsb",
@@ -28474,7 +28534,50 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    2,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "43'",
+     "seg": 2528,
+     "j": "Carlos Fernández",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "81'",
+     "seg": 4855,
+     "j": "Ilyas Chaira",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "87'",
+     "seg": 5184,
+     "j": "Carlos Domínguez",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "89'",
+     "seg": 5296,
+     "j": "Arkaitz Mariezkurrena",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-aguilas-fc-villarreal-b",
@@ -28493,7 +28596,12 @@
    "localAbbr": "AGU",
    "visitanteAbbr": "VIB",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    3,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-16-cd-coria-ud-logrones",
@@ -28512,7 +28620,12 @@
    "localAbbr": "COR",
    "visitanteAbbr": "LOG",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-16-gimnastic-de-tarragona-antequera",
@@ -28531,7 +28644,12 @@
    "localAbbr": "NAS",
    "visitanteAbbr": "ANT",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    0,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-16-real-union-pontevedra",
@@ -28557,7 +28675,12 @@
    "localAbbr": "RUN",
    "visitanteAbbr": "PON",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite TVG; completo, en FANPLAY TV y FootballClub."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite TVG; completo, en FANPLAY TV y FootballClub.",
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-16-unionistas-de-salamanca-ponferradina",
@@ -28577,7 +28700,12 @@
    "provisional": false,
    "localAbbr": "UNI",
    "visitanteAbbr": "PFR",
-   "etiqueta": "Grupo 1"
+   "etiqueta": "Grupo 1",
+   "marcador": [
+    0,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-1-16-bet-rac",
@@ -29181,7 +29309,7 @@
    "canales": [
     "mliga2"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-3-1-16-de-final-real-avila-rma",
@@ -29196,7 +29324,7 @@
     "mliga",
     "mcopa"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "AVI"
   },
   {
@@ -29212,7 +29340,7 @@
     "mlc",
     "mlc3"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "AJA"
   },
   {
@@ -29228,7 +29356,7 @@
     "mlc3",
     "mlc5"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "MON",
    "visitanteAbbr": "LIN"
   },
@@ -29245,7 +29373,7 @@
     "mlc3",
     "mlcmulti"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ATA",
    "visitanteAbbr": "MJA"
   },
@@ -29261,7 +29389,7 @@
    "canales": [
     "mlc3"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "BOR",
    "visitanteAbbr": "RIG"
   },
@@ -29278,7 +29406,7 @@
     "mlc3",
     "mlc8"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "CRV",
    "visitanteAbbr": "TRA"
   },
@@ -29294,7 +29422,7 @@
    "canales": [
     "mlc3"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "CSK",
    "visitanteAbbr": "THU"
   },
@@ -29311,7 +29439,7 @@
     "mlc3",
     "mlc10"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "MID",
    "visitanteAbbr": "HAJ"
   },
@@ -29328,7 +29456,7 @@
     "mlc3",
     "mlc7"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "FCU",
    "visitanteAbbr": "KOB"
   },
@@ -29344,7 +29472,7 @@
    "canales": [
     "mlc3"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "FKB",
    "visitanteAbbr": "IBE"
   },
@@ -29361,7 +29489,7 @@
     "mlc3",
     "mlc11"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "GEN",
    "visitanteAbbr": "BRA"
   },
@@ -29377,7 +29505,7 @@
    "canales": [
     "mlc3"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "INT",
    "visitanteAbbr": "AGF"
   },
@@ -29394,7 +29522,7 @@
     "mlc3",
     "mlc6"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "KAU",
    "visitanteAbbr": "FRE"
   },
@@ -29411,7 +29539,7 @@
     "mlc3",
     "mlc12"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "LUG",
    "visitanteAbbr": "SIN"
   },
@@ -29427,7 +29555,7 @@
    "canales": [
     "mlc3"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "NOR",
    "visitanteAbbr": "KUP"
   },
@@ -29444,7 +29572,7 @@
     "mlc3",
     "mlc13"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "PAF",
    "visitanteAbbr": "HEA"
   },
@@ -29461,7 +29589,7 @@
     "mlc2",
     "mlc3"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "PAN",
    "visitanteAbbr": "BRI"
   },
@@ -29478,7 +29606,7 @@
     "mlc3",
     "mlc9"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "BRA",
    "visitanteAbbr": "KLU"
   },
@@ -29494,7 +29622,7 @@
    "canales": [
     "mlc3"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "TWE",
    "visitanteAbbr": "KAI"
   },
@@ -30259,7 +30387,7 @@
      16,
      0,
      1,
-     65,
+     68,
      18,
      48
     ],
@@ -30285,13 +30413,13 @@
     ],
     [
      "bet",
-     15,
+     16,
      9,
-     3,
+     4,
      3,
      27,
      22,
-     30
+     31
     ],
     [
      "sev",
@@ -30345,13 +30473,13 @@
     ],
     [
      "rac",
-     15,
+     16,
      6,
-     2,
+     3,
      7,
      24,
      35,
-     20
+     21
     ],
     [
      "osa",
@@ -30450,7 +30578,7 @@
      5,
      11,
      13,
-     37,
+     40,
      5
     ]
    ]
@@ -30540,13 +30668,13 @@
     ],
     [
      "lpa",
-     17,
+     18,
      8,
-     2,
+     3,
      7,
      26,
      27,
-     26
+     27
     ],
     [
      "ovi",
@@ -30554,8 +30682,8 @@
      7,
      4,
      7,
-     23,
      24,
+     25,
      25
     ],
     [
@@ -30639,13 +30767,23 @@
      17
     ],
     [
+     "clb",
+     18,
+     3,
+     7,
+     8,
+     22,
+     30,
+     16
+    ],
+    [
      "rsb",
      18,
      4,
      4,
      10,
-     20,
-     31,
+     21,
+     32,
      16
     ],
     [
@@ -30656,16 +30794,6 @@
      9,
      26,
      28,
-     15
-    ],
-    [
-     "clb",
-     17,
-     3,
-     6,
-     8,
-     22,
-     30,
      15
     ],
     [
@@ -31084,7 +31212,7 @@
   "5": {
    "grupos": {
     "Grupo 1": {
-     "tras": "Jornada 15",
+     "tras": "Jornada 16",
      "filas": [
       [
        "cd-lugo",
@@ -31099,13 +31227,13 @@
       ],
       [
        "ud-logrones",
-       15,
+       16,
        8,
-       4,
+       5,
        3,
-       27,
-       18,
        28,
+       19,
+       29,
        "UD Logroñés"
       ],
       [
@@ -31131,6 +31259,17 @@
        "Real Avilés Industrial"
       ],
       [
+       "real-union",
+       16,
+       6,
+       6,
+       4,
+       26,
+       21,
+       24,
+       "Real Unión"
+      ],
+      [
        "mirandes",
        16,
        7,
@@ -31143,24 +31282,24 @@
       ],
       [
        "pontevedra",
-       15,
+       16,
        7,
        3,
-       5,
+       6,
        17,
-       17,
+       19,
        24,
        "Pontevedra"
       ],
       [
        "ponferradina",
-       15,
+       16,
        5,
-       7,
+       8,
        3,
        13,
        12,
-       22,
+       23,
        "Ponferradina"
       ],
       [
@@ -31184,17 +31323,6 @@
        18,
        21,
        "Mérida"
-      ],
-      [
-       "real-union",
-       15,
-       5,
-       6,
-       4,
-       24,
-       21,
-       21,
-       "Real Unión"
       ],
       [
        "barakaldo-cf",
@@ -31241,6 +31369,17 @@
        "Zamora"
       ],
       [
+       "cd-coria",
+       16,
+       4,
+       6,
+       6,
+       24,
+       26,
+       18,
+       "CD Coria"
+      ],
+      [
        "cp-cacereno",
        15,
        5,
@@ -31252,15 +31391,15 @@
        "CP Cacereño"
       ],
       [
-       "cd-coria",
-       15,
-       4,
+       "unionistas-de-salamanca",
+       16,
        5,
-       6,
-       23,
+       2,
+       9,
+       17,
        25,
        17,
-       "CD Coria"
+       "Unionistas de Salamanca"
       ],
       [
        "deportivo-fabril",
@@ -31272,17 +31411,6 @@
        28,
        16,
        "Deportivo Fabril"
-      ],
-      [
-       "unionistas-de-salamanca",
-       15,
-       5,
-       1,
-       9,
-       17,
-       25,
-       16,
-       "Unionistas de Salamanca"
       ],
       [
        "arenas-club",
@@ -31309,7 +31437,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 15",
+     "tras": "Jornada 16",
      "filas": [
       [
        "real-zaragoza",
@@ -31346,12 +31474,12 @@
       ],
       [
        "villarreal-b",
-       15,
+       16,
        7,
        7,
-       1,
-       32,
-       18,
+       2,
+       33,
+       21,
        28,
        "Villarreal B"
       ],
@@ -31365,6 +31493,17 @@
        15,
        27,
        "UD Ibiza"
+      ],
+      [
+       "antequera",
+       16,
+       6,
+       5,
+       5,
+       24,
+       20,
+       23,
+       "Antequera"
       ],
       [
        "real-murcia",
@@ -31433,17 +31572,6 @@
        "Hércules"
       ],
       [
-       "antequera",
-       15,
-       5,
-       5,
-       5,
-       22,
-       20,
-       20,
-       "Antequera"
-      ],
-      [
        "atletico-madrileno",
        16,
        5,
@@ -31478,24 +31606,24 @@
       ],
       [
        "gimnastic-de-tarragona",
-       15,
+       16,
        4,
        5,
-       6,
+       7,
        18,
-       22,
+       24,
        17,
        "Gimnàstic de Tarragona"
       ],
       [
        "aguilas-fc",
-       15,
-       2,
+       16,
+       3,
        6,
        7,
-       13,
-       23,
-       12,
+       16,
+       24,
+       15,
        "Águilas FC"
       ],
       [
@@ -31938,9 +32066,160 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-12T20:07:43+01:00",
-  "cambio": "2026-12-12T20:07:43+01:00",
+  "comprobado": "2026-12-12T21:07:42+01:00",
+  "cambio": "2026-12-12T21:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-12T21:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 20,
+    "resultados": 7,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Málaga CF 0-6 FC Barcelona",
+     "Resultado: Real Oviedo 2-1 Real Sociedad B",
+     "Canal confirmado: Granada CF – Athletic Club",
+     "Canal confirmado: Real Ávila – Real Madrid",
+     "Canal confirmado: Twente – FC Kairat",
+     "Canal confirmado: Ajax – Getafe CF",
+     "Canal confirmado: Atalanta – Mjällby AIF",
+     "Canal confirmado: SC Braga – Klubi Sportiv Egnatia",
+     "Canal confirmado: Gent – SK Brann",
+     "Canal confirmado: AS Monaco – Lincoln Red Imps",
+     "Canal confirmado: FKB Jablonec – FC Iberia 1999",
+     "Canal confirmado: Nordsjælland – KuPS",
+     "Canal confirmado: FC Midtjylland – Hajduk Split",
+     "Canal confirmado: Panathinaikos – Brighton",
+     "Canal confirmado: Lugano – Sint-Truiden VV",
+     "Canal confirmado: CSKA Sofia – FC Thun",
+     "Canal confirmado: Crvena Zvezda – Trabzonspor",
+     "Canal confirmado: Borac Banja Luka – Riga FC",
+     "Canal confirmado: Inter Club d'Escaldes – AGF Aarhus",
+     "Canal confirmado: Pafos FC – Hearts"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-16-mal-bar",
+       "t": "Málaga CF 0-6 FC Barcelona"
+      },
+      {
+       "id": "2627-2-18-ovi-rsb",
+       "t": "Real Oviedo 2-1 Real Sociedad B"
+      },
+      {
+       "id": "2627-5-16-cd-coria-ud-logrones",
+       "t": "CD Coria 1-1 UD Logroñés"
+      },
+      {
+       "id": "2627-5-16-real-union-pontevedra",
+       "t": "Real Unión 2-0 Pontevedra"
+      },
+      {
+       "id": "2627-5-16-unionistas-de-salamanca-ponferradina",
+       "t": "Unionistas de Salamanca 0-0 Ponferradina"
+      },
+      {
+       "id": "2627-5-16-aguilas-fc-villarreal-b",
+       "t": "Águilas FC 3-1 Villarreal B"
+      },
+      {
+       "id": "2627-5-16-gimnastic-de-tarragona-antequera",
+       "t": "Gimnàstic de Tarragona 0-2 Antequera"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-3-1-16-de-final-gra-ath",
+       "t": "Granada CF – Athletic Club · confirmado"
+      },
+      {
+       "id": "2627-3-1-16-de-final-real-avila-rma",
+       "t": "Real Ávila – Real Madrid · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-twente-fc-kairat",
+       "t": "Twente – FC Kairat · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-ajax-get",
+       "t": "Ajax – Getafe CF · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-atalanta-mjallby-aif",
+       "t": "Atalanta – Mjällby AIF · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-sc-braga-klubi-sportiv-egnatia",
+       "t": "SC Braga – Klubi Sportiv Egnatia · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-gent-sk-brann",
+       "t": "Gent – SK Brann · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-as-monaco-lincoln-red-imps",
+       "t": "AS Monaco – Lincoln Red Imps · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-fkb-jablonec-fc-iberia-1999",
+       "t": "FKB Jablonec – FC Iberia 1999 · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-nordsjaelland-kups",
+       "t": "Nordsjælland – KuPS · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-fc-midtjylland-hajduk-split",
+       "t": "FC Midtjylland – Hajduk Split · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-panathinaikos-brighton",
+       "t": "Panathinaikos – Brighton · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-lugano-sint-truiden-vv",
+       "t": "Lugano – Sint-Truiden VV · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-cska-sofia-fc-thun",
+       "t": "CSKA Sofia – FC Thun · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-crvena-zvezda-trabzonspor",
+       "t": "Crvena Zvezda – Trabzonspor · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-borac-banja-luka-riga-fc",
+       "t": "Borac Banja Luka – Riga FC · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-inter-club-d-escaldes-agf-aarhus",
+       "t": "Inter Club d'Escaldes – AGF Aarhus · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-pafos-fc-hearts",
+       "t": "Pafos FC – Hearts · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-fcu-craiova-1948-kobenhavn",
+       "t": "FCU Craiova 1948 – København · confirmado"
+      },
+      {
+       "id": "2627-6-fase-liga-j6-kauno-zalgiris-freiburg",
+       "t": "Kauno Žalgiris – Freiburg · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-12T20:07:43+01:00",
     "nuevos": 0,
@@ -32410,24 +32689,6 @@
    },
    {
     "hora": "2026-12-11T22:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Segunda"
-    ],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-11T21:49:23+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
