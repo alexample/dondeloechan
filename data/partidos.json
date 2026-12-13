@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T18:07:47+01:00",
+ "actualizado": "2026-12-13T18:35:37+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -29079,7 +29079,12 @@
      "pen": false,
      "pp": true
     }
-   ]
+   ],
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-2-18-gra-gir",
@@ -29096,7 +29101,12 @@
     "orange2"
    ],
    "provisional": false,
-   "goles": []
+   "goles": [],
+   "marcador": [
+    0,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-16-real-aviles-industrial-merida",
@@ -30612,13 +30622,13 @@
     ],
     [
      "rso",
-     16,
+     17,
      7,
-     1,
+     2,
      8,
      26,
      34,
-     22
+     23
     ],
     [
      "ala",
@@ -30691,6 +30701,16 @@
      17
     ],
     [
+     "get",
+     16,
+     3,
+     5,
+     8,
+     8,
+     24,
+     14
+    ],
+    [
      "cel",
      15,
      2,
@@ -30708,16 +30728,6 @@
      7,
      22,
      30,
-     13
-    ],
-    [
-     "get",
-     15,
-     3,
-     4,
-     8,
-     8,
-     24,
      13
     ],
     [
@@ -30747,13 +30757,13 @@
    "filas": [
     [
      "cas",
-     17,
+     18,
      12,
-     4,
+     5,
      1,
      30,
      5,
-     40
+     41
     ],
     [
      "alm",
@@ -30787,22 +30797,32 @@
     ],
     [
      "bur",
-     17,
+     18,
      9,
-     3,
+     4,
      5,
      25,
      23,
-     30
+     31
     ],
     [
      "cor",
-     17,
+     18,
      9,
-     2,
+     3,
      6,
      35,
      27,
+     30
+    ],
+    [
+     "mll",
+     18,
+     7,
+     8,
+     3,
+     19,
+     11,
      29
     ],
     [
@@ -30814,16 +30834,6 @@
      26,
      19,
      29
-    ],
-    [
-     "mll",
-     17,
-     7,
-     7,
-     3,
-     19,
-     11,
-     28
     ],
     [
      "lpa",
@@ -32225,9 +32235,40 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-13T18:07:47+01:00",
-  "cambio": "2026-12-13T18:07:47+01:00",
+  "comprobado": "2026-12-13T18:35:37+01:00",
+  "cambio": "2026-12-13T18:35:37+01:00",
   "historial": [
+   {
+    "hora": "2026-12-13T18:35:37+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 2,
+    "tablas": [
+     "Primera",
+     "Segunda"
+    ],
+    "detalle": [
+     "Resultado: RC Deportivo 1-1 Athletic Club",
+     "Resultado: Granada CF 0-0 Girona FC"
+    ],
+    "avisos": 45,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-16-dep-ath",
+       "t": "RC Deportivo 1-1 Athletic Club"
+      },
+      {
+       "id": "2627-2-18-gra-gir",
+       "t": "Granada CF 0-0 Girona FC"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-13T18:07:47+01:00",
     "nuevos": 0,
@@ -32799,33 +32840,6 @@
        "t": "Kauno Žalgiris – Freiburg · confirmado"
       }
      ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-12T20:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 1,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Algeciras CF 2-2 CD Teruel"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-5-16-algeciras-cf-cd-teruel",
-       "t": "Algeciras CF 2-2 CD Teruel"
-      }
-     ],
-     "canales": [],
      "horas": [],
      "nuevos": []
     }
