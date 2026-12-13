@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T15:07:46+01:00",
+ "actualizado": "2026-12-13T16:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28867,7 +28867,6 @@
    "localAbbr": "BIL",
    "visitanteAbbr": "OUR",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     2,
     0
@@ -28911,7 +28910,54 @@
    "canales": [
     "daznll"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "18'",
+     "seg": 1055,
+     "j": "Copete",
+     "lado": "L",
+     "pen": false,
+     "pp": true
+    },
+    {
+     "t": "g",
+     "min": "29'",
+     "seg": 1707,
+     "j": "Umar Sadiq",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "34'",
+     "seg": 2016,
+     "j": "Alejandro Grimaldo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "44'",
+     "seg": 2589,
+     "j": "Arnaut Danjuma",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "87'",
+     "seg": 5171,
+     "j": "Hugo Duro",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-18-eib-spo",
@@ -28927,7 +28973,32 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    0,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "r",
+     "min": "75'",
+     "seg": 4450,
+     "j": "Anaitz Arbilla",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "82'",
+     "seg": 4894,
+     "j": "Andrés Ferrari",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-cd-extremadura-arenas-club",
@@ -32128,9 +32199,32 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-13T15:07:46+01:00",
-  "cambio": "2026-12-13T15:07:46+01:00",
+  "comprobado": "2026-12-13T16:07:42+01:00",
+  "cambio": "2026-12-13T16:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-13T16:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 1,
+    "tablas": [],
+    "detalle": [
+     "Resultado: SD Eibar 0-0 Real Sporting"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-2-18-eib-spo",
+       "t": "SD Eibar 0-0 Real Sporting"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-13T15:07:46+01:00",
     "nuevos": 0,
@@ -32734,32 +32828,6 @@
       {
        "id": "2627-5-16-juventud-torremolinos-ce-europa",
        "t": "Juventud Torremolinos 0-1 CE Europa"
-      }
-     ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-12T17:07:41+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 1,
-    "tablas": [
-     "Primera",
-     "Segunda"
-    ],
-    "detalle": [
-     "Resultado: Levante UD 3-3 Deportivo Alavés"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-16-lev-ala",
-       "t": "Levante UD 3-3 Deportivo Alavés"
       }
      ],
      "canales": [],
