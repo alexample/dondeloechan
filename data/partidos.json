@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T18:35:37+01:00",
+ "actualizado": "2026-12-13T19:07:41+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -29022,7 +29022,12 @@
    "localAbbr": "EXT",
    "visitanteAbbr": "ARE",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    3,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-16-real-murcia-real-jaen",
@@ -29042,7 +29047,12 @@
    "provisional": false,
    "localAbbr": "MUR",
    "visitanteAbbr": "JAE",
-   "etiqueta": "Grupo 2"
+   "etiqueta": "Grupo 2",
+   "marcador": [
+    3,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-1-16-dep-ath",
@@ -29810,7 +29820,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ATM",
    "visitanteAbbr": "ALG",
    "etiqueta": "Grupo 2"
@@ -30796,13 +30806,13 @@
      31
     ],
     [
-     "bur",
+     "mll",
      18,
-     9,
-     4,
-     5,
-     25,
-     23,
+     8,
+     7,
+     3,
+     20,
+     11,
      31
     ],
     [
@@ -30816,14 +30826,14 @@
      30
     ],
     [
-     "mll",
+     "bur",
      18,
-     7,
-     8,
+     9,
      3,
-     19,
-     11,
-     29
+     6,
+     25,
+     24,
+     30
     ],
     [
      "eib",
@@ -31461,6 +31471,17 @@
        "Pontevedra"
       ],
       [
+       "cd-extremadura",
+       16,
+       7,
+       2,
+       7,
+       31,
+       22,
+       23,
+       "CD Extremadura"
+      ],
+      [
        "ponferradina",
        16,
        5,
@@ -31503,17 +31524,6 @@
        15,
        21,
        "Barakaldo CF"
-      ],
-      [
-       "cd-extremadura",
-       15,
-       6,
-       2,
-       7,
-       28,
-       22,
-       20,
-       "CD Extremadura"
       ],
       [
        "cultural-leonesa",
@@ -31583,12 +31593,12 @@
       ],
       [
        "arenas-club",
-       15,
+       16,
        3,
        5,
-       7,
+       8,
        15,
-       29,
+       32,
        14,
        "Arenas Club"
       ],
@@ -31664,6 +31674,17 @@
        "UD Ibiza"
       ],
       [
+       "real-murcia",
+       16,
+       8,
+       2,
+       6,
+       20,
+       17,
+       26,
+       "Real Murcia"
+      ],
+      [
        "antequera",
        16,
        6,
@@ -31675,24 +31696,13 @@
        "Antequera"
       ],
       [
-       "real-murcia",
-       15,
-       7,
-       2,
-       6,
-       17,
-       16,
-       23,
-       "Real Murcia"
-      ],
-      [
        "real-jaen",
-       15,
+       16,
        6,
        5,
-       4,
-       25,
-       25,
+       5,
+       26,
+       28,
        23,
        "Real Jaén"
       ],
@@ -31719,17 +31729,6 @@
        "Real Madrid Castilla"
       ],
       [
-       "sd-huesca",
-       16,
-       5,
-       6,
-       5,
-       18,
-       21,
-       21,
-       "SD Huesca"
-      ],
-      [
        "hercules",
        15,
        6,
@@ -31739,6 +31738,17 @@
        19,
        21,
        "Hércules"
+      ],
+      [
+       "sd-huesca",
+       16,
+       5,
+       6,
+       5,
+       18,
+       21,
+       21,
+       "SD Huesca"
       ],
       [
        "atletico-madrileno",
@@ -32235,9 +32245,46 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-13T18:35:37+01:00",
-  "cambio": "2026-12-13T18:35:37+01:00",
+  "comprobado": "2026-12-13T19:07:41+01:00",
+  "cambio": "2026-12-13T19:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-13T19:07:41+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 1,
+    "resultados": 2,
+    "tablas": [
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Canal confirmado: Atlético Madrileño – Algeciras CF",
+     "Resultado: CD Extremadura 3-0 Arenas Club",
+     "Resultado: Real Murcia 3-1 Real Jaén"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-16-cd-extremadura-arenas-club",
+       "t": "CD Extremadura 3-0 Arenas Club"
+      },
+      {
+       "id": "2627-5-16-real-murcia-real-jaen",
+       "t": "Real Murcia 3-1 Real Jaén"
+      }
+     ],
+     "canales": [
+      {
+       "id": "2627-5-17-atletico-madrileno-algeciras-cf",
+       "t": "Atlético Madrileño – Algeciras CF · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-13T18:35:37+01:00",
     "nuevos": 0,
@@ -32689,157 +32736,6 @@
     "items": {
      "resultados": [],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-12T21:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 20,
-    "resultados": 7,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Málaga CF 0-6 FC Barcelona",
-     "Resultado: Real Oviedo 2-1 Real Sociedad B",
-     "Canal confirmado: Granada CF – Athletic Club",
-     "Canal confirmado: Real Ávila – Real Madrid",
-     "Canal confirmado: Twente – FC Kairat",
-     "Canal confirmado: Ajax – Getafe CF",
-     "Canal confirmado: Atalanta – Mjällby AIF",
-     "Canal confirmado: SC Braga – Klubi Sportiv Egnatia",
-     "Canal confirmado: Gent – SK Brann",
-     "Canal confirmado: AS Monaco – Lincoln Red Imps",
-     "Canal confirmado: FKB Jablonec – FC Iberia 1999",
-     "Canal confirmado: Nordsjælland – KuPS",
-     "Canal confirmado: FC Midtjylland – Hajduk Split",
-     "Canal confirmado: Panathinaikos – Brighton",
-     "Canal confirmado: Lugano – Sint-Truiden VV",
-     "Canal confirmado: CSKA Sofia – FC Thun",
-     "Canal confirmado: Crvena Zvezda – Trabzonspor",
-     "Canal confirmado: Borac Banja Luka – Riga FC",
-     "Canal confirmado: Inter Club d'Escaldes – AGF Aarhus",
-     "Canal confirmado: Pafos FC – Hearts"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-16-mal-bar",
-       "t": "Málaga CF 0-6 FC Barcelona"
-      },
-      {
-       "id": "2627-2-18-ovi-rsb",
-       "t": "Real Oviedo 2-1 Real Sociedad B"
-      },
-      {
-       "id": "2627-5-16-cd-coria-ud-logrones",
-       "t": "CD Coria 1-1 UD Logroñés"
-      },
-      {
-       "id": "2627-5-16-real-union-pontevedra",
-       "t": "Real Unión 2-0 Pontevedra"
-      },
-      {
-       "id": "2627-5-16-unionistas-de-salamanca-ponferradina",
-       "t": "Unionistas de Salamanca 0-0 Ponferradina"
-      },
-      {
-       "id": "2627-5-16-aguilas-fc-villarreal-b",
-       "t": "Águilas FC 3-1 Villarreal B"
-      },
-      {
-       "id": "2627-5-16-gimnastic-de-tarragona-antequera",
-       "t": "Gimnàstic de Tarragona 0-2 Antequera"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-3-1-16-de-final-gra-ath",
-       "t": "Granada CF – Athletic Club · confirmado"
-      },
-      {
-       "id": "2627-3-1-16-de-final-real-avila-rma",
-       "t": "Real Ávila – Real Madrid · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-twente-fc-kairat",
-       "t": "Twente – FC Kairat · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-ajax-get",
-       "t": "Ajax – Getafe CF · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-atalanta-mjallby-aif",
-       "t": "Atalanta – Mjällby AIF · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-sc-braga-klubi-sportiv-egnatia",
-       "t": "SC Braga – Klubi Sportiv Egnatia · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-gent-sk-brann",
-       "t": "Gent – SK Brann · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-as-monaco-lincoln-red-imps",
-       "t": "AS Monaco – Lincoln Red Imps · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fkb-jablonec-fc-iberia-1999",
-       "t": "FKB Jablonec – FC Iberia 1999 · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-nordsjaelland-kups",
-       "t": "Nordsjælland – KuPS · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fc-midtjylland-hajduk-split",
-       "t": "FC Midtjylland – Hajduk Split · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-panathinaikos-brighton",
-       "t": "Panathinaikos – Brighton · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-lugano-sint-truiden-vv",
-       "t": "Lugano – Sint-Truiden VV · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-cska-sofia-fc-thun",
-       "t": "CSKA Sofia – FC Thun · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-crvena-zvezda-trabzonspor",
-       "t": "Crvena Zvezda – Trabzonspor · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-borac-banja-luka-riga-fc",
-       "t": "Borac Banja Luka – Riga FC · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-inter-club-d-escaldes-agf-aarhus",
-       "t": "Inter Club d'Escaldes – AGF Aarhus · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-pafos-fc-hearts",
-       "t": "Pafos FC – Hearts · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fcu-craiova-1948-kobenhavn",
-       "t": "FCU Craiova 1948 – København · confirmado"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-kauno-zalgiris-freiburg",
-       "t": "Kauno Žalgiris – Freiburg · confirmado"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
