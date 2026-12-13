@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T22:07:42+01:00",
+ "actualizado": "2026-12-13T23:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -29316,7 +29316,12 @@
    "provisional": false,
    "localAbbr": "HER",
    "visitanteAbbr": "IBI",
-   "etiqueta": "Grupo 2"
+   "etiqueta": "Grupo 2",
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-1-16-rma-osa",
@@ -29330,7 +29335,54 @@
    "canales": [
     "daznll"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "23'",
+     "seg": 1351,
+     "j": "Kylian Mbappé",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "51'",
+     "seg": 3036,
+     "j": "Bernardo Silva",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "69'",
+     "seg": 4089,
+     "j": "Arda Güler",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "77'",
+     "seg": 4604,
+     "j": "Vinícius Júnior",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "87'",
+     "seg": 5184,
+     "j": "Carlos Espí",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-18-vll-ten",
@@ -29345,7 +29397,45 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "22'",
+     "seg": 1293,
+     "j": "Adrián Arnun",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "42'",
+     "seg": 2505,
+     "j": "Adrián Arnun",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "58'",
+     "seg": 3444,
+     "j": "Carlos Clerc",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "59'",
+     "seg": 3520,
+     "j": "Christian Gomis",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-18-eld-and",
@@ -31779,12 +31869,12 @@
       ],
       [
        "ud-ibiza",
-       15,
+       16,
        8,
        3,
-       4,
+       5,
        27,
-       15,
+       17,
        27,
        "UD Ibiza"
       ],
@@ -31798,6 +31888,17 @@
        17,
        26,
        "Real Murcia"
+      ],
+      [
+       "hercules",
+       16,
+       7,
+       3,
+       6,
+       17,
+       19,
+       24,
+       "Hércules"
       ],
       [
        "antequera",
@@ -31842,17 +31943,6 @@
        17,
        21,
        "Real Madrid Castilla"
-      ],
-      [
-       "hercules",
-       15,
-       6,
-       3,
-       6,
-       15,
-       19,
-       21,
-       "Hércules"
       ],
       [
        "sd-huesca",
@@ -32360,9 +32450,34 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-13T22:07:42+01:00",
-  "cambio": "2026-12-13T22:07:42+01:00",
+  "comprobado": "2026-12-13T23:07:47+01:00",
+  "cambio": "2026-12-13T23:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-13T23:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 1,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Hércules 2-0 UD Ibiza"
+    ],
+    "avisos": 14,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-16-hercules-ud-ibiza",
+       "t": "Hércules 2-0 UD Ibiza"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-13T22:07:42+01:00",
     "nuevos": 0,
@@ -32844,22 +32959,6 @@
    },
    {
     "hora": "2026-12-13T02:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-13T01:07:43+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
