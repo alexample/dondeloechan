@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T09:07:40+01:00",
+ "actualizado": "2026-12-13T14:07:48+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30455,13 +30455,13 @@
     ],
     [
      "atm",
-     16,
+     17,
      11,
-     1,
+     2,
      4,
      35,
      20,
-     34
+     35
     ],
     [
      "bet",
@@ -30575,13 +30575,13 @@
     ],
     [
      "val",
-     15,
+     16,
      4,
-     4,
+     5,
      7,
      13,
      21,
-     16
+     17
     ],
     [
      "cel",
@@ -30699,6 +30699,16 @@
      29
     ],
     [
+     "eib",
+     18,
+     8,
+     5,
+     5,
+     26,
+     19,
+     29
+    ],
+    [
      "mll",
      17,
      7,
@@ -30706,16 +30716,6 @@
      3,
      19,
      11,
-     28
-    ],
-    [
-     "eib",
-     17,
-     8,
-     4,
-     5,
-     26,
-     19,
      28
     ],
     [
@@ -30740,13 +30740,13 @@
     ],
     [
      "spo",
-     17,
+     18,
      7,
-     3,
+     4,
      7,
      16,
      20,
-     24
+     25
     ],
     [
      "ten",
@@ -32118,9 +32118,28 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-13T13:07:41+01:00",
-  "cambio": "2026-12-13T09:07:40+01:00",
+  "comprobado": "2026-12-13T14:07:48+01:00",
+  "cambio": "2026-12-13T14:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-13T14:07:48+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Segunda"
+    ],
+    "detalle": [],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-13T13:07:41+01:00",
     "nuevos": 0,
@@ -32727,33 +32746,6 @@
       {
        "id": "2627-2-18-leg-ceu",
        "t": "CD Leganés 3-3 AD Ceuta FC"
-      }
-     ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-12T15:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 1,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Cartagena 1-0 Atlético Madrileño"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-5-16-cartagena-atletico-madrileno",
-       "t": "Cartagena 1-0 Atlético Madrileño"
       }
      ],
      "canales": [],
