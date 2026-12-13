@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T16:07:42+01:00",
+ "actualizado": "2026-12-13T17:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28957,7 +28957,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    2,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-2-18-eib-spo",
@@ -30576,12 +30581,12 @@
     ],
     [
      "ath",
-     15,
+     16,
      6,
      5,
-     4,
+     5,
      25,
-     16,
+     17,
      23
     ],
     [
@@ -30605,6 +30610,16 @@
      21
     ],
     [
+     "dep",
+     16,
+     5,
+     6,
+     5,
+     20,
+     23,
+     21
+    ],
+    [
      "rac",
      16,
      6,
@@ -30623,16 +30638,6 @@
      16,
      24,
      19
-    ],
-    [
-     "dep",
-     15,
-     4,
-     6,
-     5,
-     19,
-     23,
-     18
     ],
     [
      "ray",
@@ -30741,23 +30746,23 @@
     ],
     [
      "gra",
-     17,
+     18,
      9,
-     4,
+     5,
      4,
      25,
      18,
-     31
+     32
     ],
     [
      "gir",
-     17,
+     18,
      9,
-     3,
+     4,
      5,
      30,
      17,
-     30
+     31
     ],
     [
      "bur",
@@ -32199,9 +32204,35 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-13T16:07:42+01:00",
-  "cambio": "2026-12-13T16:07:42+01:00",
+  "comprobado": "2026-12-13T17:07:47+01:00",
+  "cambio": "2026-12-13T17:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-13T17:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 1,
+    "tablas": [
+     "Primera",
+     "Segunda"
+    ],
+    "detalle": [
+     "Resultado: Atlético de Madrid 2-2 Valencia CF"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-16-atm-val",
+       "t": "Atlético de Madrid 2-2 Valencia CF"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-13T16:07:42+01:00",
     "nuevos": 0,
@@ -32804,33 +32835,6 @@
        "t": "Cádiz CF – Real Sporting · confirmado"
       }
      ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-12T18:07:41+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 2,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Juventud Torremolinos 0-1 CE Europa"
-    ],
-    "avisos": 32,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-5-16-juventud-torremolinos-ce-europa",
-       "t": "Juventud Torremolinos 0-1 CE Europa"
-      }
-     ],
-     "canales": [],
      "horas": [],
      "nuevos": []
     }
