@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T17:07:47+01:00",
+ "actualizado": "2026-12-13T18:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -29059,7 +29059,27 @@
     "mplus7",
     "orange1"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "19'",
+     "seg": 1090,
+     "j": "Bil Nsongo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "85'",
+     "seg": 5087,
+     "j": "Diego Villares",
+     "lado": "V",
+     "pen": false,
+     "pp": true
+    }
+   ]
   },
   {
    "id": "2627-2-18-gra-gir",
@@ -29075,7 +29095,8 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": []
   },
   {
    "id": "2627-5-16-real-aviles-industrial-merida",
@@ -30570,6 +30591,16 @@
      26
     ],
     [
+     "ath",
+     16,
+     6,
+     6,
+     4,
+     26,
+     17,
+     24
+    ],
+    [
      "vil",
      16,
      7,
@@ -30578,16 +30609,6 @@
      26,
      20,
      24
-    ],
-    [
-     "ath",
-     16,
-     6,
-     5,
-     5,
-     25,
-     17,
-     23
     ],
     [
      "rso",
@@ -30610,16 +30631,6 @@
      21
     ],
     [
-     "dep",
-     16,
-     5,
-     6,
-     5,
-     20,
-     23,
-     21
-    ],
-    [
      "rac",
      16,
      6,
@@ -30628,6 +30639,16 @@
      25,
      36,
      21
+    ],
+    [
+     "dep",
+     16,
+     4,
+     7,
+     5,
+     20,
+     24,
+     19
     ],
     [
      "osa",
@@ -32204,9 +32225,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-13T17:07:47+01:00",
-  "cambio": "2026-12-13T17:07:47+01:00",
+  "comprobado": "2026-12-13T18:07:47+01:00",
+  "cambio": "2026-12-13T18:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-13T18:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera"
+    ],
+    "detalle": [],
+    "avisos": 45,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-13T17:07:47+01:00",
     "nuevos": 0,
@@ -32787,54 +32826,6 @@
       }
      ],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-12T19:07:46+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 1,
-    "resultados": 4,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Villarreal CF 2-0 Rayo Vallecano",
-     "Resultado: Cádiz CF 2-2 CE Sabadell",
-     "Canal confirmado: Cádiz CF – Real Sporting",
-     "Resultado: Mirandés 0-1 Deportivo Fabril",
-     "Resultado: CD Lugo 1-1 Cultural Leonesa"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-16-vil-ray",
-       "t": "Villarreal CF 2-0 Rayo Vallecano"
-      },
-      {
-       "id": "2627-2-18-cad-sab",
-       "t": "Cádiz CF 2-2 CE Sabadell"
-      },
-      {
-       "id": "2627-5-16-mirandes-deportivo-fabril",
-       "t": "Mirandés 0-1 Deportivo Fabril"
-      },
-      {
-       "id": "2627-5-16-cd-lugo-cultural-leonesa",
-       "t": "CD Lugo 1-1 Cultural Leonesa"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-3-1-16-de-final-cad-spo",
-       "t": "Cádiz CF – Real Sporting · confirmado"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
