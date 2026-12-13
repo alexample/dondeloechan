@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T14:07:48+01:00",
+ "actualizado": "2026-12-13T15:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -28867,7 +28867,12 @@
    "localAbbr": "BIL",
    "visitanteAbbr": "OUR",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-16-racing-ferrol-cp-cacereno",
@@ -28887,7 +28892,12 @@
    "provisional": false,
    "localAbbr": "RFE",
    "visitanteAbbr": "CAC",
-   "etiqueta": "Grupo 1"
+   "etiqueta": "Grupo 1",
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-1-16-atm-val",
@@ -30459,8 +30469,8 @@
      11,
      2,
      4,
-     35,
-     20,
+     37,
+     22,
      35
     ],
     [
@@ -30579,8 +30589,8 @@
      4,
      5,
      7,
-     13,
-     21,
+     15,
+     23,
      17
     ],
     [
@@ -31290,13 +31300,13 @@
       ],
       [
        "bilbao-athletic",
-       15,
-       7,
-       4,
-       4,
-       22,
        16,
-       25,
+       8,
+       4,
+       4,
+       24,
+       16,
+       28,
        "Bilbao Athletic"
       ],
       [
@@ -31356,13 +31366,13 @@
       ],
       [
        "racing-ferrol",
-       15,
+       16,
        6,
-       4,
        5,
-       14,
+       5,
        15,
-       22,
+       16,
+       23,
        "Racing Ferrol"
       ],
       [
@@ -31421,6 +31431,17 @@
        "Zamora"
       ],
       [
+       "cp-cacereno",
+       16,
+       5,
+       4,
+       7,
+       13,
+       18,
+       19,
+       "CP Cacereño"
+      ],
+      [
        "cd-coria",
        16,
        4,
@@ -31430,17 +31451,6 @@
        26,
        18,
        "CD Coria"
-      ],
-      [
-       "cp-cacereno",
-       15,
-       5,
-       3,
-       7,
-       12,
-       17,
-       18,
-       "CP Cacereño"
       ],
       [
        "unionistas-de-salamanca",
@@ -31477,12 +31487,12 @@
       ],
       [
        "ud-ourense",
-       15,
+       16,
        2,
        3,
-       10,
+       11,
        8,
-       25,
+       27,
        9,
        "UD Ourense"
       ]
@@ -32118,9 +32128,40 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-13T14:07:48+01:00",
-  "cambio": "2026-12-13T14:07:48+01:00",
+  "comprobado": "2026-12-13T15:07:46+01:00",
+  "cambio": "2026-12-13T15:07:46+01:00",
   "historial": [
+   {
+    "hora": "2026-12-13T15:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 2,
+    "tablas": [
+     "Primera",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Bilbao Athletic 2-0 UD Ourense",
+     "Resultado: Racing Ferrol 1-1 CP Cacereño"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-16-bilbao-athletic-ud-ourense",
+       "t": "Bilbao Athletic 2-0 UD Ourense"
+      },
+      {
+       "id": "2627-5-16-racing-ferrol-cp-cacereno",
+       "t": "Racing Ferrol 1-1 CP Cacereño"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-13T14:07:48+01:00",
     "nuevos": 0,
@@ -32719,33 +32760,6 @@
       {
        "id": "2627-1-16-lev-ala",
        "t": "Levante UD 3-3 Deportivo Alavés"
-      }
-     ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-12T16:07:41+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 1,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: CD Leganés 3-3 AD Ceuta FC"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-2-18-leg-ceu",
-       "t": "CD Leganés 3-3 AD Ceuta FC"
       }
      ],
      "canales": [],
