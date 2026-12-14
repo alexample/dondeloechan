@@ -16,12 +16,14 @@ GENERICO = {"real", "deportivo", "club", "futbol", "vigo", "calcio", "football",
 # Marcas de filial: nunca se admite una diferencia con estas palabras (Real Madrid Castilla ≠ Real Madrid)
 FILIAL = {"castilla", "b", "ii", "iii", "c", "fortuna", "fabril", "madrileno", "promesas", "atletic", "juvenil", "athletic", "bilbao", "mestalla", "u19", "u21", "u23", "women", "femenino"}
 
+COMUN = {"atletico", "sporting", "racing", "union", "deportiva", "gimnastica", "gimnastic", "juventud", "ciudad", "pena", "athletic", "united", "city", "inter"}
+
 def casi(a, b):
     """Un nombre contiene al otro con solo una palabra de más, distintiva y que no marca un filial (Gent ↔ KAA Gent)."""
     if not a or not b: return False
     peq, gran = (a, b) if len(a) <= len(b) else (b, a)
     extra = gran - peq
-    return peq < gran and len(extra) == 1 and not (extra & FILIAL) and any(len(t) >= 4 and t not in GENERICO for t in peq)
+    return peq < gran and len(extra) == 1 and not (extra & FILIAL) and any(len(t) >= 4 and t not in GENERICO and t not in COMUN for t in peq)
 
 def get(url, binario=False):
     for _ in range(3):
@@ -62,7 +64,7 @@ def main():
             if i: nuestros.setdefault(i, n)
     E = equipos_espn()
     print(f"ESPN: {len(E)} equipos con escudo · nuestros: {len(nuestros)}")
-    elegido, dudas = {}, []
+    elegido, nivel, dudas = {}, {}, []
     for i, n in nuestros.items():
         tk = tokens(n); mejor = None
         for eid, e in E.items():
@@ -74,14 +76,17 @@ def main():
                 elif (te < tk and tk - te <= GENERICO) or (tk < te and te - tk <= GENERICO): mejor = max(mejor or (0, ""), (1, eid))
                 elif casi(te, tk): mejor = max(mejor or (0, ""), (1, eid))
             if mejor and mejor[0] == 3: break
-        if mejor: elegido[i] = mejor[1]
+        if mejor: elegido[i] = mejor[1]; nivel[i] = mejor[0]
         else: dudas.append(n)
     # un mismo escudo para dos ids distintos = sospechoso (p. ej. filial y primer equipo): se descarta
     usados = {}
     for i, eid in elegido.items(): usados.setdefault(eid, []).append(i)
     for eid, ids in usados.items():
         if len(ids) > 1:
-            print("  ? mismo escudo para", ids, "→ se quitan"); [elegido.pop(i) for i in ids]; dudas += [nuestros[i] for i in ids]
+            top = max(nivel[i] for i in ids); buenos = [i for i in ids if nivel[i] == top]
+            fuera = [i for i in ids if not (len(buenos) == 1 and i == buenos[0])]
+            print("  ? mismo escudo para", ids, "→ se queda", buenos[0] if len(buenos) == 1 else "ninguno")
+            for i in fuera: elegido.pop(i); dudas.append(nuestros[i])
     print(f"Emparejados: {len(elegido)} · sin escudo: {len(dudas)}")
     print("SIN: " + " · ".join(sorted(dudas)))
     print("EJEMPLOS: " + " · ".join(f"{nuestros[i]}={sorted(E[e]['nombres'])[0]}" for i, e in list(elegido.items())[:200]))
