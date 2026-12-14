@@ -13,6 +13,15 @@ DEST = os.path.join(RAIZ, "app", "src", "main", "assets", "escudos")
 UA = "Mozilla/5.0 (compatible; DondeLoEchan/1.0; +https://alexample.github.io/dondeloechan/)"
 LIGAS = ["esp.1", "esp.2", "esp.copa_del_rey", "uefa.champions", "uefa.europa.conf", "uefa.europa", "esp.3"]
 GENERICO = {"real", "deportivo", "club", "futbol", "vigo", "calcio", "football", "cf", "sociedad"}
+# Marcas de filial: nunca se admite una diferencia con estas palabras (Real Madrid Castilla ≠ Real Madrid)
+FILIAL = {"castilla", "b", "ii", "iii", "c", "fortuna", "fabril", "madrileno", "promesas", "atletic", "juvenil", "athletic", "bilbao", "mestalla", "u19", "u21", "u23", "women", "femenino"}
+
+def casi(a, b):
+    """Un nombre contiene al otro con solo una palabra de más, distintiva y que no marca un filial (Gent ↔ KAA Gent)."""
+    if not a or not b: return False
+    peq, gran = (a, b) if len(a) <= len(b) else (b, a)
+    extra = gran - peq
+    return peq < gran and len(extra) == 1 and not (extra & FILIAL) and any(len(t) >= 4 and t not in GENERICO for t in peq)
 
 def get(url, binario=False):
     for _ in range(3):
@@ -63,6 +72,7 @@ def main():
                 if not te or not tk: continue
                 if te == tk: mejor = max(mejor or (0, ""), (2, eid))
                 elif (te < tk and tk - te <= GENERICO) or (tk < te and te - tk <= GENERICO): mejor = max(mejor or (0, ""), (1, eid))
+                elif casi(te, tk): mejor = max(mejor or (0, ""), (1, eid))
             if mejor and mejor[0] == 3: break
         if mejor: elegido[i] = mejor[1]
         else: dudas.append(n)
