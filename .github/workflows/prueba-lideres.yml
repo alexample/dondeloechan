@@ -1,15 +1,17 @@
 name: Prueba líderes (temporal)
 on: workflow_dispatch
+permissions:
+  contents: write
+  actions: write
 jobs:
   p:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
       - run: |
-          python3 robot/lideres.py --forzar 2>&1 | tee salida.txt
-          python3 -c "
-          import json,urllib.request
-          t=json.loads(urllib.request.urlopen(urllib.request.Request('https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams',headers={'User-Agent':'Mozilla/5.0 (compatible; DondeLoEchan/1.0; +https://alexample.github.io/dondeloechan/)'})).read())
-          print('claves',list(t.keys()), [list(x.keys()) for x in t.get('sports',[])][:1])
-          " 2>&1 | tee -a salida.txt
-          while read l; do echo "::notice::$l"; done < <(tail -12 salida.txt)
+          python3 robot/lideres.py --forzar
+          git config user.name "Robot de datos"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/lideres.json && git commit -qm "Líderes de cada competición (robot)" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && break; sleep 5; done
+          gh workflow run web.yml --ref main || true
+        env:
+          GH_TOKEN: ${{ github.token }}
