@@ -1,0 +1,41 @@
+name: Prueba fuentes (temporal)
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import urllib.request,json
+          def g(u):
+              try: return json.loads(urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64)","Accept":"application/json"}),timeout=30).read())
+              except Exception as e: return {"_err":str(e)[:80]}
+          out=[]
+          L=g("https://www.fotmob.com/api/data/leagues?id=87&ccode3=ESP")
+          out.append("LEAGUE keys="+",".join(list(L.keys())[:20]))
+          st=L.get("stats") or {}
+          out.append("stats keys="+",".join(st.keys())+" players="+json.dumps([(p.get('header'),p.get('fetchAllUrl'),[(x.get('name'),x.get('value'),x.get('teamName')) for x in (p.get('topThree') or [])[:2]]) for p in (st.get('players') or [])[:8]],ensure_ascii=False)[:1500])
+          # team
+          tid=None
+          tb=L.get("table") or []
+          try:
+              rows=tb[0]["data"]["table"]["all"];tid=rows[0]["id"];out.append("tabla fila0="+json.dumps(rows[0],ensure_ascii=False)[:300])
+          except Exception as e: out.append("tabla err "+str(e)[:60])
+          if tid:
+              T=g(f"https://www.fotmob.com/api/data/teams?id={tid}&ccode3=ESP")
+              sq=(T.get("squad") or {}).get("squad") or []
+              out.append("TEAM keys="+",".join(list(T.keys())[:20])+" squad grupos="+str(len(sq))+" ej="+json.dumps([(g0.get('title'),[(m.get('name'),m.get('shirtNumber'),m.get('id'),m.get('goals'),m.get('assists'),m.get('rcards')) for m in (g0.get('members') or [])[:2]]) for g0 in sq[:4]],ensure_ascii=False)[:1200])
+              pid=None
+              for g0 in sq:
+                  for m in g0.get("members") or []:
+                      if g0.get("title")=="attackers" or g0.get("title")=="forwards": pid=m.get("id");break
+                  if pid:break
+              if not pid and sq: pid=(sq[-1].get("members") or [{}])[0].get("id")
+              P=g(f"https://www.fotmob.com/api/data/playerData?id={pid}")
+              out.append("PLAYER keys="+",".join(list(P.keys())[:25])+" name="+str(P.get('name'))+" info="+json.dumps(P.get('playerInformation') or P.get('playerProps'),ensure_ascii=False)[:400]+" main="+json.dumps(P.get('mainLeague') or {},ensure_ascii=False)[:500])
+          # match stats
+          M=g("https://www.fotmob.com/api/data/matchDetails?matchId=4837346")
+          c=(M.get("content") or {})
+          out.append("MATCH content keys="+",".join(c.keys())+" stats="+json.dumps(((c.get('stats') or {}).get('Periods') or {}).get('All',{}).get('stats',[{}])[0],ensure_ascii=False)[:700])
+          for o in out: print("::notice::"+o)
+          PY
