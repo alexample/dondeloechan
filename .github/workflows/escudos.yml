@@ -1,0 +1,33 @@
+name: Escudos de los equipos
+
+# Descarga y empareja los escudos (robot/escudos.py). Se lanza a mano, p. ej. cuando entran equipos nuevos (Copa, Europa).
+on:
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: "Solo probar (no guardar)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  escudos:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -q pillow
+      - name: Descargar y emparejar
+        run: |
+          python3 robot/escudos.py ${{ inputs.seco && '--seco' || '' }} 2>&1 | tee salida.txt
+          grep -E "^(ESPN|Emparejados|SIN|Escudos|  \?)" salida.txt | while read -r l; do echo "::notice::${l:0:3900}"; done
+          grep "^EJEMPLOS" salida.txt | fold -w 3800 | while read -r l; do echo "::notice::$l"; done
+      - name: Guardar
+        if: ${{ !inputs.seco }}
+        run: |
+          git add app/src/main/assets/escudos
+          git diff --cached --quiet && exit 0
+          git config user.name "Robot de datos"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Escudos de los equipos (robot)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && break; sleep 5; done
