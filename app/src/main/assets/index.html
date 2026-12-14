@@ -6,6 +6,8 @@
 <title>Dónde lo Echan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;700;800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="burbujas.css">
+<script>try{if(localStorage.getItem("dle-modo")==="burbujas")document.documentElement.classList.add("modo-bur")}catch(e){}</script>
 <style>
 /* Layout: listing guide de jornada — cabecera tipo marcador, partidos agrupados por día, ficha inferior al tocar */
 :root{
@@ -920,6 +922,10 @@ function pintarMenu(){
   menuEl.innerHTML=`
     <div class="menu-cab"><b>Dónde lo <span>echan</span></b><button class="close" id="menu-cerrar" type="button" aria-label="Cerrar menú">×</button></div>
     <section>
+      <h3>Diseño</h3>
+      <label class="opc"><span><b>Navegación por burbujas</b><small>Nuevo diseño en pruebas: todo se recorre tocando burbujas (competiciones, equipos, partidos, jugadores). Puedes volver cuando quieras.</small></span><input class="sw" type="checkbox" id="aj-bur"${window.BUR&&BUR.activo()?" checked":""}></label>
+    </section>
+    <section>
       <h3>Avisos de mis equipos</h3>
       ${!app?`<p class="note">Los avisos funcionan en la app de Android. Aquí puedes dejarlos preparados, pero el navegador no los envía.</p>`:!perm?`<p class="note warn">Las notificaciones de la app están desactivadas en Android.<br><button class="btn" id="aj-permiso" type="button">Activar notificaciones</button></p>`:""}
       <label class="opc"><span><b>Canal confirmado</b><small>Cuando se sepa en qué canal echan un partido de tus equipos.</small></span><input class="sw" type="checkbox" data-aj="canal"${AJ.canal?" checked":""}${dis}></label>
@@ -1141,6 +1147,7 @@ function pintarVivoTabs(){
   });
 }
 function render(){
+  if(window.BUR)BUR.refrescar();
   renderFresh();
   if(matches&&!hashHecho){hashHecho=true;setTimeout(abrirHash,0)}
   pintarVivoTabs();seguirFavsEnJuego();
@@ -2107,5 +2114,6 @@ setInterval(render,60e3);
 // La ficha abierta de un partido en juego actualiza su minuto.
 setInterval(()=>{if(actual&&!sheet.hidden&&ventanaAlin(actual)&&document.getElementById("alin"))pintarAlin(actual);if(actual&&!sheet.hidden&&status(actual,Date.now())!=="live"){const tb=document.getElementById("tabla");if(tb&&(matches||[]).some(x=>x.liga===actual.liga&&status(x,Date.now())==="live"))tb.outerHTML=tablaHTML(actual)}if(actual&&!sheet.hidden&&status(actual,Date.now())==="live"){const c=sheet.querySelector(".count");if(c)c.textContent=countdown(actual,Date.now());const pv=sheet.querySelector(".partido-vivo");if(pv){const h=eventosHTML(actual,Date.now());if(h)pv.outerHTML=h};const tb=document.getElementById("tabla");if(tb&&(matches||[]).some(x=>x.liga===actual.liga&&status(x,Date.now())==="live"))tb.outerHTML=tablaHTML(actual);const n=document.getElementById("vivo-nota");if(n)n.textContent=notaVivo()}},15e3);
 </script>
+<script src="burbujas.js"></script>
 </body>
 </html>
