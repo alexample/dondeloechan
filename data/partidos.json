@@ -32459,9 +32459,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-14T19:07:49+01:00",
+  "comprobado": "2026-12-14T20:07:44+01:00",
   "cambio": "2026-12-14T19:07:49+01:00",
   "historial": [
+   {
+    "hora": "2026-12-14T20:07:44+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-14T19:07:49+01:00",
     "nuevos": 0,
@@ -32948,49 +32964,6 @@
       {
        "id": "2627-5-17-ud-ibiza-real-murcia",
        "t": "UD Ibiza – Real Murcia · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-13T21:07:46+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 1,
-    "resultados": 3,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Real Sociedad 2-0 Getafe CF",
-     "Resultado: Córdoba CF 1-4 CD Castellón",
-     "Resultado: RCD Mallorca 1-0 Burgos CF",
-     "Canal confirmado: UD Logroñés – Real Unión"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-16-rso-get",
-       "t": "Real Sociedad 2-0 Getafe CF"
-      },
-      {
-       "id": "2627-2-18-cor-cas",
-       "t": "Córdoba CF 1-4 CD Castellón"
-      },
-      {
-       "id": "2627-2-18-mll-bur",
-       "t": "RCD Mallorca 1-0 Burgos CF"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-5-17-ud-logrones-real-union",
-       "t": "UD Logroñés – Real Unión · confirmado"
       }
      ],
      "horas": [],
