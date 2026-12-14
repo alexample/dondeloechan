@@ -1,0 +1,1446 @@
+{
+ "actualizado": "2026-12-14T23:38:26+00:00",
+ "fuente": "ESPN",
+ "ligas": {
+  "1": {
+   "goles": [
+    {
+     "id": "231050",
+     "j": "Raphinha",
+     "eq": "Barcelona",
+     "pj": 16,
+     "v": 22
+    },
+    {
+     "id": "231388",
+     "j": "Kylian Mbappé",
+     "eq": "Real Madrid",
+     "pj": 17,
+     "v": 15
+    },
+    {
+     "id": "390389",
+     "j": "Yassir Zabiri",
+     "eq": "Racing Santander",
+     "pj": 16,
+     "v": 13
+    },
+    {
+     "id": "362150",
+     "j": "Lamine Yamal",
+     "eq": "Barcelona",
+     "pj": 15,
+     "v": 12
+    },
+    {
+     "id": "207288",
+     "j": "Ante Budimir",
+     "eq": "Osasuna",
+     "pj": 16,
+     "v": 10
+    },
+    {
+     "id": "354334",
+     "j": "Fermín López",
+     "eq": "Barcelona",
+     "pj": 14,
+     "v": 10
+    },
+    {
+     "id": "166396",
+     "j": "Alejandro Grimaldo",
+     "eq": "Atlético Madrid",
+     "pj": 16,
+     "v": 8
+    },
+    {
+     "id": "318773",
+     "j": "Roberto Fernández",
+     "eq": "Espanyol",
+     "pj": 15,
+     "v": 8
+    },
+    {
+     "id": "297373",
+     "j": "Álex Baena",
+     "eq": "Atlético Madrid",
+     "pj": 16,
+     "v": 7
+    },
+    {
+     "id": "276652",
+     "j": "Sergio Camello",
+     "eq": "Rayo Vallecano",
+     "pj": 15,
+     "v": 7
+    },
+    {
+     "id": "207236",
+     "j": "Lucas Boyé",
+     "eq": "Alavés",
+     "pj": 13,
+     "v": 7
+    },
+    {
+     "id": "122260",
+     "j": "Pierre-Emerick Aubameyang",
+     "eq": "Deportivo",
+     "pj": 13,
+     "v": 7
+    },
+    {
+     "id": "373542",
+     "j": "Adrián Niño",
+     "eq": "Málaga",
+     "pj": 12,
+     "v": 7
+    },
+    {
+     "id": "306263",
+     "j": "Luka Sucic",
+     "eq": "Real Sociedad",
+     "pj": 16,
+     "v": 6
+    },
+    {
+     "id": "209579",
+     "j": "Álex Berenguer",
+     "eq": "Athletic Club",
+     "pj": 16,
+     "v": 6
+    },
+    {
+     "id": "301684",
+     "j": "Fer Niño",
+     "eq": "Elche",
+     "pj": 16,
+     "v": 6
+    },
+    {
+     "id": "300002",
+     "j": "Georges Mikautadze",
+     "eq": "Villarreal",
+     "pj": 16,
+     "v": 6
+    },
+    {
+     "id": "323838",
+     "j": "Giuliano Simeone",
+     "eq": "Atlético Madrid",
+     "pj": 17,
+     "v": 5
+    },
+    {
+     "id": "310452",
+     "j": "Arda Güler",
+     "eq": "Real Madrid",
+     "pj": 17,
+     "v": 5
+    },
+    {
+     "id": "291281",
+     "j": "Jude Bellingham",
+     "eq": "Real Madrid",
+     "pj": 16,
+     "v": 5
+    }
+   ],
+   "asistencias": [
+    {
+     "id": "362150",
+     "j": "Lamine Yamal",
+     "eq": "Barcelona",
+     "pj": 15,
+     "v": 11
+    },
+    {
+     "id": "310452",
+     "j": "Arda Güler",
+     "eq": "Real Madrid",
+     "pj": 17,
+     "v": 7
+    },
+    {
+     "id": "307390",
+     "j": "Alberto Moleiro",
+     "eq": "Villarreal",
+     "pj": 16,
+     "v": 7
+    },
+    {
+     "id": "367946",
+     "j": "Javi Hernandez",
+     "eq": "Espanyol",
+     "pj": 15,
+     "v": 7
+    },
+    {
+     "id": "291281",
+     "j": "Jude Bellingham",
+     "eq": "Real Madrid",
+     "pj": 16,
+     "v": 6
+    },
+    {
+     "id": "209579",
+     "j": "Álex Berenguer",
+     "eq": "Athletic Club",
+     "pj": 16,
+     "v": 6
+    },
+    {
+     "id": "354334",
+     "j": "Fermín López",
+     "eq": "Barcelona",
+     "pj": 14,
+     "v": 6
+    },
+    {
+     "id": "277206",
+     "j": "Julián Álvarez",
+     "eq": "Atlético Madrid",
+     "pj": 12,
+     "v": 6
+    },
+    {
+     "id": "284699",
+     "j": "Iñigo Vicente",
+     "eq": "Racing Santander",
+     "pj": 16,
+     "v": 5
+    },
+    {
+     "id": "16340",
+     "j": "Javier Guerra",
+     "eq": "Valencia",
+     "pj": 16,
+     "v": 5
+    },
+    {
+     "id": "229018",
+     "j": "Mikel Oyarzabal",
+     "eq": "Real Sociedad",
+     "pj": 16,
+     "v": 5
+    },
+    {
+     "id": "268782",
+     "j": "Anthony Gordon",
+     "eq": "Barcelona",
+     "pj": 16,
+     "v": 5
+    },
+    {
+     "id": "198832",
+     "j": "Mariano Díaz",
+     "eq": "Alavés",
+     "pj": 16,
+     "v": 5
+    },
+    {
+     "id": "374621",
+     "j": "Ángel Pérez",
+     "eq": "Alavés",
+     "pj": 15,
+     "v": 5
+    },
+    {
+     "id": "274913",
+     "j": "Karim Adeyemi",
+     "eq": "Barcelona",
+     "pj": 17,
+     "v": 4
+    },
+    {
+     "id": "214412",
+     "j": "Iñaki Williams",
+     "eq": "Athletic Club",
+     "pj": 16,
+     "v": 4
+    },
+    {
+     "id": "231050",
+     "j": "Raphinha",
+     "eq": "Barcelona",
+     "pj": 16,
+     "v": 4
+    },
+    {
+     "id": "250465",
+     "j": "Pedri",
+     "eq": "Barcelona",
+     "pj": 16,
+     "v": 4
+    },
+    {
+     "id": "297373",
+     "j": "Álex Baena",
+     "eq": "Atlético Madrid",
+     "pj": 16,
+     "v": 4
+    },
+    {
+     "id": "227765",
+     "j": "Dani Olmo",
+     "eq": "Barcelona",
+     "pj": 14,
+     "v": 4
+    }
+   ],
+   "tarjetas": [],
+   "porteros": []
+  },
+  "2": {
+   "goles": [
+    {
+     "id": "277717",
+     "j": "Miguel de la Fuente",
+     "eq": "Almería",
+     "pj": 18,
+     "v": 9
+    },
+    {
+     "id": "367442",
+     "j": "Alvaro Marin",
+     "eq": "RC Celta Fortuna",
+     "pj": 18,
+     "v": 9
+    },
+    {
+     "id": "331812",
+     "j": "Percan",
+     "eq": "Córdoba",
+     "pj": 18,
+     "v": 9
+    },
+    {
+     "id": "276634",
+     "j": "Enric Gallego",
+     "eq": "Tenerife",
+     "pj": 15,
+     "v": 9
+    },
+    {
+     "id": "278015",
+     "j": "Israel Suero",
+     "eq": "Castellón",
+     "pj": 14,
+     "v": 8
+    },
+    {
+     "id": "331787",
+     "j": "Fuentes",
+     "eq": "Mallorca",
+     "pj": 18,
+     "v": 7
+    },
+    {
+     "id": "375875",
+     "j": "Antonio Cordero",
+     "eq": "Cádiz",
+     "pj": 18,
+     "v": 7
+    },
+    {
+     "id": "371617",
+     "j": "Adrián Arnun",
+     "eq": "Real Valladolid",
+     "pj": 14,
+     "v": 7
+    },
+    {
+     "id": "314176",
+     "j": "Vladyslav Vanat",
+     "eq": "Girona",
+     "pj": 13,
+     "v": 7
+    },
+    {
+     "id": "343634",
+     "j": "Jorge Pascual Medina",
+     "eq": "Granada",
+     "pj": 17,
+     "v": 6
+    },
+    {
+     "id": "412188",
+     "j": "Ousmane Camara",
+     "eq": "Castellón",
+     "pj": 13,
+     "v": 6
+    },
+    {
+     "id": "376033",
+     "j": "Jon Guruzeta",
+     "eq": "Eibar",
+     "pj": 18,
+     "v": 5
+    },
+    {
+     "id": "343629",
+     "j": "Alex Fores",
+     "eq": "Burgos",
+     "pj": 18,
+     "v": 5
+    },
+    {
+     "id": "265959",
+     "j": "Taisei Miyashiro",
+     "eq": "Las Palmas",
+     "pj": 16,
+     "v": 5
+    },
+    {
+     "id": "312376",
+     "j": "Carlos Domínguez",
+     "eq": "Real Oviedo",
+     "pj": 15,
+     "v": 5
+    },
+    {
+     "id": "307917",
+     "j": "Sergio Arribas",
+     "eq": "Almería",
+     "pj": 15,
+     "v": 5
+    },
+    {
+     "id": "311056",
+     "j": "Yáser Asprilla",
+     "eq": "Girona",
+     "pj": 15,
+     "v": 5
+    },
+    {
+     "id": "274984",
+     "j": "Adam Jakobsen",
+     "eq": "Castellón",
+     "pj": 14,
+     "v": 5
+    },
+    {
+     "id": "194253",
+     "j": "Hugo López",
+     "eq": "RC Celta Fortuna",
+     "pj": 14,
+     "v": 5
+    },
+    {
+     "id": "331370",
+     "j": "Jordi Cano",
+     "eq": "FC Andorra",
+     "pj": 11,
+     "v": 5
+    }
+   ],
+   "asistencias": [
+    {
+     "id": "300285",
+     "j": "Cristian Carracedo",
+     "eq": "Córdoba",
+     "pj": 15,
+     "v": 7
+    },
+    {
+     "id": "276450",
+     "j": "Julien Ponceau",
+     "eq": "Real Valladolid",
+     "pj": 18,
+     "v": 6
+    },
+    {
+     "id": "367679",
+     "j": "Víctor Fernández",
+     "eq": "Real Valladolid",
+     "pj": 17,
+     "v": 6
+    },
+    {
+     "id": "387496",
+     "j": "Daniel Díaz",
+     "eq": "Real Sociedad II",
+     "pj": 16,
+     "v": 6
+    },
+    {
+     "id": "354342",
+     "j": "Álex Sancris",
+     "eq": "Leganés",
+     "pj": 15,
+     "v": 6
+    },
+    {
+     "id": "375875",
+     "j": "Antonio Cordero",
+     "eq": "Cádiz",
+     "pj": 18,
+     "v": 5
+    },
+    {
+     "id": "331154",
+     "j": "Javi Llabrés",
+     "eq": "Burgos",
+     "pj": 18,
+     "v": 5
+    },
+    {
+     "id": "231574",
+     "j": "Nacho Gil",
+     "eq": "Tenerife",
+     "pj": 16,
+     "v": 5
+    },
+    {
+     "id": "280489",
+     "j": "Iván Jaime",
+     "eq": "Las Palmas",
+     "pj": 16,
+     "v": 5
+    },
+    {
+     "id": "347412",
+     "j": "Malcom Adu Ares",
+     "eq": "Eibar",
+     "pj": 16,
+     "v": 5
+    },
+    {
+     "id": "307917",
+     "j": "Sergio Arribas",
+     "eq": "Almería",
+     "pj": 15,
+     "v": 5
+    },
+    {
+     "id": "300272",
+     "j": "Ton Ripoll",
+     "eq": "CD Sabadell",
+     "pj": 18,
+     "v": 4
+    },
+    {
+     "id": "331812",
+     "j": "Percan",
+     "eq": "Córdoba",
+     "pj": 18,
+     "v": 4
+    },
+    {
+     "id": "303809",
+     "j": "Diego Bri",
+     "eq": "Córdoba",
+     "pj": 17,
+     "v": 4
+    },
+    {
+     "id": "352285",
+     "j": "Brian Cipenga",
+     "eq": "Almería",
+     "pj": 16,
+     "v": 4
+    },
+    {
+     "id": "214275",
+     "j": "Javi Muñoz",
+     "eq": "Almería",
+     "pj": 14,
+     "v": 4
+    },
+    {
+     "id": "405713",
+     "j": "Matías Orozco",
+     "eq": "Castellón",
+     "pj": 12,
+     "v": 4
+    },
+    {
+     "id": "186181",
+     "j": "Gerard Gumbau",
+     "eq": "Granada",
+     "pj": 18,
+     "v": 3
+    },
+    {
+     "id": "367721",
+     "j": "Ander Madariaga",
+     "eq": "Eibar",
+     "pj": 18,
+     "v": 3
+    },
+    {
+     "id": "119310",
+     "j": "Álex Sala",
+     "eq": "Mallorca",
+     "pj": 18,
+     "v": 3
+    }
+   ],
+   "tarjetas": [],
+   "porteros": []
+  },
+  "3": {
+   "goles": [
+    {
+     "id": "322993",
+     "j": "Robbie Ure",
+     "eq": "Sevilla",
+     "pj": 2,
+     "v": 4
+    },
+    {
+     "id": "296163",
+     "j": "Raúl García",
+     "eq": "Osasuna",
+     "pj": 2,
+     "v": 4
+    },
+    {
+     "id": "359149",
+     "j": "Pau Sans",
+     "eq": "Real Zaragoza",
+     "pj": 2,
+     "v": 4
+    },
+    {
+     "id": "313024",
+     "j": "Alexandre Alemão",
+     "eq": "Rayo Vallecano",
+     "pj": 2,
+     "v": 3
+    },
+    {
+     "id": "70224",
+     "j": "Rodrigo Riquelme",
+     "eq": "Real Betis",
+     "pj": 2,
+     "v": 3
+    },
+    {
+     "id": "194553",
+     "j": "Ezequiel Ponce",
+     "eq": "Elche",
+     "pj": 2,
+     "v": 3
+    },
+    {
+     "id": "311793",
+     "j": "Varo",
+     "eq": "Castellón",
+     "pj": 2,
+     "v": 3
+    },
+    {
+     "id": "353692",
+     "j": "Khalid Noureddine",
+     "eq": "CE Europa",
+     "pj": 1,
+     "v": 3
+    },
+    {
+     "id": "257211",
+     "j": "Adam Buksa",
+     "eq": "Mallorca",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "321191",
+     "j": "Marcelo dos Santos",
+     "eq": "FC Cartagena",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "3110513",
+     "j": "Juani",
+     "eq": "Málaga",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "347359",
+     "j": "Peque",
+     "eq": "Sevilla",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "323971",
+     "j": "Nico Serrano",
+     "eq": "Athletic Club",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "279904",
+     "j": "Ferran Jutglà",
+     "eq": "Celta Vigo",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "401044",
+     "j": "Yussif Saidu",
+     "eq": "Real Zaragoza",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "395605",
+     "j": "Ibán",
+     "eq": "FC Cartagena",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "384414",
+     "j": "Jonathan Asp Jensen",
+     "eq": "Deportivo",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "280806",
+     "j": "Harvey Elliott",
+     "eq": "Valencia",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "124413",
+     "j": "Ricardo Vaz",
+     "eq": "Reus FC Reddis",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "323935",
+     "j": "Grant-Leon Ranos",
+     "eq": "Tenerife",
+     "pj": 2,
+     "v": 2
+    }
+   ],
+   "asistencias": [
+    {
+     "id": "331737",
+     "j": "Marcos Cuenca",
+     "eq": "Real Zaragoza",
+     "pj": 2,
+     "v": 3
+    },
+    {
+     "id": "264177",
+     "j": "Luis Rioja",
+     "eq": "Valencia",
+     "pj": 2,
+     "v": 3
+    },
+    {
+     "id": "254270",
+     "j": "Chidera Ejuke",
+     "eq": "Sevilla",
+     "pj": 1,
+     "v": 3
+    },
+    {
+     "id": "377792",
+     "j": "Mikel Jauregizar",
+     "eq": "Athletic Club",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "209580",
+     "j": "Enrique Barja",
+     "eq": "Osasuna",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "325551",
+     "j": "Marc Jurado",
+     "eq": "FC Cartagena",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "311365",
+     "j": "Rodrigo Val",
+     "eq": "Mirandés",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "325005",
+     "j": "Naim García",
+     "eq": "Leganés",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "300279",
+     "j": "Cristian Fernández",
+     "eq": "Antequera CF",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "260256",
+     "j": "Ander Guevara",
+     "eq": "Alavés",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "270597",
+     "j": "Pejiño",
+     "eq": "Eibar",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "331754",
+     "j": "Eneko Delgado",
+     "eq": "Sestao",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "268601",
+     "j": "Aitor Ruibal",
+     "eq": "Real Betis",
+     "pj": 1,
+     "v": 2
+    },
+    {
+     "id": "3101324",
+     "j": "Nizar El Jmili Ben Hamou",
+     "eq": "Villarreal",
+     "pj": 1,
+     "v": 2
+    },
+    {
+     "id": "303906",
+     "j": "Raúl Moro",
+     "eq": "Osasuna",
+     "pj": 1,
+     "v": 2
+    },
+    {
+     "id": "125200",
+     "j": "Álvaro García",
+     "eq": "Rayo Vallecano",
+     "pj": 1,
+     "v": 2
+    },
+    {
+     "id": "3122617",
+     "j": "Aritz Conde Albiol",
+     "eq": "Athletic Club",
+     "pj": 1,
+     "v": 2
+    },
+    {
+     "id": "276067",
+     "j": "Giorgi Tsitaishvili",
+     "eq": "Rayo Vallecano",
+     "pj": 2,
+     "v": 1
+    },
+    {
+     "id": "264217",
+     "j": "Óscar Valentín",
+     "eq": "Rayo Vallecano",
+     "pj": 2,
+     "v": 1
+    },
+    {
+     "id": "389448",
+     "j": "Matia Barzic",
+     "eq": "Elche",
+     "pj": 2,
+     "v": 1
+    }
+   ],
+   "tarjetas": [],
+   "porteros": []
+  },
+  "4": {
+   "goles": [
+    {
+     "id": "231388",
+     "j": "Kylian Mbappé",
+     "eq": "Real Madrid",
+     "pj": 6,
+     "v": 8
+    },
+    {
+     "id": "335201",
+     "j": "Nicolo Tresoldi",
+     "eq": "Club Brugge",
+     "pj": 6,
+     "v": 6
+    },
+    {
+     "id": "272722",
+     "j": "Luis Suárez",
+     "eq": "Sporting CP",
+     "pj": 6,
+     "v": 6
+    },
+    {
+     "id": "262071",
+     "j": "Tasos Douvikas",
+     "eq": "Como",
+     "pj": 6,
+     "v": 6
+    },
+    {
+     "id": "253989",
+     "j": "Erling Haaland",
+     "eq": "Manchester City",
+     "pj": 5,
+     "v": 6
+    },
+    {
+     "id": "259481",
+     "j": "Donyell Malen",
+     "eq": "AS Roma",
+     "pj": 6,
+     "v": 5
+    },
+    {
+     "id": "186381",
+     "j": "Serhou Guirassy",
+     "eq": "Borussia Dortmund",
+     "pj": 6,
+     "v": 5
+    },
+    {
+     "id": "231050",
+     "j": "Raphinha",
+     "eq": "Barcelona",
+     "pj": 5,
+     "v": 5
+    },
+    {
+     "id": "124091",
+     "j": "Bruno Fernandes",
+     "eq": "Manchester United",
+     "pj": 6,
+     "v": 4
+    },
+    {
+     "id": "355113",
+     "j": "Alexey Batrakov",
+     "eq": "Galatasaray",
+     "pj": 6,
+     "v": 4
+    },
+    {
+     "id": "269136",
+     "j": "Ermedin Demirovic",
+     "eq": "VfB Stuttgart",
+     "pj": 6,
+     "v": 4
+    },
+    {
+     "id": "214596",
+     "j": "Fabián Ruiz",
+     "eq": "Paris Saint-Germain",
+     "pj": 5,
+     "v": 4
+    },
+    {
+     "id": "229744",
+     "j": "Ousmane Dembélé",
+     "eq": "Paris Saint-Germain",
+     "pj": 5,
+     "v": 4
+    },
+    {
+     "id": "142200",
+     "j": "Harry Kane",
+     "eq": "Bayern Munich",
+     "pj": 4,
+     "v": 4
+    },
+    {
+     "id": "319368",
+     "j": "Antonio Nusa",
+     "eq": "RB Leipzig",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "337970",
+     "j": "Nico Paz",
+     "eq": "Como",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "276221",
+     "j": "Mason Greenwood",
+     "eq": "Fenerbahce",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "291281",
+     "j": "Jude Bellingham",
+     "eq": "Real Madrid",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "308524",
+     "j": "Nicolas Jackson",
+     "eq": "Aston Villa",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "235818",
+     "j": "Federico Valverde",
+     "eq": "Real Madrid",
+     "pj": 6,
+     "v": 3
+    }
+   ],
+   "asistencias": [
+    {
+     "id": "337970",
+     "j": "Nico Paz",
+     "eq": "Como",
+     "pj": 6,
+     "v": 5
+    },
+    {
+     "id": "164279",
+     "j": "Zlatko Tripic",
+     "eq": "Viking FK",
+     "pj": 6,
+     "v": 4
+    },
+    {
+     "id": "362150",
+     "j": "Lamine Yamal",
+     "eq": "Barcelona",
+     "pj": 4,
+     "v": 4
+    },
+    {
+     "id": "310452",
+     "j": "Arda Güler",
+     "eq": "Real Madrid",
+     "pj": 4,
+     "v": 4
+    },
+    {
+     "id": "246532",
+     "j": "Brahim Díaz",
+     "eq": "Real Madrid",
+     "pj": 4,
+     "v": 4
+    },
+    {
+     "id": "78836",
+     "j": "Carlos Forbs",
+     "eq": "Club Brugge",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "156898",
+     "j": "Florian Thauvin",
+     "eq": "Lens",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "323974",
+     "j": "Matìas Soulè",
+     "eq": "AS Roma",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "379588",
+     "j": "Rio Ngumoha",
+     "eq": "Liverpool",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "329690",
+     "j": "Maghnes Akliouche",
+     "eq": "Paris Saint-Germain",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "291629",
+     "j": "Fábio Silva",
+     "eq": "Borussia Dortmund",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "402479",
+     "j": "Yan Diomande",
+     "eq": "Real Madrid",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "222176",
+     "j": "Christopher Nkunku",
+     "eq": "RB Leipzig",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "365165",
+     "j": "Yvan Dibango",
+     "eq": "LASK Linz",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "226177",
+     "j": "Kostas Tsimikas",
+     "eq": "Liverpool",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "268641",
+     "j": "Iliman Ndiaye",
+     "eq": "Manchester City",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "229744",
+     "j": "Ousmane Dembélé",
+     "eq": "Paris Saint-Germain",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "192133",
+     "j": "Ayoze Pérez",
+     "eq": "Villarreal",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "142200",
+     "j": "Harry Kane",
+     "eq": "Bayern Munich",
+     "pj": 4,
+     "v": 3
+    },
+    {
+     "id": "335996",
+     "j": "David Jurásek",
+     "eq": "Slavia Prague",
+     "pj": 4,
+     "v": 3
+    }
+   ],
+   "tarjetas": [],
+   "porteros": []
+  },
+  "6": {
+   "goles": [
+    {
+     "id": "234989",
+     "j": "Niklas Castro",
+     "eq": "SK Brann",
+     "pj": 5,
+     "v": 4
+    },
+    {
+     "id": "147012",
+     "j": "Santiago Godoy",
+     "eq": "CSKA Sofia",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "299619",
+     "j": "Ibrahim Adel",
+     "eq": "FC Nordsjælland",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "277007",
+     "j": "Noah Holm",
+     "eq": "SK Brann",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "173896",
+     "j": "Mohamed Salah",
+     "eq": "Trabzonspor",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "359400",
+     "j": "Ibrahim Osman",
+     "eq": "Brighton & Hove Albion",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "345645",
+     "j": "Edan Diop",
+     "eq": "AS Monaco",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "202100",
+     "j": "Albian Ajeti",
+     "eq": "FC Lugano",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "322244",
+     "j": "Samed Bazdar",
+     "eq": "Sint-Truidense",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "320850",
+     "j": "Elmin Rastoder",
+     "eq": "Panathinaikos",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "212250",
+     "j": "Cyriel Dessers",
+     "eq": "Panathinaikos",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "305372",
+     "j": "Tolu Arokodare",
+     "eq": "Ajax Amsterdam",
+     "pj": 4,
+     "v": 3
+    },
+    {
+     "id": "176668",
+     "j": "Andreas Cornelius",
+     "eq": "F.C. København",
+     "pj": 3,
+     "v": 3
+    },
+    {
+     "id": "364585",
+     "j": "Franculino Djú",
+     "eq": "Trabzonspor",
+     "pj": 2,
+     "v": 3
+    },
+    {
+     "id": "310801",
+     "j": "Tiago Araújo",
+     "eq": "KAA Gent",
+     "pj": 5,
+     "v": 2
+    },
+    {
+     "id": "344576",
+     "j": "Faysal Choaib",
+     "eq": "Inter D'Escaldes",
+     "pj": 5,
+     "v": 2
+    },
+    {
+     "id": "250068",
+     "j": "Marc Gual",
+     "eq": "Kairat Almaty",
+     "pj": 5,
+     "v": 2
+    },
+    {
+     "id": "304225",
+     "j": "Nils Reichmuth",
+     "eq": "FC Thun",
+     "pj": 5,
+     "v": 2
+    },
+    {
+     "id": "324043",
+     "j": "Vicente Taborda",
+     "eq": "Panathinaikos",
+     "pj": 5,
+     "v": 2
+    },
+    {
+     "id": "345579",
+     "j": "Daouda Weidmann",
+     "eq": "FC Twente",
+     "pj": 5,
+     "v": 2
+    }
+   ],
+   "asistencias": [
+    {
+     "id": "180927",
+     "j": "Stefano Sensi",
+     "eq": "CSKA Sofia",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "239724",
+     "j": "Alexandru Cicaldau",
+     "eq": "Universitatea Craiova",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "299619",
+     "j": "Ibrahim Adel",
+     "eq": "FC Nordsjælland",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "173896",
+     "j": "Mohamed Salah",
+     "eq": "Trabzonspor",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "303808",
+     "j": "Pau Víctor",
+     "eq": "Braga",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "359400",
+     "j": "Ibrahim Osman",
+     "eq": "Brighton & Hove Albion",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "296319",
+     "j": "Charles De Ketelaere",
+     "eq": "Atalanta",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "310002",
+     "j": "Carlos Mora",
+     "eq": "Universitatea Craiova",
+     "pj": 4,
+     "v": 3
+    },
+    {
+     "id": "385442",
+     "j": "Pablo Molina",
+     "eq": "Inter D'Escaldes",
+     "pj": 5,
+     "v": 2
+    },
+    {
+     "id": "305410",
+     "j": "Luka Juricic",
+     "eq": "Borac Banja Luka",
+     "pj": 5,
+     "v": 2
+    },
+    {
+     "id": "345579",
+     "j": "Daouda Weidmann",
+     "eq": "FC Twente",
+     "pj": 5,
+     "v": 2
+    },
+    {
+     "id": "345737",
+     "j": "Vladimir Lucic",
+     "eq": "Red Star Belgrade",
+     "pj": 5,
+     "v": 2
+    },
+    {
+     "id": "403927",
+     "j": "Abdellah Ouazane",
+     "eq": "Ajax Amsterdam",
+     "pj": 5,
+     "v": 2
+    },
+    {
+     "id": "319631",
+     "j": "Daniel Correia",
+     "eq": "FC Lugano",
+     "pj": 5,
+     "v": 2
+    },
+    {
+     "id": "365703",
+     "j": "Andrews Tetteh",
+     "eq": "Panathinaikos",
+     "pj": 5,
+     "v": 2
+    },
+    {
+     "id": "278061",
+     "j": "Georginio Rutter",
+     "eq": "Brighton & Hove Albion",
+     "pj": 4,
+     "v": 2
+    },
+    {
+     "id": "305372",
+     "j": "Tolu Arokodare",
+     "eq": "Ajax Amsterdam",
+     "pj": 4,
+     "v": 2
+    },
+    {
+     "id": "325609",
+     "j": "Oscar Gloukh",
+     "eq": "Ajax Amsterdam",
+     "pj": 4,
+     "v": 2
+    },
+    {
+     "id": "402292",
+     "j": "Adriano Jagusic",
+     "eq": "Panathinaikos",
+     "pj": 4,
+     "v": 2
+    },
+    {
+     "id": "277315",
+     "j": "Thomas van den Belt",
+     "eq": "FC Twente",
+     "pj": 3,
+     "v": 2
+    }
+   ],
+   "tarjetas": [],
+   "porteros": []
+  }
+ }
+}
