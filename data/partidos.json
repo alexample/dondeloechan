@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T19:07:49+01:00",
+ "actualizado": "2026-12-14T21:07:55+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30336,7 +30336,7 @@
    "canales": [
     "mliga"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-19-alm-vll",
@@ -30352,7 +30352,7 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-17-cd-lugo-barakaldo-cf",
@@ -30369,7 +30369,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "LUG",
    "visitanteAbbr": "BAR",
    "etiqueta": "Grupo 1"
@@ -30895,6 +30895,16 @@
      19
     ],
     [
+     "esp",
+     16,
+     4,
+     6,
+     6,
+     16,
+     16,
+     18
+    ],
+    [
      "ray",
      16,
      5,
@@ -30903,16 +30913,6 @@
      18,
      30,
      18
-    ],
-    [
-     "esp",
-     15,
-     4,
-     5,
-     6,
-     16,
-     16,
-     17
     ],
     [
      "val",
@@ -30926,13 +30926,13 @@
     ],
     [
      "cel",
-     15,
+     16,
      2,
-     7,
+     8,
      6,
      13,
      18,
-     13
+     14
     ],
     [
      "lev",
@@ -31121,13 +31121,13 @@
     ],
     [
      "eld",
-     17,
+     18,
      6,
-     3,
+     4,
      8,
-     19,
-     24,
-     21
+     20,
+     25,
+     22
     ],
     [
      "leg",
@@ -31151,13 +31151,13 @@
     ],
     [
      "and",
-     17,
+     18,
      5,
-     2,
+     3,
      10,
-     22,
-     31,
-     17
+     23,
+     32,
+     18
     ],
     [
      "clb",
@@ -32459,9 +32459,45 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-14T20:07:44+01:00",
-  "cambio": "2026-12-14T19:07:49+01:00",
+  "comprobado": "2026-12-14T21:07:55+01:00",
+  "cambio": "2026-12-14T21:07:55+01:00",
   "historial": [
+   {
+    "hora": "2026-12-14T21:07:55+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Segunda"
+    ],
+    "detalle": [
+     "Canal confirmado: FC Barcelona – Real Sociedad",
+     "Canal confirmado: UD Almería – Real Valladolid",
+     "Canal confirmado: CD Lugo – Barakaldo CF"
+    ],
+    "avisos": 23,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-bar-rso",
+       "t": "FC Barcelona – Real Sociedad · confirmado"
+      },
+      {
+       "id": "2627-2-19-alm-vll",
+       "t": "UD Almería – Real Valladolid · confirmado"
+      },
+      {
+       "id": "2627-5-17-cd-lugo-barakaldo-cf",
+       "t": "CD Lugo – Barakaldo CF · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-14T20:07:44+01:00",
     "nuevos": 0,
@@ -32933,39 +32969,6 @@
       }
      ],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-13T22:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 1,
-    "resultados": 1,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Canal confirmado: UD Ibiza – Real Murcia",
-     "Resultado: Real Avilés Industrial 0-1 Mérida"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-5-16-real-aviles-industrial-merida",
-       "t": "Real Avilés Industrial 0-1 Mérida"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-5-17-ud-ibiza-real-murcia",
-       "t": "UD Ibiza – Real Murcia · confirmado"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
