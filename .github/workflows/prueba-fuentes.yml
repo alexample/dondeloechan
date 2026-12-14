@@ -9,18 +9,31 @@ jobs:
           import urllib.request,json
           def g(u):
               try:
-                  r=urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64)","Accept":"application/json"}),timeout=30)
-                  t=r.read();return r.status,json.loads(t)
+                  r=urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=30)
+                  return r.status,json.loads(r.read())
               except Exception as e: return str(e)[:70],{}
           out=[]
-          for u in ["https://www.fotmob.com/api/data/leagues?id=87","https://www.fotmob.com/api/leagues?id=87","https://www.fotmob.com/api/data/tltable?leagueId=87","https://www.fotmob.com/api/data/teams?id=8634","https://www.fotmob.com/api/teams?id=8634","https://www.fotmob.com/api/data/playerData?id=30981","https://www.fotmob.com/api/playerData?id=30981"]:
-              s,d=g(u);out.append(f"{u.split('.com')[1]} -> {s} keys={list(d.keys())[:12] if isinstance(d,dict) else type(d)}")
-          s,d=g("https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/83/roster")
-          ath=d.get("athletes") or []
-          out.append(f"ESPN roster {s} n={len(ath)} ej="+json.dumps([(a.get('displayName'),a.get('jersey'),(a.get('position') or {}).get('abbreviation'),a.get('id'),[x for x in (a.get('statistics') or {}).keys()] if isinstance(a.get('statistics'),dict) else None) for a in ath[:3]],ensure_ascii=False)[:600])
+          for lg in ["esp.2","esp.copa_del_rey","uefa.champions","uefa.europa.conf","esp.3"]:
+              s,d=g(f"https://site.web.api.espn.com/apis/site/v2/sports/soccer/{lg}/statistics")
+              out.append(f"STATS {lg} {s} cats="+",".join(c.get('name','') for c in d.get('stats') or [])+" n0="+str(len(((d.get('stats') or [{}])[0]).get('leaders') or [])))
           s,d=g("https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/statistics")
-          out.append(f"ESPN statistics {s} keys={list(d.keys())[:10]} "+json.dumps([(c.get('name'),[(l.get('athlete',{}).get('displayName'),l.get('displayValue')) for l in (c.get('leaders') or [])[:2]]) for c in (d.get('stats') or [])[:8]],ensure_ascii=False)[:900])
+          l=(d.get('stats') or [{}])[0].get('leaders') or [{}]
+          out.append("leader0="+json.dumps({k:(v if k!='athlete' else {kk:v.get(kk) for kk in ['id','displayName','shortName','team','position','jersey']}) for k,v in l[0].items()},ensure_ascii=False)[:700])
+          s,d=g("https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/83/roster")
+          a=(d.get('athletes') or [{}])[5]
+          out.append("roster a5="+json.dumps({k:a.get(k) for k in ['displayName','age','citizenship','height','weight','jersey','dateOfBirth']},ensure_ascii=False)[:300]+" stats="+json.dumps(a.get('statistics'),ensure_ascii=False)[:900])
           s,d=g("https://site.web.api.espn.com/apis/common/v3/sports/soccer/esp.1/athletes/253989/overview")
-          out.append(f"ESPN athlete overview {s} keys={list(d.keys())[:10]}")
+          out.append("ATH overview="+json.dumps(d.get('statistics'),ensure_ascii=False)[:900])
+          s,d=g("https://site.web.api.espn.com/apis/common/v3/sports/soccer/athletes/253989")
+          out.append(f"ATH bio {s} "+json.dumps({k:(d.get('athlete') or {}).get(k) for k in ['displayName','age','displayHeight','displayWeight','citizenship','position','team','displayDOB','birthPlace']},ensure_ascii=False)[:600])
+          s,d=g("https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/83")
+          t=d.get('team') or {}
+          out.append("TEAM keys="+",".join(t.keys())+" venue="+json.dumps(t.get('franchise',{}).get('venue') or t.get('venue'),ensure_ascii=False)[:200]+" record="+json.dumps(t.get('record'),ensure_ascii=False)[:300])
+          s,d=g("https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261213")
+          ev=(d.get('events') or [{}])[0];eid=ev.get('id')
+          s,d=g(f"https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event={eid}")
+          bx=(d.get('boxscore') or {}).get('teams') or []
+          out.append(f"SUMMARY {eid} keys="+",".join(d.keys())+" box="+json.dumps([(x.get('team',{}).get('displayName'),[(st.get('name'),st.get('displayValue')) for st in x.get('statistics') or []]) for x in bx],ensure_ascii=False)[:1200])
+          out.append("venue="+json.dumps((d.get('gameInfo') or {}).get('venue'),ensure_ascii=False)[:300])
           for o in out: print("::notice::"+o)
           PY
