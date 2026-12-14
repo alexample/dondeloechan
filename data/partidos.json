@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T14:07:57+01:00",
+ "actualizado": "2026-12-14T17:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30141,7 +30141,7 @@
    "canales": [
     "mliga"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-19-ceu-eib",
@@ -30156,7 +30156,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-17-alcorcon-rayo-majadahonda",
@@ -30171,7 +30171,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ALC",
    "visitanteAbbr": "MAJ",
    "etiqueta": "Grupo 2",
@@ -30192,7 +30192,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ZAR",
    "visitanteAbbr": "HER",
    "etiqueta": "Grupo 2"
@@ -32460,9 +32460,47 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-14T16:07:47+01:00",
-  "cambio": "2026-12-14T14:07:57+01:00",
+  "comprobado": "2026-12-14T17:07:43+01:00",
+  "cambio": "2026-12-14T17:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-14T17:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Valencia CF – RCD Espanyol",
+     "Canal confirmado: AD Ceuta FC – SD Eibar",
+     "Canal confirmado: Alcorcón – Rayo Majadahonda",
+     "Canal confirmado: Real Zaragoza – Hércules"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-val-esp",
+       "t": "Valencia CF – RCD Espanyol · confirmado"
+      },
+      {
+       "id": "2627-2-19-ceu-eib",
+       "t": "AD Ceuta FC – SD Eibar · confirmado"
+      },
+      {
+       "id": "2627-5-17-alcorcon-rayo-majadahonda",
+       "t": "Alcorcón – Rayo Majadahonda · confirmado"
+      },
+      {
+       "id": "2627-5-17-real-zaragoza-hercules",
+       "t": "Real Zaragoza – Hércules · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-14T16:07:47+01:00",
     "nuevos": 0,
@@ -32938,37 +32976,6 @@
        "t": "Atlético Madrileño – Algeciras CF · confirmado"
       }
      ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-13T18:35:37+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 2,
-    "tablas": [
-     "Primera",
-     "Segunda"
-    ],
-    "detalle": [
-     "Resultado: RC Deportivo 1-1 Athletic Club",
-     "Resultado: Granada CF 0-0 Girona FC"
-    ],
-    "avisos": 45,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-16-dep-ath",
-       "t": "RC Deportivo 1-1 Athletic Club"
-      },
-      {
-       "id": "2627-2-18-gra-gir",
-       "t": "Granada CF 0-0 Girona FC"
-      }
-     ],
-     "canales": [],
      "horas": [],
      "nuevos": []
     }
