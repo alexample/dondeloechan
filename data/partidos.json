@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T18:07:48+01:00",
+ "actualizado": "2026-12-14T19:07:49+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30208,7 +30208,7 @@
    "canales": [
     "mliga"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-19-bur-gir",
@@ -30223,7 +30223,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-19-rsb-cor",
@@ -30238,7 +30238,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-17-cp-cacereno-cd-coria",
@@ -30253,7 +30253,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "CAC",
    "visitanteAbbr": "COR",
    "etiqueta": "Grupo 1",
@@ -30274,7 +30274,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "CUL",
    "visitanteAbbr": "AVI",
    "etiqueta": "Grupo 1"
@@ -30292,7 +30292,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "JAE",
    "visitanteAbbr": "TOR",
    "etiqueta": "Grupo 2",
@@ -30318,7 +30318,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "OUR",
    "visitanteAbbr": "FAB",
    "etiqueta": "Grupo 1",
@@ -32459,9 +32459,62 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-14T18:07:48+01:00",
-  "cambio": "2026-12-14T18:07:48+01:00",
+  "comprobado": "2026-12-14T19:07:49+01:00",
+  "cambio": "2026-12-14T19:07:49+01:00",
   "historial": [
+   {
+    "hora": "2026-12-14T19:07:49+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 7,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: CA Osasuna – Villarreal CF",
+     "Canal confirmado: Real Sociedad B – Córdoba CF",
+     "Canal confirmado: Burgos CF – Girona FC",
+     "Canal confirmado: CP Cacereño – CD Coria",
+     "Canal confirmado: Real Jaén – Juventud Torremolinos",
+     "Canal confirmado: Cultural Leonesa – Real Avilés Industrial",
+     "Canal confirmado: UD Ourense – Deportivo Fabril"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-osa-vil",
+       "t": "CA Osasuna – Villarreal CF · confirmado"
+      },
+      {
+       "id": "2627-2-19-rsb-cor",
+       "t": "Real Sociedad B – Córdoba CF · confirmado"
+      },
+      {
+       "id": "2627-2-19-bur-gir",
+       "t": "Burgos CF – Girona FC · confirmado"
+      },
+      {
+       "id": "2627-5-17-cp-cacereno-cd-coria",
+       "t": "CP Cacereño – CD Coria · confirmado"
+      },
+      {
+       "id": "2627-5-17-real-jaen-juventud-torremolinos",
+       "t": "Real Jaén – Juventud Torremolinos · confirmado"
+      },
+      {
+       "id": "2627-5-17-cultural-leonesa-real-aviles-industrial",
+       "t": "Cultural Leonesa – Real Avilés Industrial · confirmado"
+      },
+      {
+       "id": "2627-5-17-ud-ourense-deportivo-fabril",
+       "t": "UD Ourense – Deportivo Fabril · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-14T18:07:48+01:00",
     "nuevos": 0,
@@ -32940,25 +32993,6 @@
        "t": "UD Logroñés – Real Unión · confirmado"
       }
      ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-13T20:07:44+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda"
-    ],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
      "horas": [],
      "nuevos": []
     }
