@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T22:07:48+01:00",
+ "actualizado": "2026-12-14T23:07:45+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -29460,7 +29460,41 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "10'",
+     "seg": 552,
+     "j": "Marcos Bustillo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "20'",
+     "seg": 1163,
+     "j": "Hugo López",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "47'",
+     "seg": 2766,
+     "j": "Moró Sidibe",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-16-esp-cel",
@@ -29474,7 +29508,41 @@
    "canales": [
     "daznll"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "16'",
+     "seg": 935,
+     "j": "Javi Hernandez",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "84'",
+     "seg": 5020,
+     "j": "Ilaix Moriba",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "90'+4'",
+     "seg": 5400,
+     "j": "Aleix Febas",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-1-16-de-final-ce-europa-mal",
@@ -30875,16 +30943,6 @@
      21
     ],
     [
-     "esp",
-     16,
-     5,
-     5,
-     6,
-     17,
-     16,
-     20
-    ],
-    [
      "dep",
      16,
      4,
@@ -30903,6 +30961,16 @@
      16,
      29,
      19
+    ],
+    [
+     "esp",
+     16,
+     4,
+     6,
+     6,
+     17,
+     17,
+     18
     ],
     [
      "ray",
@@ -30928,11 +30996,11 @@
      "cel",
      16,
      2,
-     7,
-     7,
-     13,
+     8,
+     6,
+     14,
      19,
-     13
+     14
     ],
     [
      "lev",
@@ -32459,9 +32527,39 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-14T22:07:48+01:00",
-  "cambio": "2026-12-14T22:07:48+01:00",
+  "comprobado": "2026-12-14T23:07:45+01:00",
+  "cambio": "2026-12-14T23:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-14T23:07:45+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 2,
+    "tablas": [
+     "Primera"
+    ],
+    "detalle": [
+     "Resultado: RCD Espanyol 1-1 RC Celta",
+     "Resultado: CD Eldense 1-2 FC Andorra"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-16-esp-cel",
+       "t": "RCD Espanyol 1-1 RC Celta"
+      },
+      {
+       "id": "2627-2-18-eld-and",
+       "t": "CD Eldense 1-2 FC Andorra"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-14T22:07:48+01:00",
     "nuevos": 0,
@@ -32931,37 +33029,6 @@
     "avisos": 10,
     "items": {
      "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-14T00:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 2,
-    "tablas": [
-     "Primera",
-     "Segunda"
-    ],
-    "detalle": [
-     "Resultado: Real Madrid 5-0 CA Osasuna",
-     "Resultado: Real Valladolid 2-1 CD Tenerife"
-    ],
-    "avisos": 32,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-16-rma-osa",
-       "t": "Real Madrid 5-0 CA Osasuna"
-      },
-      {
-       "id": "2627-2-18-vll-ten",
-       "t": "Real Valladolid 2-1 CD Tenerife"
-      }
-     ],
      "canales": [],
      "horas": [],
      "nuevos": []
