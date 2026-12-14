@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T23:38:26+00:00",
+ "actualizado": "2026-12-14T23:41:24+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -287,8 +287,258 @@
      "v": 4
     }
    ],
-   "tarjetas": [],
-   "porteros": []
+   "tarjetas": [
+    {
+     "id": "181355",
+     "j": "Djené",
+     "eq": "Getafe",
+     "ta": 4,
+     "tr": 2
+    },
+    {
+     "id": "357147",
+     "j": "Mario Martín",
+     "eq": "Getafe",
+     "ta": 4,
+     "tr": 2
+    },
+    {
+     "id": "318181",
+     "j": "Federico Redondo",
+     "eq": "Elche",
+     "ta": 5,
+     "tr": 1
+    },
+    {
+     "id": "365821",
+     "j": "Isaac Romero",
+     "eq": "Sevilla",
+     "ta": 5,
+     "tr": 1
+    },
+    {
+     "id": "310682",
+     "j": "Omar El Hilali",
+     "eq": "Espanyol",
+     "ta": 2,
+     "tr": 2
+    },
+    {
+     "id": "354334",
+     "j": "Fermín López",
+     "eq": "Barcelona",
+     "ta": 4,
+     "tr": 1
+    },
+    {
+     "id": "146127",
+     "j": "Marcos Alonso",
+     "eq": "Celta Vigo",
+     "ta": 4,
+     "tr": 1
+    },
+    {
+     "id": "356639",
+     "j": "Lorenzo Amatucci",
+     "eq": "Deportivo",
+     "ta": 4,
+     "tr": 1
+    },
+    {
+     "id": "388803",
+     "j": "Beñat Gerenabarrena",
+     "eq": "Athletic Club",
+     "ta": 6,
+     "tr": 0
+    },
+    {
+     "id": "136673",
+     "j": "Nemanja Gudelj",
+     "eq": "Getafe",
+     "ta": 6,
+     "tr": 0
+    },
+    {
+     "id": "294228",
+     "j": "Pathé Ciss",
+     "eq": "Rayo Vallecano",
+     "ta": 6,
+     "tr": 0
+    },
+    {
+     "id": "276652",
+     "j": "Sergio Camello",
+     "eq": "Rayo Vallecano",
+     "ta": 6,
+     "tr": 0
+    },
+    {
+     "id": "212185",
+     "j": "Guido Rodríguez",
+     "eq": "Valencia",
+     "ta": 6,
+     "tr": 0
+    },
+    {
+     "id": "374621",
+     "j": "Ángel Pérez",
+     "eq": "Alavés",
+     "ta": 3,
+     "tr": 1
+    },
+    {
+     "id": "133768",
+     "j": "Yuri Berchiche",
+     "eq": "Athletic Club",
+     "ta": 3,
+     "tr": 1
+    },
+    {
+     "id": "406832",
+     "j": "Davinchi",
+     "eq": "Getafe",
+     "ta": 3,
+     "tr": 1
+    },
+    {
+     "id": "264175",
+     "j": "Alejandro Catena",
+     "eq": "Osasuna",
+     "ta": 3,
+     "tr": 1
+    },
+    {
+     "id": "265919",
+     "j": "Aurélien Tchouaméni",
+     "eq": "Real Madrid",
+     "ta": 3,
+     "tr": 1
+    },
+    {
+     "id": "366885",
+     "j": "Jon Martín",
+     "eq": "Real Sociedad",
+     "ta": 3,
+     "tr": 1
+    },
+    {
+     "id": "334163",
+     "j": "Enrique Salas",
+     "eq": "Sevilla",
+     "ta": 3,
+     "tr": 1
+    }
+   ],
+   "porteros": [
+    {
+     "id": "307419",
+     "j": "Ángel Fortuño",
+     "eq": "Espanyol",
+     "pj": 8,
+     "gc": 6,
+     "par": 36,
+     "media": 0.75
+    },
+    {
+     "id": "134283",
+     "j": "Thibaut Courtois",
+     "eq": "Real Madrid",
+     "pj": 16,
+     "gc": 13,
+     "par": 42,
+     "media": 0.81
+    },
+    {
+     "id": "297362",
+     "j": "Joan García",
+     "eq": "Barcelona",
+     "pj": 16,
+     "gc": 16,
+     "par": 37,
+     "media": 1.0
+    },
+    {
+     "id": "222375",
+     "j": "Unai Simón",
+     "eq": "Athletic Club",
+     "pj": 16,
+     "gc": 17,
+     "par": 46,
+     "media": 1.06
+    },
+    {
+     "id": "119620",
+     "j": "Péter Gulácsi",
+     "eq": "Villarreal",
+     "pj": 11,
+     "gc": 12,
+     "par": 31,
+     "media": 1.09
+    },
+    {
+     "id": "144720",
+     "j": "Andrei Radu",
+     "eq": "Celta Vigo",
+     "pj": 15,
+     "gc": 18,
+     "par": 46,
+     "media": 1.2
+    },
+    {
+     "id": "149622",
+     "j": "Jan Oblak",
+     "eq": "Atlético Madrid",
+     "pj": 17,
+     "gc": 22,
+     "par": 44,
+     "media": 1.29
+    },
+    {
+     "id": "179211",
+     "j": "Marko Dmitrovic",
+     "eq": "Espanyol",
+     "pj": 7,
+     "gc": 10,
+     "par": 22,
+     "media": 1.43
+    },
+    {
+     "id": "283892",
+     "j": "Álvaro Valles",
+     "eq": "Real Betis",
+     "pj": 16,
+     "gc": 23,
+     "par": 60,
+     "media": 1.44
+    },
+    {
+     "id": "159135",
+     "j": "Odisseas Vlachodimos",
+     "eq": "Sevilla",
+     "pj": 16,
+     "gc": 23,
+     "par": 46,
+     "media": 1.44
+    },
+    {
+     "id": "165334",
+     "j": "Stole Dimitrievski",
+     "eq": "Valencia",
+     "pj": 16,
+     "gc": 23,
+     "par": 58,
+     "media": 1.44
+    },
+    {
+     "id": "200910",
+     "j": "Antonio Sivera",
+     "eq": "Alavés",
+     "pj": 16,
+     "gc": 24,
+     "par": 45,
+     "media": 1.5
+    }
+   ]
   },
   "2": {
    "goles": [
@@ -575,8 +825,258 @@
      "v": 3
     }
    ],
-   "tarjetas": [],
-   "porteros": []
+   "tarjetas": [
+    {
+     "id": "128669",
+     "j": "Edgar González",
+     "eq": "CD Sabadell",
+     "ta": 7,
+     "tr": 1
+    },
+    {
+     "id": "219073",
+     "j": "Diego Alende",
+     "eq": "FC Andorra",
+     "ta": 7,
+     "tr": 1
+    },
+    {
+     "id": "206473",
+     "j": "Iván Alejo",
+     "eq": "Real Valladolid",
+     "ta": 9,
+     "tr": 0
+    },
+    {
+     "id": "155283",
+     "j": "Óscar Sanz",
+     "eq": "CD Sabadell",
+     "ta": 8,
+     "tr": 0
+    },
+    {
+     "id": "347412",
+     "j": "Malcom Adu Ares",
+     "eq": "Eibar",
+     "ta": 8,
+     "tr": 0
+    },
+    {
+     "id": "389455",
+     "j": "Marc Domenech",
+     "eq": "FC Andorra",
+     "ta": 8,
+     "tr": 0
+    },
+    {
+     "id": "374626",
+     "j": "Adrià Capdevila",
+     "eq": "RC Celta Fortuna",
+     "ta": 8,
+     "tr": 0
+    },
+    {
+     "id": "289625",
+     "j": "Álex Martín",
+     "eq": "Córdoba",
+     "ta": 5,
+     "tr": 1
+    },
+    {
+     "id": "162453",
+     "j": "Jesé",
+     "eq": "Las Palmas",
+     "ta": 5,
+     "tr": 1
+    },
+    {
+     "id": "356366",
+     "j": "Marvel",
+     "eq": "Leganés",
+     "ta": 5,
+     "tr": 1
+    },
+    {
+     "id": "154446",
+     "j": "Álvaro Morata",
+     "eq": "Leganés",
+     "ta": 5,
+     "tr": 1
+    },
+    {
+     "id": "312376",
+     "j": "Carlos Domínguez",
+     "eq": "Real Oviedo",
+     "ta": 5,
+     "tr": 1
+    },
+    {
+     "id": "276634",
+     "j": "Enric Gallego",
+     "eq": "Tenerife",
+     "ta": 5,
+     "tr": 1
+    },
+    {
+     "id": "414291",
+     "j": "Pablo Meixús",
+     "eq": "RC Celta Fortuna",
+     "ta": 2,
+     "tr": 2
+    },
+    {
+     "id": "259821",
+     "j": "Gregorio Sierra",
+     "eq": "Burgos",
+     "ta": 7,
+     "tr": 0
+    },
+    {
+     "id": "113146",
+     "j": "Justin Smith",
+     "eq": "Eldense",
+     "ta": 7,
+     "tr": 0
+    },
+    {
+     "id": "345216",
+     "j": "Urri",
+     "eq": "CD Sabadell",
+     "ta": 4,
+     "tr": 1
+    },
+    {
+     "id": "405713",
+     "j": "Matías Orozco",
+     "eq": "Castellón",
+     "ta": 4,
+     "tr": 1
+    },
+    {
+     "id": "150806",
+     "j": "Anaitz Arbilla",
+     "eq": "Eibar",
+     "ta": 4,
+     "tr": 1
+    },
+    {
+     "id": "313340",
+     "j": "Mathis Lachuer",
+     "eq": "Real Valladolid",
+     "ta": 4,
+     "tr": 1
+    }
+   ],
+   "porteros": [
+    {
+     "id": "290546",
+     "j": "Romain Matthys",
+     "eq": "Castellón",
+     "pj": 18,
+     "gc": 6,
+     "par": 46,
+     "media": 0.33
+    },
+    {
+     "id": "290043",
+     "j": "Arnau Tenas",
+     "eq": "Mallorca",
+     "pj": 18,
+     "gc": 11,
+     "par": 51,
+     "media": 0.61
+    },
+    {
+     "id": "185100",
+     "j": "Alberto Flores",
+     "eq": "Granada",
+     "pj": 11,
+     "gc": 7,
+     "par": 49,
+     "media": 0.64
+    },
+    {
+     "id": "306293",
+     "j": "Diego Fuoli",
+     "eq": "CD Sabadell",
+     "pj": 18,
+     "gc": 16,
+     "par": 42,
+     "media": 0.89
+    },
+    {
+     "id": "164469",
+     "j": "Paulo Gazzaniga",
+     "eq": "Girona",
+     "pj": 18,
+     "gc": 17,
+     "par": 63,
+     "media": 0.94
+    },
+    {
+     "id": "87897",
+     "j": "Andrés Fernández",
+     "eq": "Almería",
+     "pj": 18,
+     "gc": 18,
+     "par": 57,
+     "media": 1.0
+    },
+    {
+     "id": "290751",
+     "j": "Jon Mikel Magunagoitia",
+     "eq": "Eibar",
+     "pj": 18,
+     "gc": 19,
+     "par": 70,
+     "media": 1.06
+    },
+    {
+     "id": "192718",
+     "j": "Rubén Yáñez",
+     "eq": "Sporting Gijón",
+     "pj": 18,
+     "gc": 20,
+     "par": 50,
+     "media": 1.11
+    },
+    {
+     "id": "406381",
+     "j": "Lander Olasagasti",
+     "eq": "Real Sociedad II",
+     "pj": 5,
+     "gc": 6,
+     "par": 12,
+     "media": 1.2
+    },
+    {
+     "id": "200964",
+     "j": "Aarón Escandell",
+     "eq": "Real Oviedo",
+     "pj": 17,
+     "gc": 21,
+     "par": 57,
+     "media": 1.24
+    },
+    {
+     "id": "189960",
+     "j": "Ander Cantero",
+     "eq": "Burgos",
+     "pj": 18,
+     "gc": 24,
+     "par": 51,
+     "media": 1.33
+    },
+    {
+     "id": "264077",
+     "j": "Dani Martín",
+     "eq": "Tenerife",
+     "pj": 17,
+     "gc": 23,
+     "par": 35,
+     "media": 1.35
+    }
+   ]
   },
   "3": {
    "goles": [
