@@ -32460,9 +32460,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-14T15:07:48+01:00",
+  "comprobado": "2026-12-14T16:07:47+01:00",
   "cambio": "2026-12-14T14:07:57+01:00",
   "historial": [
+   {
+    "hora": "2026-12-14T16:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-14T15:07:48+01:00",
     "nuevos": 0,
@@ -32952,24 +32968,6 @@
        "t": "Granada CF 0-0 Girona FC"
       }
      ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-13T18:07:47+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera"
-    ],
-    "detalle": [],
-    "avisos": 45,
-    "items": {
-     "resultados": [],
      "canales": [],
      "horas": [],
      "nuevos": []
