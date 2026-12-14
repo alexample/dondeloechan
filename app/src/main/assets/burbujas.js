@@ -81,6 +81,8 @@ const LISTO=new Map();
 function seguir(p,clave){p.then(v=>{LISTO.set(clave,v)});return LISTO.has(clave)?LISTO.get(clave):undefined}
 
 const todos=()=>Array.isArray(matches)?matches:[];
+const hayEsc=id=>!!id&&typeof ESCUDOS!=="undefined"&&ESCUDOS.has(id);
+const escudo=(id,px,cl)=>hayEsc(id)?`<img class="esc${cl?" "+cl:""}" src="escudos/${esc(id)}.png" alt="" width="${px}" height="${px}" loading="lazy" decoding="async">`:"";
 const vivoM=m=>status(m,ahora())==="live";
 const hecho=m=>status(m,ahora())==="done";
 const ord=(a,b)=>new Date(a.inicio)-new Date(b.inicio);
@@ -138,12 +140,12 @@ function construir(spec){const f=ESPEC[spec[0]];return f?f(...spec.slice(1)):ESP
 function nodoPartido(m,et){
   const st=status(m,ahora());
   return {k:"p:"+m._id,ir:["partido",m._id],clase:(st==="live"?" vivo":"")+(esFavM(m)?" fav-p":"")+(st==="off"?" off":""),
-    html:`<span class="eqs"><span>${esc(abrEq(m.localId))}</span><em>${et||"vs"}</em><span>${esc(abrEq(m.visitanteId))}</span></span><span class="sub">${esc(subPartido(m))}</span>`,
+    html:hayEsc(m.localId)&&hayEsc(m.visitanteId)?`${et&&et!=="vs"?`<span class="sub et-p">${esc({"en juego":"en juego","próximo":"próximo","último":"último"}[et]||et)}</span>`:""}<span class="eqs-esc">${escudo(m.localId,24)}<em>–</em>${escudo(m.visitanteId,24)}</span><span class="sub">${esc(subPartido(m))}</span>`:`<span class="eqs"><span>${esc(abrEq(m.localId))}</span><em>${et||"vs"}</em><span>${esc(abrEq(m.visitanteId))}</span></span><span class="sub">${esc(subPartido(m))}</span>`,
     aria:ariaPartido(m)};
 }
 function nodoEquipo(id,liga){
   const f=FAV.has(id);
-  return {k:"e:"+id,ir:["equipo",id,liga||0],et:corto(nomEq(id)),sub:abrEq(id),clase:f?" fav":"",aria:nomEq(id)+(f?", lo sigues":"")};
+  return {k:"e:"+id,ir:["equipo",id,liga||0],et:corto(nomEq(id)),sub:hayEsc(id)?"":abrEq(id),icHtml:escudo(id,30),clase:f?" fav":"",aria:nomEq(id)+(f?", lo sigues":"")};
 }
 const hoja=(k,et,ic,panel,extra)=>({k,et,ic:IC[ic]||"",panel,clase:" hoja",...(extra||{})});
 const grupo=(k,et,ic,ir,extra)=>({k,et,ic:IC[ic]||"",ir,clase:" grupo",...(extra||{})});
@@ -241,8 +243,8 @@ ESPEC.equipo=(id,liga)=>{
   const f=FAV.has(id);
   hijos.push({k:"seguir",et:f?"Siguiendo":"Seguir",ic:f?IC.estrellaLlena:IC.estrella,clase:" accion"+(f?" on":""),aria:f?"Dejar de seguir a "+nombre:"Seguir a "+nombre+": destacado y avisos",
     accion:()=>{alternarFav(id,nombre);sonido("accion");pintar(false)}});
-  return {k:"e:"+id,tipo:"equipo",et:corto(nombre),mini:abrEq(id),
-    centro:`<b>${esc(nombre)}</b><small>${fila?fila.pos+"º en "+esc(LIGA_CORTA[ligaPrincipal(id)]||"")+" · "+fila.r[7]+" pts":esc(abrEq(id))}</small>${f?'<small>★ Lo sigues</small>':""}${vivo?`<span class="vivo"><i></i>${esc(subPartido(vivo))}</span>`:""}`,
+  return {k:"e:"+id,tipo:"equipo",et:corto(nombre),mini:abrEq(id),miniEsc:id,
+    centro:`${escudo(id,32,"c")}<b>${esc(nombre)}</b><small>${fila?fila.pos+"º en "+esc(LIGA_CORTA[ligaPrincipal(id)]||"")+" · "+fila.r[7]+" pts":esc(abrEq(id))}</small>${vivo?`<span class="vivo"><i></i>${esc(subPartido(vivo))}</span>`:""}`,
     aria:nombre,hijos:()=>hijos,m:vivo||prox||ult||null};
 };
 ESPEC.plantilla=(id,liga)=>{
@@ -301,8 +303,8 @@ ESPEC.partido=(mid)=>{
   hijos.push(nodoEquipo(m.visitanteId,m.liga));
   const t=st==="live"?tiempo(m,ahora()):null;
   const marc=tieneMarcador(m)?`<span class="marc">${m.marcador[0]}–${m.marcador[1]}</span>`:"";
-  return {k:"p:"+mid,tipo:"partido",et:abrEq(m.localId)+"–"+abrEq(m.visitanteId),mini:abrEq(m.localId).slice(0,3),
-    centro:`<span class="eqn">${esc(corto(m.local))}</span>${marc||`<span class="cuando">${esc(txtCuando(m))}</span>`}<span class="eqn">${esc(corto(m.visitante))}</span>${t?`<span class="vivo"><i></i>${esc(t.c)}</span>`:st==="off"?`<small>${m.estado==="suspendido"?"Suspendido":"Aplazado"}</small>`:marc&&st==="done"?"<small>Final</small>":""}`,
+  return {k:"p:"+mid,tipo:"partido",et:abrEq(m.localId)+"–"+abrEq(m.visitanteId),mini:abrEq(m.localId).slice(0,3),miniEsc:m.localId,
+    centro:`${hayEsc(m.localId)&&hayEsc(m.visitanteId)?`<span class="c-fila">${escudo(m.localId,30)}${marc||'<span class="vs">vs</span>'}${escudo(m.visitanteId,30)}</span>${marc?"":`<span class="cuando">${esc(txtCuando(m))}</span>`}`:`<span class="eqn">${esc(corto(m.local))}</span>${marc||`<span class="cuando">${esc(txtCuando(m))}</span>`}<span class="eqn">${esc(corto(m.visitante))}</span>`}${t?`<span class="vivo"><i></i>${esc(t.c)}</span>`:st==="off"?`<small>${m.estado==="suspendido"?"Suspendido":"Aplazado"}</small>`:marc&&st==="done"?"<small>Final</small>":""}`,
     aria:ariaPartido(m),hijos:()=>hijos,m};
 };
 ESPEC.buscar=()=>({k:"buscar",tipo:"buscar",et:"Buscar",mini:"⌕",centro:`<b>Buscar</b><small>${BQ?"«"+esc(BQ)+"»":"equipo o partido"}</small>`,
@@ -339,7 +341,7 @@ function tablaHTMLb(liga,t,resaltar,completa){
   const z=ZONAS[liga]||[];
   return `${tv.vivo?'<p class="bur-estado vivo">● Clasificación en directo</p>':t.tras?`<p class="nota">Tras ${esc(String(t.tras).toLowerCase())}</p>`:""}
   <table class="bur-tabla"><thead><tr><th>#</th><th>Equipo</th><th>PJ</th><th>DG</th><th>Pts</th></tr></thead><tbody>${ver.map(i=>{const r=F[i],k=r[0]||r[8],mv=tv.mov[k]||0,jg=tv.jugando[k],dg=r[5]-r[6];
-    return `<tr class="${zonaDe(liga,i+1,n)}${resaltar.includes(r[0])?" yo":""}"><td>${i+1}${mv?`<span class="mv ${mv>0?"up":"dn"}">${mv>0?"▲":"▼"}${Math.abs(mv)}</span>`:""}</td><td>${r[0]?`<button type="button" data-ir='${esc(JSON.stringify(["equipo",r[0],liga]))}'>${esc(corto(nomEq(r[0])||r[8]))}</button>`:esc(r[8]||"")}${jg?`<span class="jg">${esc(jg)}</span>`:""}</td><td>${r[1]}</td><td>${dg>0?"+"+dg:dg}</td><td><b>${r[7]}</b></td></tr>`}).join("")}</tbody></table>
+    return `<tr class="${zonaDe(liga,i+1,n)}${resaltar.includes(r[0])?" yo":""}"><td>${i+1}${mv?`<span class="mv ${mv>0?"up":"dn"}">${mv>0?"▲":"▼"}${Math.abs(mv)}</span>`:""}</td><td>${r[0]?`<button type="button" data-ir='${esc(JSON.stringify(["equipo",r[0],liga]))}'>${escudo(r[0],18,"t")}${esc(corto(nomEq(r[0])||r[8]))}</button>`:esc(r[8]||"")}${jg?`<span class="jg">${esc(jg)}</span>`:""}</td><td>${r[1]}</td><td>${dg>0?"+"+dg:dg}</td><td><b>${r[7]}</b></td></tr>`}).join("")}</tbody></table>
   <div class="bur-ley">${z.map(([,c,txt])=>`<span><i style="background:var(--b-${c==="z1"?"ok":c==="z2"?"acento":"mal"})"></i>${esc(txt)}</span>`).join("")}</div>`;
 }
 function panelTablaComp(liga,grupo){
@@ -471,7 +473,7 @@ function carrusel(){
   const L=tarjetasInicio();carN=L.length;
   if(!L.length)return "";
   if(carIdx>=L.length)carIdx=0;
-  return `<div class="bur-car" role="region" aria-roledescription="carrusel" aria-label="Destacados"><div class="bur-car-pista" id="bur-car">${L.map(({m,k,c,r},i)=>`<button type="button" class="bur-tarj" data-ir='${esc(JSON.stringify(["partido",m._id]))}' aria-roledescription="diapositiva" aria-label="${i+1} de ${L.length}: ${esc(k)}. ${esc(ariaPartido(m))}"><span><span class="k ${c}">${esc(k)}</span><b>${esc(corto(m.local))} – ${esc(corto(m.visitante))}</b><small>${esc(LIGA_CORTA[m.liga]||"")} · ${esc(c==="vivo"?subPartido(m):txtCuando(m))}${(m.canales||[]).length&&c!=="vivo"?" · "+esc(chOf(m.canales[0]).name):""}</small></span>${r?`<span class="r">${esc(r)}</span>`:""}</button>`).join("")}</div>
+  return `<div class="bur-car" role="region" aria-roledescription="carrusel" aria-label="Destacados"><div class="bur-car-pista" id="bur-car">${L.map(({m,k,c,r},i)=>`<button type="button" class="bur-tarj" data-ir='${esc(JSON.stringify(["partido",m._id]))}' aria-roledescription="diapositiva" aria-label="${i+1} de ${L.length}: ${esc(k)}. ${esc(ariaPartido(m))}">${hayEsc(m.localId)||hayEsc(m.visitanteId)?`<span class="car-escs">${escudo(m.localId,30)||"<i></i>"}${escudo(m.visitanteId,30)||"<i></i>"}</span>`:""}<span><span class="k ${c}">${esc(k)}</span><b>${esc(corto(m.local))} – ${esc(corto(m.visitante))}</b><small>${esc(LIGA_CORTA[m.liga]||"")} · ${esc(c==="vivo"?subPartido(m):txtCuando(m))}${(m.canales||[]).length&&c!=="vivo"?" · "+esc(chOf(m.canales[0]).name):""}</small></span>${r?`<span class="r">${esc(r)}</span>`:""}</button>`).join("")}</div>
   ${L.length>1?`<div class="bur-puntos" role="group" aria-label="Elegir destacado">${L.map((_,i)=>`<button type="button" data-car="${i}" aria-label="Destacado ${i+1}" aria-current="${i===carIdx}"></button>`).join("")}</div>`:""}</div>`;
 }
 function irCarrusel(i,suave){
@@ -532,7 +534,7 @@ function colocar(){
 }
 function htmlBurbuja(h,i){
   const sel=h.k===hojaK&&h.panel;
-  const cont=h.html||`${h.ic?`<span class="ic">${h.ic}</span>`:""}<span class="et"${ajusteTexto(h.et)}>${esc(h.et||"")}</span>${h.sub?`<span class="sub">${esc(h.sub)}</span>`:""}`;
+  const cont=h.html||`${h.icHtml?`<span class="ic esc-ic">${h.icHtml}</span>`:h.ic?`<span class="ic">${h.ic}</span>`:""}<span class="et"${ajusteTexto(h.et)}>${esc(h.et||"")}</span>${h.sub?`<span class="sub">${esc(h.sub)}</span>`:""}`;
   const aria=(h.aria||[h.et,h.sub].filter(Boolean).join(", ")).replace(/\u00AD/g,"")+(h.ir?"":h.panel?(sel?", abierto":""):"");
   return `<div class="bur-hijo" style="width:${geo.s}px;height:${geo.s}px"><button type="button" class="bur-b${h.clase||""}${sel?" sel":""}" data-i="${i}" aria-label="${esc(aria)}"${h.panel?` aria-expanded="${sel?"true":"false"}" aria-controls="bur-panel"`:""}${h.accion&&/ on/.test(h.clase||"")?' aria-pressed="true"':h.accion?' aria-pressed="false"':""}>${cont}</button></div>`;
 }
@@ -587,7 +589,7 @@ function pintarMigas(){
   const el=raiz.querySelector("#bur-migas");
   const nodos=pila.map(construir);
   const N=nodos.length;
-  el.innerHTML=nodos.map((n,i)=>{const solo=N>2&&i<N-2;return `${i?'<span class="bur-sep" aria-hidden="true">›</span>':""}<button type="button" class="bur-miga${solo?" solo":""}" data-miga="${i}"${i===N-1?' aria-current="page"':""} aria-label="${esc(n.aria||n.et||"")}"><i aria-hidden="true">${esc(String(n.mini||"").slice(0,3))}</i>${solo?"":`<span>${esc(n.et||"")}</span>`}</button>`}).join("");
+  el.innerHTML=nodos.map((n,i)=>{const solo=N>2&&i<N-2;return `${i?'<span class="bur-sep" aria-hidden="true">›</span>':""}<button type="button" class="bur-miga${solo?" solo":""}" data-miga="${i}"${i===N-1?' aria-current="page"':""} aria-label="${esc(n.aria||n.et||"")}"><i aria-hidden="true">${n.miniEsc&&hayEsc(n.miniEsc)?escudo(n.miniEsc,18):esc(String(n.mini||"").slice(0,3))}</i>${solo?"":`<span>${esc(n.et||"")}</span>`}</button>`}).join("");
   const ult=el.lastElementChild;if(ult&&ult.scrollIntoView)try{ult.scrollIntoView({block:"nearest",inline:"end"})}catch(e){}
 }
 let panelFirma="",panelTok=0;
