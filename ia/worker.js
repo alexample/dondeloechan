@@ -240,6 +240,7 @@ function jugadorDe(a) {
     nac: a.citizenship || "", pj: nNum(s.appearances), tit: nNum(s.starts), g: nNum(s.totalGoals), a: nNum(s.goalAssists),
     ta: nNum(s.yellowCards), tr: nNum(s.redCards), par: nNum(s.saves), gc: nNum(s.goalsConceded), tiros: nNum(s.totalShots) };
 }
+const norm2 = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 async function equiposLiga(lg, ctx) {
   const d = await espnJSON(`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/teams`, 86400, ctx);
   return ((((d.sports || [])[0] || {}).leagues || [])[0] || {}).teams?.map(t => t.team || {}) || [];
@@ -255,8 +256,15 @@ async function equipoDatos(request, env, ctx, origen) {
   const ligas = [...new Set([ESPN_DE_LIGA[liga], "esp.1", "esp.2"].filter(Boolean))];
   for (const lg of ligas) {
     let eqs = []; try { eqs = await equiposLiga(lg, ctx) } catch (e) { continue }
-    const t = eqs.find(t => parecido(nombre, { name: t.displayName, shortName: t.shortDisplayName }));
-    if (!t) continue;
+    // El más parecido (no el primero que encaje): «Real Madrid» no debe acabar en «Atlético Madrid».
+    const A = new Set(toks(nombre)), nA = norm2(nombre);
+    let t = null, mejor = 0;
+    for (const x of eqs) for (const n of [x.displayName, x.shortDisplayName, x.name, x.location].filter(Boolean)) {
+      const B = new Set(toks(n)); let com = 0; for (const w of A) if (B.has(w)) com++;
+      const p = (norm2(n) === nA ? 2 : 0) + com / (new Set([...A, ...B]).size || 1);
+      if (p > mejor) { mejor = p; t = x; }
+    }
+    if (!t || mejor < 0.5) continue;
     const jug = await plantilla(lg, t.id, ctx);
     let info = {}; try { info = (await espnJSON(`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/teams/${t.id}`, 6 * 3600, ctx)).team || {} } catch (e) {}
     const orden = { POR: 0, DEF: 1, MED: 2, DEL: 3, "": 4 };
