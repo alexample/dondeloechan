@@ -208,7 +208,8 @@ async function alineaciones(request, env, ctx, origen) {
   return resp({ disponible: false });
 }
 
-// ---- Datos para el modo burbujas (ESPN, público): líderes de la competición, plantillas, jugadores y estadísticas de partido.
+// ---- Datos para el modo burbujas (ESPN, público): plantillas con estadísticas por jugador y estadísticas de partido.
+// (Los líderes de cada competición los guarda el robot en data/lideres.json.)
 const ESPN_H = { headers: { "User-Agent": "Mozilla/5.0 (DondeLoEchan)" } };
 async function espnJSON(url, segundos, ctx) {
   const clave = new Request("https://cache.dondeloechan/x/" + encodeURIComponent(url));
@@ -247,29 +248,6 @@ async function plantilla(lg, id, ctx) {
   const d = await espnJSON(`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/teams/${id}/roster`, 6 * 3600, ctx);
   return (d.athletes || []).map(jugadorDe);
 }
-async function lideres(request, env, ctx, origen) {
-  const liga = +new URL(request.url).searchParams.get("liga"), lg = ESPN_DE_LIGA[liga];
-  if (!lg) return RESP({ disponible: false }, origen, 3600);
-  const o = await guardadoX("lideres2/" + lg, 3 * 3600, ctx, async () => {
-    const d = await espnJSON(`https://site.web.api.espn.com/apis/site/v2/sports/soccer/${lg}/statistics`, 3 * 3600, ctx);
-    const cat = n => (((d.stats || []).find(c => c.name === n) || {}).leaders || []).slice(0, 20).map(l => {
-      const a = l.athlete || {}, m = String(l.displayValue || "").match(/Matches:\s*(\d+)/);
-      return { id: String(a.id || ""), j: a.displayName || "", eq: (a.team || {}).displayName || "", pj: m ? +m[1] : null, v: nNum(l.value) };
-    });
-    const out = { disponible: true, fuente: "ESPN", goles: cat("goalsLeaders"), asistencias: cat("assistsLeaders"), tarjetas: [], porteros: [] };
-    // Tarjetas y porteros: se calculan con las plantillas (solo Primera y Segunda, 20–22 equipos).
-    if (liga === 1 || liga === 2) {
-      const eqs = await equiposLiga(lg, ctx), todos = [];
-      await Promise.all(eqs.slice(0, 24).map(async t => { try { for (const p of await plantilla(lg, t.id, ctx)) todos.push({ ...p, eq: t.displayName || "" }) } catch (e) {} }));
-      out.tarjetas = todos.filter(p => (p.ta || 0) + (p.tr || 0) > 0).sort((x, y) => (y.tr * 3 + y.ta) - (x.tr * 3 + x.ta) || y.ta - x.ta).slice(0, 20)
-        .map(p => ({ id: p.id, j: p.j, eq: p.eq, ta: p.ta || 0, tr: p.tr || 0 }));
-      out.porteros = todos.filter(p => p.pos === "POR" && (p.pj || 0) >= 3).map(p => ({ id: p.id, j: p.j, eq: p.eq, pj: p.pj, gc: p.gc, par: p.par,
-        media: p.pj ? Math.round(100 * (p.gc || 0) / p.pj) / 100 : null })).sort((x, y) => x.media - y.media).slice(0, 12);
-    }
-    return out;
-  });
-  return RESP(o, origen, 1800);
-}
 // Plantilla de un equipo: ?liga=1..6&nombre=…  (se busca en la competición y, si no, en Primera y Segunda)
 async function equipoDatos(request, env, ctx, origen) {
   const u = new URL(request.url), liga = +u.searchParams.get("liga"), nombre = (u.searchParams.get("nombre") || "").slice(0, 60);
@@ -286,24 +264,6 @@ async function equipoDatos(request, env, ctx, origen) {
       jugadores: jug.sort((a, b) => orden[a.pos] - orden[b.pos] || (+a.n || 99) - (+b.n || 99)) }, origen, 3600);
   }
   return RESP({ disponible: false }, origen, 3600);
-}
-// Ficha de un jugador: ?id=…&liga=1..6
-async function jugadorDatos(request, env, ctx, origen) {
-  const u = new URL(request.url), id = (u.searchParams.get("id") || "").replace(/\D/g, "").slice(0, 12), lg = ESPN_DE_LIGA[+u.searchParams.get("liga")] || "esp.1";
-  if (!id) return RESP({ disponible: false }, origen);
-  const [bio, ov] = await Promise.all([
-    espnJSON(`https://site.web.api.espn.com/apis/common/v3/sports/soccer/athletes/${id}`, 86400, ctx).catch(() => ({})),
-    espnJSON(`https://site.web.api.espn.com/apis/common/v3/sports/soccer/${lg}/athletes/${id}/overview`, 6 * 3600, ctx).catch(() => ({}))]);
-  const a = bio.athlete || {};
-  if (!a.displayName) return RESP({ disponible: false }, origen);
-  const st = ov.statistics || {};
-  const temporadas = (st.splits || []).slice(0, 6).map(s => ({ t: s.displayName || "", v: s.stats || [] }));
-  const ult = ((ov.gameLog || {}).statistics || [])[0] || {};
-  return RESP({ disponible: true, fuente: "ESPN", j: a.displayName, edad: a.age || null, nac: a.citizenship || "", altura: a.displayHeight || "", peso: a.displayWeight || "",
-    nacimiento: a.displayDOB || "", lugar: ((a.birthPlace || {}).city || "") + ((a.birthPlace || {}).country ? ", " + a.birthPlace.country : ""),
-    pos: (a.position || {}).displayName || "", dorsal: a.jersey || "", equipo: (a.team || {}).displayName || "",
-    etiquetas: st.displayNames || st.labels || [], nombres: st.names || [], temporadas,
-    ultimos: (ult.events || []).slice(0, 5).map(e => ({ id: e.eventId, v: e.stats || [] })) }, origen, 3600);
 }
 // Estadísticas del partido (posesión, tiros…), estadio y, si es en los próximos 7 días, el tiempo previsto (Open-Meteo).
 const EST_ES = { possessionPct: "Posesión (%)", totalShots: "Tiros", shotsOnTarget: "Tiros a puerta", wonCorners: "Córners", foulsCommitted: "Faltas",
@@ -1091,7 +1051,7 @@ export default {
     if (new URL(request.url).pathname === "/cantera-tiempo") return canteraTiempo(request, env, origen);
     if (new URL(request.url).pathname === "/cantera-previa") return canteraPrevia(request, env, origen);
     if (new URL(request.url).pathname === "/cantera-club") return canteraClub(request, env, origen);
-    for (const [ruta, fn] of [["/lideres", lideres], ["/equipo", equipoDatos], ["/jugador", jugadorDatos], ["/ficha", fichaExtra]]) {
+    for (const [ruta, fn] of [["/equipo", equipoDatos], ["/ficha", fichaExtra]]) {
       if (request.method === "GET" && new URL(request.url).pathname === ruta) {
         if (!ORIGENES.includes(origen)) return json({ error: "Origen no permitido." }, 403, origen);
         try { return await fn(request, env, ctx, origen); }

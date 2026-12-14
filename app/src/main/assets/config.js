@@ -21,3 +21,6 @@ window.IA_URL = "https://dondeloechan-ia.alexample.workers.dev/";
 
 /* Historial entre equipos y forma reciente (robot/historial.py → data/h2h/<id>.json). */
 window.H2H_URL = "https://raw.githubusercontent.com/Alexample/dondeloechan/main/data/h2h/";
+
+/* Líderes de cada competición (robot/lideres.py → data/lideres.json). */
+window.LIDERES_URL = "https://raw.githubusercontent.com/Alexample/dondeloechan/main/data/lideres.json";

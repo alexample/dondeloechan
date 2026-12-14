@@ -38,11 +38,15 @@ jobs:
           GOLES_DIAS: ${{ inputs.goles_dias }}
         run: python3 robot/actualizar.py ${{ inputs.seco && '--seco' || '' }}
 
+      - name: Líderes de cada competición (cada 3 h)
+        continue-on-error: true
+        run: python3 robot/lideres.py
+
       - name: Guardar cambios
         id: guardar
         if: ${{ !inputs.seco }}
         run: |
-          git add data/partidos.json data/h2h/rfef.json 2>/dev/null || git add data/partidos.json
+          git add data/partidos.json data/h2h/rfef.json data/lideres.json 2>/dev/null || git add data/partidos.json
           if git diff --cached --quiet; then
             echo "Sin cambios."
             echo "hay=no" >> "$GITHUB_OUTPUT"
