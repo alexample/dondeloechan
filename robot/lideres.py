@@ -65,6 +65,7 @@ def main():
             t = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/teams")
             equipos = [x.get("team") or {} for x in ((((t.get("sports") or [{}])[0].get("leagues") or [{}])[0]).get("teams") or [])]
             todos = []
+            print(f"  {lg}: {len(equipos)} equipos")
             for e in equipos:
                 r = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/teams/{e.get('id')}/roster")
                 for a in r.get("athletes") or []:
