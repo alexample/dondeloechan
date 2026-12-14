@@ -5,35 +5,14 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - run: |
-          python3 - <<'PY'
-          import urllib.request,json
-          def g(u):
-              try:
-                  r=urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=30)
-                  return r.status,json.loads(r.read())
-              except Exception as e: return str(e)[:70],{}
-          out=[]
-          for lg in ["esp.2","esp.copa_del_rey","uefa.champions","uefa.europa.conf","esp.3"]:
-              s,d=g(f"https://site.web.api.espn.com/apis/site/v2/sports/soccer/{lg}/statistics")
-              out.append(f"STATS {lg} {s} cats="+",".join(c.get('name','') for c in d.get('stats') or [])+" n0="+str(len(((d.get('stats') or [{}])[0]).get('leaders') or [])))
-          s,d=g("https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/statistics")
-          l=(d.get('stats') or [{}])[0].get('leaders') or [{}]
-          out.append("leader0="+json.dumps({k:(v if k!='athlete' else {kk:v.get(kk) for kk in ['id','displayName','shortName','team','position','jersey']}) for k,v in l[0].items()},ensure_ascii=False)[:700])
-          s,d=g("https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/83/roster")
-          a=(d.get('athletes') or [{}])[5]
-          out.append("roster a5="+json.dumps({k:a.get(k) for k in ['displayName','age','citizenship','height','weight','jersey','dateOfBirth']},ensure_ascii=False)[:300]+" stats="+json.dumps(a.get('statistics'),ensure_ascii=False)[:900])
-          s,d=g("https://site.web.api.espn.com/apis/common/v3/sports/soccer/esp.1/athletes/253989/overview")
-          out.append("ATH overview="+json.dumps(d.get('statistics'),ensure_ascii=False)[:900])
-          s,d=g("https://site.web.api.espn.com/apis/common/v3/sports/soccer/athletes/253989")
-          out.append(f"ATH bio {s} "+json.dumps({k:(d.get('athlete') or {}).get(k) for k in ['displayName','age','displayHeight','displayWeight','citizenship','position','team','displayDOB','birthPlace']},ensure_ascii=False)[:600])
-          s,d=g("https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/83")
-          t=d.get('team') or {}
-          out.append("TEAM keys="+",".join(t.keys())+" venue="+json.dumps(t.get('franchise',{}).get('venue') or t.get('venue'),ensure_ascii=False)[:200]+" record="+json.dumps(t.get('record'),ensure_ascii=False)[:300])
-          s,d=g("https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261213")
-          ev=(d.get('events') or [{}])[0];eid=ev.get('id')
-          s,d=g(f"https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event={eid}")
-          bx=(d.get('boxscore') or {}).get('teams') or []
-          out.append(f"SUMMARY {eid} keys="+",".join(d.keys())+" box="+json.dumps([(x.get('team',{}).get('displayName'),[(st.get('name'),st.get('displayValue')) for st in x.get('statistics') or []]) for x in bx],ensure_ascii=False)[:1200])
-          out.append("venue="+json.dumps((d.get('gameInfo') or {}).get('venue'),ensure_ascii=False)[:300])
-          for o in out: print("::notice::"+o)
-          PY
+          W=https://dondeloechan-ia.alexample.workers.dev
+          O="Origin: https://alexample.github.io"
+          c(){ curl -s -H "$O" "$W$1"; }
+          echo "::notice::LID1 $(c '/lideres?liga=1' | python3 -c 'import sys,json;d=json.load(sys.stdin);print({k:(v[:2] if isinstance(v,list) else v) for k,v in d.items()})' 2>&1 | cut -c1-900)"
+          echo "::notice::LID4 $(c '/lideres?liga=4' | python3 -c 'import sys,json;d=json.load(sys.stdin);print({k:(v[:1] if isinstance(v,list) else v) for k,v in d.items()})' 2>&1 | cut -c1-500)"
+          echo "::notice::EQ $(c '/equipo?liga=1&nombre=Real%20Betis' | python3 -c 'import sys,json;d=json.load(sys.stdin);j=d.get("jugadores",[]);print(d.get("nombre"),d.get("resumen"),len(j),j[:1],[x for x in j if x["pos"]=="DEL"][:1])' 2>&1 | cut -c1-700)"
+          echo "::notice::EQ5 $(c '/equipo?liga=3&nombre=CD%20Tenerife' | cut -c1-200)"
+          PID=$(c '/lideres?liga=1' | python3 -c 'import sys,json;print(json.load(sys.stdin)["goles"][0]["id"])')
+          echo "::notice::JUG $(c "/jugador?id=$PID&liga=1" | cut -c1-1200)"
+          echo "::notice::FICHA $(c '/ficha?liga=1&fecha=20261214&local=RCD%20Espanyol&visitante=RC%20Celta&inicio=2026-12-14T20:00:00Z' | cut -c1-900)"
+          echo "::notice::FICHA2 $(c "/ficha?liga=1&fecha=20261219&local=Real%20Madrid&visitante=Sevilla&inicio=2026-12-19T20:00:00Z" | cut -c1-500)"
