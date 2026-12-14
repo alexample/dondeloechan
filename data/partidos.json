@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T13:07:44+01:00",
+ "actualizado": "2026-12-14T14:07:57+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30112,7 +30112,7 @@
     "daznll",
     "daznfree"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-19-sab-lpa",
@@ -30127,7 +30127,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-1-17-val-esp",
@@ -32460,9 +32460,37 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-14T13:07:44+01:00",
-  "cambio": "2026-12-14T13:07:44+01:00",
+  "comprobado": "2026-12-14T14:07:57+01:00",
+  "cambio": "2026-12-14T14:07:57+01:00",
   "historial": [
+   {
+    "hora": "2026-12-14T14:07:57+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Sevilla FC – Real Racing Club",
+     "Canal confirmado: CE Sabadell – UD Las Palmas"
+    ],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-sev-rac",
+       "t": "Sevilla FC – Real Racing Club · confirmado"
+      },
+      {
+       "id": "2627-2-19-sab-lpa",
+       "t": "CE Sabadell – UD Las Palmas · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-14T13:07:44+01:00",
     "nuevos": 0,
@@ -32950,29 +32978,6 @@
       {
        "id": "2627-1-16-atm-val",
        "t": "Atlético de Madrid 2-2 Valencia CF"
-      }
-     ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-13T16:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 1,
-    "tablas": [],
-    "detalle": [
-     "Resultado: SD Eibar 0-0 Real Sporting"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-2-18-eib-spo",
-       "t": "SD Eibar 0-0 Real Sporting"
       }
      ],
      "canales": [],
