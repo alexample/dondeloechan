@@ -13,7 +13,7 @@ POS = {"G": "POR", "GK": "POR"}
 def get(url):
     for i in range(3):
         try:
-            r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "DondeLoEchan-robot/1.0"}), timeout=30)
+            r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; DondeLoEchan/1.0; +https://alexample.github.io/dondeloechan/)"}), timeout=30)
             return json.loads(r.read())
         except Exception as e:
             err = e; time.sleep(2)

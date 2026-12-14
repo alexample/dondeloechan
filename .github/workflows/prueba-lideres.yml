@@ -9,7 +9,7 @@ jobs:
           python3 robot/lideres.py --forzar 2>&1 | tee salida.txt
           python3 -c "
           import json,urllib.request
-          t=json.loads(urllib.request.urlopen(urllib.request.Request('https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams',headers={'User-Agent':'DondeLoEchan-robot/1.0'})).read())
+          t=json.loads(urllib.request.urlopen(urllib.request.Request('https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams',headers={'User-Agent':'Mozilla/5.0 (compatible; DondeLoEchan/1.0; +https://alexample.github.io/dondeloechan/)'})).read())
           print('claves',list(t.keys()), [list(x.keys()) for x in t.get('sports',[])][:1])
           " 2>&1 | tee -a salida.txt
           while read l; do echo "::notice::$l"; done < <(tail -12 salida.txt)
