@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T17:07:43+01:00",
+ "actualizado": "2026-12-14T18:07:48+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -29672,8 +29672,7 @@
    "visitante": "CD Tenerife",
    "visitanteId": "ten",
    "canales": [
-    "mliga4",
-    "mcopa"
+    "mliga4"
    ],
    "provisional": false
   },
@@ -32460,9 +32459,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-14T17:07:43+01:00",
-  "cambio": "2026-12-14T17:07:43+01:00",
+  "comprobado": "2026-12-14T18:07:48+01:00",
+  "cambio": "2026-12-14T18:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-14T18:07:48+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 1,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 32,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-3-1-16-de-final-and-ten",
+       "t": "FC Andorra – CD Tenerife"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-14T17:07:43+01:00",
     "nuevos": 0,
@@ -32939,43 +32959,6 @@
     "items": {
      "resultados": [],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-13T19:07:41+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 1,
-    "resultados": 2,
-    "tablas": [
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Canal confirmado: Atlético Madrileño – Algeciras CF",
-     "Resultado: CD Extremadura 3-0 Arenas Club",
-     "Resultado: Real Murcia 3-1 Real Jaén"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-5-16-cd-extremadura-arenas-club",
-       "t": "CD Extremadura 3-0 Arenas Club"
-      },
-      {
-       "id": "2627-5-16-real-murcia-real-jaen",
-       "t": "Real Murcia 3-1 Real Jaén"
-      }
-     ],
-     "canales": [
-      {
-       "id": "2627-5-17-atletico-madrileno-algeciras-cf",
-       "t": "Atlético Madrileño – Algeciras CF · confirmado"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
