@@ -46,6 +46,29 @@ NOMBRES = {
 }
 
 
+# Equipos que hoy juegan en 1ª RFEF o más abajo (Zaragoza, Murcia, Hércules…): no tienen archivo propio, pero sí
+# cuentan como rivales, para el historial de los cruces de Copa. Se emparejan con los equipos de la guía por nombre.
+def nombres_extra(desconocidos):
+    sys.path.insert(0, os.path.dirname(__file__))
+    from actualizar import tokens
+    try:
+        guia = json.load(open(os.path.join(os.path.dirname(__file__), "..", "data", "partidos.json"), encoding="utf-8"))
+    except Exception:
+        return {}
+    nuestros = {}
+    for p in guia.get("partidos", []):
+        for i, n in ((p.get("localId"), p.get("local")), (p.get("visitanteId"), p.get("visitante"))):
+            if i and i not in NOMBRES.values(): nuestros.setdefault(i, n)
+    SOBRA = {"real", "deportivo", "club", "cultural", "union", "sociedad", "deportiva"}
+    extra = {}
+    for nom in desconocidos:
+        tc = tokens(nom)
+        if not tc or any(len(t) < 3 for t in tc): continue
+        cand = [i for i, n in nuestros.items() if tc <= tokens(n) and (tokens(n) - tc) <= SOBRA]
+        if len(cand) == 1: extra[nom] = cand[0]
+    return extra
+
+
 def temporadas():
     hoy = datetime.now(timezone.utc)
     ultima = hoy.year if hoy.month >= 7 else hoy.year - 1
@@ -118,6 +141,13 @@ def leer():
                 n += 1
             print(f"  {cod} {div}: {n} partidos")
     partidos.sort(key=lambda p: p["f"])
+    extra = nombres_extra(desconocidos)
+    if extra:
+        print("Rivales de categorías inferiores: " + ", ".join(f"{k}→{v}" for k, v in sorted(extra.items())))
+        for p in partidos:
+            if not p["li"] and p["l"] in extra: p["li"] = p["l"] = extra[p["l"]]
+            if not p["vi"] and p["v"] in extra: p["vi"] = p["v"] = extra[p["v"]]
+        for k in extra: desconocidos.pop(k, None)
     return partidos, desconocidos
 
 

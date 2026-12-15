@@ -1695,7 +1695,15 @@ async function datosH2H(m){
       alcance:`partidos de liga desde ${a.desde||2000}`,sinDuelos:"No se han enfrentado en Primera ni en Segunda desde 2000.",
       fuente:"football-data.co.uk",pie:"Liga (Primera y Segunda). Forma: últimos 5 partidos de liga, el más reciente a la derecha. Fuente: football-data.co.uk."};
     if(m.liga!==3)return a||b?{a:a||{},b:b||{},vs:null,alcance:"",sinDuelos:"Sin historial entre ambos.",fuente:"football-data.co.uk",pie:"Fuente: football-data.co.uk."}:null;
-    return null;
+    // Copa con un equipo que hoy no está en Primera ni en Segunda: el duelo sale del archivo del otro (dado la vuelta)
+    // y la forma del de 1ª RFEF, de esta temporada.
+    if(!a&&!b)return null;
+    const x=a&&a.rivales&&a.rivales[m.visitanteId],y=!x&&b&&b.rivales&&b.rivales[m.localId];
+    const vs=x||(y?{...y,g:y.p,p:y.g,gf:y.gc,gc:y.gf}:null);
+    let fa=a,fb=b;
+    if(!fa||!fb){const r=await rfefH2H(m).catch(()=>null);if(r){if(!fa&&r.a.forma&&r.a.forma.length)fa=r.a;if(!fb&&r.b.forma&&r.b.forma.length)fb=r.b}}
+    return {a:fa||{},b:fb||{},vs,alcance:`partidos de liga desde ${(a||b).desde||2000}`,sinDuelos:"No se han enfrentado en Primera ni en Segunda desde 2000.",fuente:"football-data.co.uk",
+      pie:"Enfrentamientos en liga (Primera y Segunda) desde 2000; no incluye la Copa. Forma: últimos 5 partidos de liga (en 1ª RFEF, de esta temporada), el más reciente a la derecha. Fuentes: football-data.co.uk y VAVEL."};
   }
   if(m.liga===4)return remotoH2H(m,"CL");
   if(m.liga===6){
