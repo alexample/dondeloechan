@@ -33392,9 +33392,34 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-15T14:07:44+01:00",
+  "comprobado": "2026-12-15T15:07:49+01:00",
   "cambio": "2026-12-15T14:07:44+01:00",
   "historial": [
+   {
+    "hora": "2026-12-15T15:07:49+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 19,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-cel-atm",
+       "t": "RC Celta – Atlético de Madrid"
+      },
+      {
+       "id": "2627-1-17-ala-elc",
+       "t": "Deportivo Alavés – Elche CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-15T14:07:44+01:00",
     "nuevos": 0,
@@ -33937,44 +33962,6 @@
       {
        "id": "2627-3-1-16-de-final-and-ten",
        "t": "FC Andorra – CD Tenerife"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-14T17:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 4,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: Valencia CF – RCD Espanyol",
-     "Canal confirmado: AD Ceuta FC – SD Eibar",
-     "Canal confirmado: Alcorcón – Rayo Majadahonda",
-     "Canal confirmado: Real Zaragoza – Hércules"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-17-val-esp",
-       "t": "Valencia CF – RCD Espanyol · confirmado"
-      },
-      {
-       "id": "2627-2-19-ceu-eib",
-       "t": "AD Ceuta FC – SD Eibar · confirmado"
-      },
-      {
-       "id": "2627-5-17-alcorcon-rayo-majadahonda",
-       "t": "Alcorcón – Rayo Majadahonda · confirmado"
-      },
-      {
-       "id": "2627-5-17-real-zaragoza-hercules",
-       "t": "Real Zaragoza – Hércules · confirmado"
       }
      ],
      "horas": [],
