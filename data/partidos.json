@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T21:07:50+01:00",
+ "actualizado": "2026-12-15T22:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30426,7 +30426,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-1-16-de-final-zamora-bet",
@@ -30470,7 +30475,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    0,
+    3
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-1-16-de-final-antequera-vil",
@@ -33432,9 +33442,37 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-15T21:07:50+01:00",
-  "cambio": "2026-12-15T21:07:50+01:00",
+  "comprobado": "2026-12-15T22:07:46+01:00",
+  "cambio": "2026-12-15T22:07:46+01:00",
   "historial": [
+   {
+    "hora": "2026-12-15T22:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 2,
+    "tablas": [],
+    "detalle": [
+     "Resultado: Zamora 0-3 Real Betis",
+     "Resultado: CE Europa 1-0 Málaga CF"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-3-1-16-de-final-zamora-bet",
+       "t": "Zamora 0-3 Real Betis"
+      },
+      {
+       "id": "2627-3-1-16-de-final-ce-europa-mal",
+       "t": "CE Europa 1-0 Málaga CF"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-15T21:07:50+01:00",
     "nuevos": 0,
@@ -34010,22 +34048,6 @@
    },
    {
     "hora": "2026-12-15T00:25:06+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 45,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-15T00:07:47+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
