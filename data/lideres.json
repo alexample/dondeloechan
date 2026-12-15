@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T06:11:49+00:00",
+ "actualizado": "2026-12-15T09:11:00+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -47,17 +47,17 @@
      "v": 10
     },
     {
-     "id": "166396",
-     "j": "Alejandro Grimaldo",
-     "eq": "Atlético Madrid",
+     "id": "318773",
+     "j": "Roberto Fernández",
+     "eq": "Espanyol",
      "pj": 16,
      "v": 8
     },
     {
-     "id": "318773",
-     "j": "Roberto Fernández",
-     "eq": "Espanyol",
-     "pj": 15,
+     "id": "166396",
+     "j": "Alejandro Grimaldo",
+     "eq": "Atlético Madrid",
+     "pj": 16,
      "v": 8
     },
     {
@@ -161,17 +161,17 @@
      "v": 7
     },
     {
-     "id": "307390",
-     "j": "Alberto Moleiro",
-     "eq": "Villarreal",
+     "id": "367946",
+     "j": "Javi Hernandez",
+     "eq": "Espanyol",
      "pj": 16,
      "v": 7
     },
     {
-     "id": "367946",
-     "j": "Javi Hernandez",
-     "eq": "Espanyol",
-     "pj": 15,
+     "id": "307390",
+     "j": "Alberto Moleiro",
+     "eq": "Villarreal",
+     "pj": 16,
      "v": 7
     },
     {
@@ -434,10 +434,10 @@
      "id": "307419",
      "j": "Ángel Fortuño",
      "eq": "Espanyol",
-     "pj": 8,
-     "gc": 6,
-     "par": 36,
-     "media": 0.75
+     "pj": 9,
+     "gc": 7,
+     "par": 39,
+     "media": 0.78
     },
     {
      "id": "134283",
@@ -479,10 +479,10 @@
      "id": "144720",
      "j": "Andrei Radu",
      "eq": "Celta Vigo",
-     "pj": 15,
-     "gc": 18,
-     "par": 46,
-     "media": 1.2
+     "pj": 16,
+     "gc": 19,
+     "par": 51,
+     "media": 1.19
     },
     {
      "id": "149622",
@@ -613,6 +613,13 @@
      "v": 6
     },
     {
+     "id": "194253",
+     "j": "Hugo López",
+     "eq": "RC Celta Fortuna",
+     "pj": 15,
+     "v": 6
+    },
+    {
      "id": "412188",
      "j": "Ousmane Camara",
      "eq": "Castellón",
@@ -665,13 +672,6 @@
      "id": "274984",
      "j": "Adam Jakobsen",
      "eq": "Castellón",
-     "pj": 14,
-     "v": 5
-    },
-    {
-     "id": "194253",
-     "j": "Hugo López",
-     "eq": "RC Celta Fortuna",
      "pj": 14,
      "v": 5
     },
@@ -783,6 +783,13 @@
      "v": 4
     },
     {
+     "id": "331382",
+     "j": "Moró Sidibe",
+     "eq": "FC Andorra",
+     "pj": 16,
+     "v": 4
+    },
+    {
      "id": "352285",
      "j": "Brian Cipenga",
      "eq": "Almería",
@@ -816,13 +823,6 @@
      "eq": "Eibar",
      "pj": 18,
      "v": 3
-    },
-    {
-     "id": "119310",
-     "j": "Álex Sala",
-     "eq": "Mallorca",
-     "pj": 18,
-     "v": 3
     }
    ],
    "tarjetas": [
@@ -839,6 +839,13 @@
      "eq": "FC Andorra",
      "ta": 7,
      "tr": 1
+    },
+    {
+     "id": "389455",
+     "j": "Marc Domenech",
+     "eq": "FC Andorra",
+     "ta": 9,
+     "tr": 0
     },
     {
      "id": "206473",
@@ -858,13 +865,6 @@
      "id": "347412",
      "j": "Malcom Adu Ares",
      "eq": "Eibar",
-     "ta": 8,
-     "tr": 0
-    },
-    {
-     "id": "389455",
-     "j": "Marc Domenech",
-     "eq": "FC Andorra",
      "ta": 8,
      "tr": 0
     },
@@ -939,6 +939,13 @@
      "tr": 0
     },
     {
+     "id": "345239",
+     "j": "Efe Akman",
+     "eq": "FC Andorra",
+     "ta": 7,
+     "tr": 0
+    },
+    {
      "id": "345216",
      "j": "Urri",
      "eq": "CD Sabadell",
@@ -956,13 +963,6 @@
      "id": "150806",
      "j": "Anaitz Arbilla",
      "eq": "Eibar",
-     "ta": 4,
-     "tr": 1
-    },
-    {
-     "id": "313340",
-     "j": "Mathis Lachuer",
-     "eq": "Real Valladolid",
      "ta": 4,
      "tr": 1
     }
