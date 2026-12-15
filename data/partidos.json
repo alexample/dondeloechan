@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T19:07:46+01:00",
+ "actualizado": "2026-12-15T21:07:50+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30415,7 +30415,18 @@
     "mlc2"
    ],
    "provisional": false,
-   "localAbbr": "EUR"
+   "localAbbr": "EUR",
+   "goles": [
+    {
+     "t": "g",
+     "min": "81'",
+     "seg": 4830,
+     "j": "Khalid Noureddine",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-1-16-de-final-zamora-bet",
@@ -30430,7 +30441,36 @@
     "mliga2"
    ],
    "provisional": false,
-   "localAbbr": "ZAM"
+   "localAbbr": "ZAM",
+   "goles": [
+    {
+     "t": "g",
+     "min": "33'",
+     "seg": 1948,
+     "j": "Álvaro Fidalgo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "69'",
+     "seg": 4111,
+     "j": "Aitor Ruibal",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "86'",
+     "seg": 5159,
+     "j": "Iker Losada",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-1-16-de-final-antequera-vil",
@@ -31638,7 +31678,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "VIB",
    "visitanteAbbr": "SAN",
    "etiqueta": "Grupo 2"
@@ -31655,7 +31695,7 @@
    "canales": [
     "daznll"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-19-cas-gra",
@@ -31671,7 +31711,7 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-19-clb-eld",
@@ -33392,9 +33432,42 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-15T20:07:51+01:00",
-  "cambio": "2026-12-15T19:07:46+01:00",
+  "comprobado": "2026-12-15T21:07:50+01:00",
+  "cambio": "2026-12-15T21:07:50+01:00",
   "historial": [
+   {
+    "hora": "2026-12-15T21:07:50+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: RC Deportivo – Real Madrid",
+     "Canal confirmado: CD Castellón – Granada CF",
+     "Canal confirmado: Villarreal B – UE Sant Andreu"
+    ],
+    "avisos": 19,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-dep-rma",
+       "t": "RC Deportivo – Real Madrid · confirmado"
+      },
+      {
+       "id": "2627-2-19-cas-gra",
+       "t": "CD Castellón – Granada CF · confirmado"
+      },
+      {
+       "id": "2627-5-17-villarreal-b-ue-sant-andreu",
+       "t": "Villarreal B – UE Sant Andreu · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-15T20:07:51+01:00",
     "nuevos": 0,
@@ -33962,36 +34035,6 @@
     "avisos": 45,
     "items": {
      "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-14T23:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 2,
-    "tablas": [
-     "Primera"
-    ],
-    "detalle": [
-     "Resultado: RCD Espanyol 1-1 RC Celta",
-     "Resultado: CD Eldense 1-2 FC Andorra"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-16-esp-cel",
-       "t": "RCD Espanyol 1-1 RC Celta"
-      },
-      {
-       "id": "2627-2-18-eld-and",
-       "t": "CD Eldense 1-2 FC Andorra"
-      }
-     ],
      "canales": [],
      "horas": [],
      "nuevos": []

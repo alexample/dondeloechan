@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T17:16:14+00:00",
+ "actualizado": "2026-12-15T20:12:53+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -2001,6 +2001,14 @@
      "pj": null
     },
     {
+     "id": "fm48561",
+     "j": "Unzueta",
+     "eq": "Mirandés",
+     "grupo": "Grupo 1",
+     "v": 7,
+     "pj": null
+    },
+    {
      "id": "fm46361",
      "j": "Gómez",
      "eq": "Unionistas",
@@ -2012,14 +2020,6 @@
      "id": "fm45637",
      "j": "Escudero",
      "eq": "Extremadura",
-     "grupo": "Grupo 1",
-     "v": 7,
-     "pj": null
-    },
-    {
-     "id": "fm48561",
-     "j": "Unzueta",
-     "eq": "Mirandés",
      "grupo": "Grupo 1",
      "v": 7,
      "pj": null
@@ -2073,17 +2073,17 @@
      "pj": null
     },
     {
-     "id": "fm56899",
-     "j": "Burgos",
-     "eq": "Extremadura",
+     "id": "fm45309",
+     "j": "Martín",
+     "eq": "Fabril",
      "grupo": "Grupo 1",
      "v": 6,
      "pj": null
     },
     {
-     "id": "fm45309",
-     "j": "Martín",
-     "eq": "Fabril",
+     "id": "fm56899",
+     "j": "Burgos",
+     "eq": "Extremadura",
      "grupo": "Grupo 1",
      "v": 6,
      "pj": null
@@ -2137,17 +2137,17 @@
      "pj": null
     },
     {
-     "id": "fm46717",
-     "j": "Chiqui",
-     "eq": "Lugo",
+     "id": "fm56312",
+     "j": "Vizcay",
+     "eq": "Athletic B",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null
     },
     {
-     "id": "fm47803",
-     "j": "Osama",
-     "eq": "Cacereño",
+     "id": "fm45925",
+     "j": "Pau",
+     "eq": "Unionistas",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null
@@ -2161,25 +2161,25 @@
      "pj": null
     },
     {
-     "id": "fm48676",
-     "j": "Guerrero",
-     "eq": "Fabril",
+     "id": "fm46841",
+     "j": "Delgado",
+     "eq": "C Leonesa",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null
     },
     {
-     "id": "fm45611",
-     "j": "Sofiane",
-     "eq": "Mérida",
+     "id": "fm47803",
+     "j": "Osama",
+     "eq": "Cacereño",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null
     },
     {
-     "id": "fm56312",
-     "j": "Vizcay",
-     "eq": "Athletic B",
+     "id": "fm46717",
+     "j": "Chiqui",
+     "eq": "Lugo",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null
