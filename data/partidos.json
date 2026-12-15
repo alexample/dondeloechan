@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T14:07:44+01:00",
+ "actualizado": "2026-12-15T16:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -31421,7 +31421,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ANT",
    "visitanteAbbr": "AGU",
    "etiqueta": "Grupo 2",
@@ -31440,7 +31440,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ARE",
    "visitanteAbbr": "UNI",
    "etiqueta": "Grupo 1",
@@ -31461,7 +31461,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "HUE",
    "visitanteAbbr": "RMC",
    "etiqueta": "Grupo 2"
@@ -33392,9 +33392,50 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-15T15:07:49+01:00",
-  "cambio": "2026-12-15T14:07:44+01:00",
+  "comprobado": "2026-12-15T16:07:46+01:00",
+  "cambio": "2026-12-15T16:07:46+01:00",
   "historial": [
+   {
+    "hora": "2026-12-15T16:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 7,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: SD Huesca – Real Madrid Castilla",
+     "Canal confirmado: Arenas Club – Unionistas de Salamanca",
+     "Canal confirmado: Antequera – Águilas FC"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-cel-atm",
+       "t": "RC Celta – Atlético de Madrid"
+      },
+      {
+       "id": "2627-1-17-ala-elc",
+       "t": "Deportivo Alavés – Elche CF"
+      },
+      {
+       "id": "2627-5-17-sd-huesca-real-madrid-castilla",
+       "t": "SD Huesca – Real Madrid Castilla · confirmado"
+      },
+      {
+       "id": "2627-5-17-arenas-club-unionistas-de-salamanca",
+       "t": "Arenas Club – Unionistas de Salamanca · confirmado"
+      },
+      {
+       "id": "2627-5-17-antequera-aguilas-fc",
+       "t": "Antequera – Águilas FC · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-15T15:07:49+01:00",
     "nuevos": 0,
@@ -33941,27 +33982,6 @@
       {
        "id": "2627-5-17-ud-ourense-deportivo-fabril",
        "t": "UD Ourense – Deportivo Fabril · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-14T18:07:48+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 1,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 32,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-3-1-16-de-final-and-ten",
-       "t": "FC Andorra – CD Tenerife"
       }
      ],
      "horas": [],
