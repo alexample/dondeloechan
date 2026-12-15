@@ -12,13 +12,20 @@ def nota(*a):
     t = " ".join(str(x) for x in a).replace("\n", " ")
     for i in range(0, min(len(t), 14000), 3500): print("::notice::" + t[i:i+3500])
 plano = lambda t: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", "", t)))
-g("https://marcadores.rfef.es/pnfg/?accion=1")
-s, u, t = g("https://marcadores.rfef.es/pnfg/?accion=1"); nota("PORTADA", s, u, len(t), "obtener" in t, t.count("NFG_"))
+import time
+for i in range(5):
+    s, u, t = g("https://marcadores.rfef.es/pnfg/?accion=1"); nota("INTENTO", i, s, u, len(t))
+    if len(t) > 5000: break
+    time.sleep(2)
+nota("PORTADA", s, u, len(t), "obtener" in t, t.count("NFG_"))
 for fn in ["function obtener", "function enjuego", "Primera Federaci", "codacta", "NPcd/NFG"]:
     for m in list(re.finditer(re.escape(fn), t))[:3]:
         nota("CTX", fn, "::", re.sub(r"\s+", " ", t[max(0, m.start()-200):m.start()+500]))
 for extra in sys.argv[1:]:
-    s, u, t = g(extra)
+    for i in range(4):
+        s, u, t = g(extra)
+        if len(t) > 3000: break
+        time.sleep(2)
     nota("URL", extra, s, len(t))
     nota("SELS", " | ".join(re.findall(r'<select[^>]*name="([^"]+)"', t)))
     for sel in re.findall(r"<select[^>]*>([\s\S]*?)</select>", t)[:6]:
