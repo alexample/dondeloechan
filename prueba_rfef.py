@@ -13,7 +13,7 @@ def nota(*a):
     for i in range(0, min(len(t), 14000), 3500): print("::notice::" + t[i:i+3500])
 plano = lambda t: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", "", t)))
 g("https://marcadores.rfef.es/pnfg/?accion=1")
-s, u, t = g("https://marcadores.rfef.es/pnfg/?accion=1")
+s, u, t = g("https://marcadores.rfef.es/pnfg/?accion=1"); nota("PORTADA", s, u, len(t), "obtener" in t, t.count("NFG_"))
 for fn in ["function obtener", "function enjuego", "Primera Federaci", "codacta", "NPcd/NFG"]:
     for m in list(re.finditer(re.escape(fn), t))[:3]:
         nota("CTX", fn, "::", re.sub(r"\s+", " ", t[max(0, m.start()-200):m.start()+500]))
