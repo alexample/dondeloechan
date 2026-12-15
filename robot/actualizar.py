@@ -505,6 +505,85 @@ def leer_espn_goles(hoy):
     return salida
 
 
+# ---- Futbolme (1ª RFEF): goleadores con minuto de cada partido. Desde dic. 2026 FotMob pide autenticación.
+# Se lee poco (solo las jornadas con partidos sin goleadores), identificándose como robot de la guía.
+FM_UA = "Mozilla/5.0 (compatible; DondeLoEchan/1.0; +https://alexample.github.io/dondeloechan/)"
+FUTBOLME = {"Grupo 1": "primera-federacion-grupo-1/3055", "Grupo 2": "primera-federacion-grupo-2/3056"}
+
+
+def get_futbolme(ruta):
+    time.sleep(4)
+    try:
+        req = urllib.request.Request("https://futbolme.com/resultados-directo/torneo/" + ruta, headers={"User-Agent": FM_UA, "Accept-Language": "es-ES,es;q=0.9"})
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return r.read().decode("utf-8", "replace")
+    except Exception as e:  # noqa: BLE001
+        log(f"⚠ Futbolme {ruta}: {e}")
+        return None
+
+
+def _texto(h):
+    return html.unescape(re.sub(r"<[^>]+>", "", h or "")).strip()
+
+
+def leer_futbolme_jornada(txt):
+    """[(local, visitante, [gl, gv], eventos)] de una página de jornada de Futbolme (solo partidos con resultado)."""
+    out = []
+    txt = re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", "", txt or "")
+    bloques = txt.split("equipoPartido equipoPartidoLocal")[1:]
+    for b in bloques:
+        nom = re.findall(r'd-none d-sm-block"[^>]*>([^<]+)<', b[:3000])
+        res = re.search(r'resultadoPartido">\s*<span>\s*(\d+)\s*</span>\s*-\s*<span>\s*(\d+)\s*</span>', b[:3000])
+        if len(nom) < 2 or not res:
+            continue
+        gl, gv = int(res.group(1)), int(res.group(2))
+        evs = []
+        og = re.search(r'observacionesGoles">([\s\S]*?)<div class="clear"', b)
+        if og:
+            cols = re.findall(r'<p class="w100 text-(right|left)[^"]*">([\s\S]*?)</p>', og.group(1))
+            for lado_txt, cont in cols:
+                lado = "L" if lado_txt == "right" else "V"
+                for trozo in re.split(r"<br\s*/?>", cont):
+                    t = _texto(trozo)
+                    mm = re.search(r"(\d+)(?:\+(\d+))?\s*´", t)
+                    if not mm:
+                        continue
+                    a = re.search(r"<a[^>]*>([^<]+)</a>", trozo)
+                    nombre = html.unescape(a.group(1)).strip() if a else re.sub(r"[\d´+\-,()]|pen\.|p\.p\.", "", t).strip()
+                    mi, ex = int(mm.group(1)), int(mm.group(2) or 0)
+                    evs.append({"t": "g", "min": f"{mi}{'+' + str(ex) if ex else ''}'", "seg": mi * 60 + ex * 6, "j": nombre, "lado": lado,
+                                "pen": "pen." in t, "pp": "p.p." in t})
+        evs.sort(key=lambda x: x["seg"])
+        out.append((_texto(nom[0]), _texto(nom[1]), [gl, gv], evs))
+    return out
+
+
+def leer_futbolme_rfef(hoy, partidos):
+    """Partidos de 1ª RFEF ya terminados con goles pero sin goleadores → se leen sus jornadas en Futbolme."""
+    dias = int(os.environ.get("GOLES_DIAS") or (10 if hoy.astimezone(MAD).hour == 4 else 3))
+    tope = 40 if os.environ.get("GOLES_DIAS") else 6
+    desde, hasta = hoy - dt.timedelta(days=dias), hoy - dt.timedelta(hours=2, minutes=30)
+    falta = {}
+    for m in partidos:
+        if m.get("liga") != 5 or m.get("goles") or not m.get("marcador") or sum(m["marcador"]) == 0:
+            continue
+        g, j = m.get("etiqueta"), str(m.get("jornada") or "")
+        try:
+            ini = dt.datetime.fromisoformat(m["inicio"])
+        except Exception:  # noqa: BLE001
+            continue
+        if g in FUTBOLME and j.isdigit() and desde <= ini <= hasta:
+            falta[(g, j)] = max(falta.get((g, j), ini), ini)
+    salida = []
+    for (g, j), _ in sorted(falta.items(), key=lambda x: x[1], reverse=True)[:tope]:
+        txt = get_futbolme(f"{FUTBOLME[g]}/jornada/{j}")
+        for l, v, sc, evs in leer_futbolme_jornada(txt):
+            salida.append((5, l, v, sc, evs))
+    if falta:
+        log(f"Futbolme: {min(len(falta), tope)} jornadas de 1ª RFEF leídas, {len(salida)} partidos")
+    return salida
+
+
 def leer_fotmob_rfef(hoy):
     """1ª RFEF terminados en FotMob (últimos días): [(5, local, visitante, marcador, eventos)] con goleadores."""
     dias = int(os.environ.get("GOLES_DIAS") or (10 if hoy.astimezone(MAD).hour == 4 else 3))
@@ -950,7 +1029,7 @@ def main():
 
     # ---- 5. Goleadores de los partidos terminados (ESPN): se guardan para que sigan en la ficha
     con_goles, sin_pareja = 0, []
-    for liga, local, visitante, sc, evs in leer_espn_goles(hoy) + leer_fotmob_rfef(hoy):
+    for liga, local, visitante, sc, evs in leer_espn_goles(hoy) + leer_futbolme_rfef(hoy, partidos):
         li, vi = eq.buscar(local, liga, crear=False), eq.buscar(visitante, liga, crear=False)
         m = por_clave.get((liga, li, vi)) if li and vi else None
         if not m:

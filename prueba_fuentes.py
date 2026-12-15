@@ -1,18 +1,20 @@
-import urllib.request, time, re
-UA = {"User-Agent": "Mozilla/5.0 (compatible; DondeLoEchan/1.0; +https://alexample.github.io/dondeloechan/)"}
-def g(u):
-    time.sleep(4)
-    r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30)
-    return r.read().decode("utf-8", "replace")
-def nota(*a):
-    t = " ".join(str(x) for x in a).replace("\n", " ")
-    for i in range(0, min(len(t), 7600), 3800): print("::notice::" + t[i:i+3800])
-B = "https://futbolme.com/resultados-directo/torneo/primera-federacion-grupo-1/3055/"
-t = g(B + "jornada/16")
-t = re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>|<svg[\s\S]*?</svg>", "", t)
-i = t.find("Gallar")
-nota("JORNADA", re.sub(r"\s+", " ", t[max(0, i-2600):i+900]))
-t = g(B + "goleadores")
-t = re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>|<svg[\s\S]*?</svg>", "", t)
-i = t.find("<table")
-nota("GOLEADORES", re.sub(r"\s+", " ", t[i:i+2500]))
+import os, sys, json, datetime as dt
+sys.path.insert(0, "robot")
+import actualizar as A
+d = json.load(open("data/partidos.json"))
+P = d["partidos"]; eq = A.Equipos(P)
+pc = {(m["liga"], m["localId"], m["visitanteId"]): m for m in P}
+os.environ["GOLES_DIAS"] = "90"
+A.leer_futbolme_rfef.__defaults__ = None
+hoy = dt.datetime.now(dt.timezone.utc)
+fil = A.leer_futbolme_rfef(hoy, P)
+ok = cuadra = 0; sin = []
+for liga, l, v, sc, evs in fil:
+    li, vi = eq.buscar(l, 5, crear=False), eq.buscar(v, 5, crear=False)
+    m = pc.get((5, li, vi)) if li and vi else None
+    if not m: sin.append(f"{l} – {v}"); continue
+    ok += 1
+    if m.get("marcador") == sc and len([e for e in evs if e["lado"]=="L"]) == sc[0] and len([e for e in evs if e["lado"]=="V"]) == sc[1]: cuadra += 1
+print(f"::notice::Futbolme: {len(fil)} partidos leídos, {ok} emparejados, {cuadra} con goleadores que cuadran con el marcador")
+print("::notice::Sin pareja: " + "; ".join(sorted(set(sin)))[:3500])
+print("::notice::Ejemplo: " + json.dumps(fil[:2], ensure_ascii=False)[:1500])
