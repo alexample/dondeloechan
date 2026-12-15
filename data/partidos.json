@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T09:07:42+01:00",
+ "actualizado": "2026-12-15T11:05:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -1123,7 +1123,7 @@
      "t": "g",
      "min": "39'",
      "seg": 2315,
-     "j": "Aden Mccarthy",
+     "j": "Aden McCarthy",
      "lado": "L",
      "pen": false,
      "pp": false
@@ -1643,7 +1643,7 @@
      "t": "g",
      "min": "49'",
      "seg": 2906,
-     "j": "Anastasios Douvikas",
+     "j": "Tasos Douvikas",
      "lado": "L",
      "pen": false,
      "pp": false
@@ -2997,7 +2997,7 @@
      "t": "g",
      "min": "42'",
      "seg": 2501,
-     "j": "Frederic Soelle Soelle",
+     "j": "Frédéric Soèllé Soèllé",
      "lado": "V",
      "pen": false,
      "pp": false
@@ -8099,7 +8099,7 @@
      "t": "g",
      "min": "72'",
      "seg": 4306,
-     "j": "Victor Sánchez",
+     "j": "Víctor Sánchez",
      "lado": "V",
      "pen": false,
      "pp": false
@@ -8611,7 +8611,7 @@
      "t": "g",
      "min": "90'+1'",
      "seg": 5400,
-     "j": "Owen Mira Chukwuemeka",
+     "j": "Owen Emeka",
      "lado": "V",
      "pen": false,
      "pp": false
@@ -24209,7 +24209,8 @@
     0,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": []
   },
   {
    "id": "2627-1-15-rac-dep",
@@ -24409,7 +24410,45 @@
     1,
     3
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "25'",
+     "seg": 1500,
+     "j": "Lete",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "53'",
+     "seg": 3180,
+     "j": "Marotías",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "62'",
+     "seg": 3720,
+     "j": "Adrián",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "84'",
+     "seg": 5040,
+     "j": "Peciña",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-cd-teruel-juventud-torremolinos",
@@ -24432,7 +24471,18 @@
     1,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "55'",
+     "seg": 3300,
+     "j": "Gallardo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-15-vil-rso",
@@ -24552,7 +24602,36 @@
     3,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "3'",
+     "seg": 180,
+     "j": "Hugo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "61'",
+     "seg": 3660,
+     "j": "Delgado",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "72'",
+     "seg": 4320,
+     "j": "Rober",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-ue-sant-andreu-algeciras-cf",
@@ -24575,7 +24654,54 @@
     4,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "15'",
+     "seg": 900,
+     "j": "Agudín",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "35'",
+     "seg": 2100,
+     "j": "Pau",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "57'",
+     "seg": 3420,
+     "j": "Alexis",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "77'",
+     "seg": 4620,
+     "j": "Bermejo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90+2'",
+     "seg": 5412,
+     "j": "Garrido",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-15-bar-cel",
@@ -24717,7 +24843,36 @@
     3,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "39'",
+     "seg": 2340,
+     "j": "Ribeiro",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45+4'",
+     "seg": 2724,
+     "j": "Ribeiro",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90+1'",
+     "seg": 5406,
+     "j": "Benito",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-arenas-club-cd-lugo",
@@ -24740,7 +24895,27 @@
     1,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "17'",
+     "seg": 1020,
+     "j": "Chiqui",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "56'",
+     "seg": 3360,
+     "j": "Pedroarena",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-real-madrid-castilla-real-jaen",
@@ -24765,7 +24940,8 @@
     0,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": []
   },
   {
    "id": "2627-5-15-ud-ourense-cd-coria",
@@ -24788,7 +24964,27 @@
     1,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "11'",
+     "seg": 660,
+     "j": "Samu",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "49'",
+     "seg": 2940,
+     "j": "Baldrich",
+     "lado": "V",
+     "pen": false,
+     "pp": true
+    }
+   ]
   },
   {
    "id": "2627-1-15-osa-elc",
@@ -24909,7 +25105,36 @@
     1,
     2
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "31'",
+     "seg": 1860,
+     "j": "Flavio",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "40'",
+     "seg": 2400,
+     "j": "Teto",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "64'",
+     "seg": 3840,
+     "j": "Isra",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-deportivo-fabril-real-aviles-industrial",
@@ -24932,7 +25157,36 @@
     1,
     2
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "38'",
+     "seg": 2280,
+     "j": "Kevin",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45+1'",
+     "seg": 2706,
+     "j": "Cayarga",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "86'",
+     "seg": 5160,
+     "j": "Santamaría",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-ponferradina-ud-logrones",
@@ -24957,7 +25211,27 @@
     1,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "15'",
+     "seg": 900,
+     "j": "Arturo",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "83'",
+     "seg": 4980,
+     "j": "Marí",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-15-ath-rma",
@@ -25070,7 +25344,27 @@
     0,
     2
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "74'",
+     "seg": 4440,
+     "j": "Galarza",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "88'",
+     "seg": 5280,
+     "j": "Irisarri",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-sd-huesca-real-murcia",
@@ -25109,7 +25403,45 @@
     3,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "15'",
+     "seg": 900,
+     "j": "Douglas",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "22'",
+     "seg": 1320,
+     "j": "Juárez",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "87'",
+     "seg": 5220,
+     "j": "Jorge",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90+3'",
+     "seg": 5418,
+     "j": "Gómez",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-15-get-val",
@@ -25259,7 +25591,27 @@
     2,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "36'",
+     "seg": 2160,
+     "j": "Astals",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "83'",
+     "seg": 4980,
+     "j": "Yoldi",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-pontevedra-unionistas-de-salamanca",
@@ -25284,7 +25636,18 @@
     1,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "76'",
+     "seg": 4560,
+     "j": "Mba",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-15-atm-bet",
@@ -25469,7 +25832,36 @@
     2,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "18'",
+     "seg": 1080,
+     "j": "Yoshimura",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "30'",
+     "seg": 1800,
+     "j": "Domènech",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "62'",
+     "seg": 3720,
+     "j": "Cubo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-15-merida-zamora",
@@ -25494,7 +25886,18 @@
     0,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "39'",
+     "seg": 2340,
+     "j": "Diego",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-17-bur-cad",
@@ -25604,7 +26007,27 @@
     1,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "54'",
+     "seg": 3240,
+     "j": "Unzueta",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "62'",
+     "seg": 3720,
+     "j": "Zarfino",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-17-cor-lpa",
@@ -25698,7 +26121,18 @@
     1,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "8'",
+     "seg": 480,
+     "j": "Diego",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-15-sev-mal",
@@ -27904,7 +28338,27 @@
     2,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "27'",
+     "seg": 1620,
+     "j": "Ismael",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "51'",
+     "seg": 3060,
+     "j": "Ismael",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-18-alm-alb",
@@ -28026,7 +28480,63 @@
     0,
     6
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "27'",
+     "seg": 1620,
+     "j": "Davo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "29'",
+     "seg": 1740,
+     "j": "Davo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "63'",
+     "seg": 3780,
+     "j": "Davo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "66'",
+     "seg": 3960,
+     "j": "Omar",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "75'",
+     "seg": 4500,
+     "j": "Berlanga",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90+1'",
+     "seg": 5406,
+     "j": "Rober",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-cartagena-atletico-madrileno",
@@ -28051,7 +28561,18 @@
     1,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "61'",
+     "seg": 3660,
+     "j": "Ribeiro",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-16-lev-ala",
@@ -28244,7 +28765,18 @@
     0,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "14'",
+     "seg": 840,
+     "j": "Padillo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-16-vil-ray",
@@ -28375,7 +28907,45 @@
     2,
     2
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "16'",
+     "seg": 960,
+     "j": "Juanma",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "48'",
+     "seg": 2880,
+     "j": "Redón",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "83'",
+     "seg": 4980,
+     "j": "Juanma",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90+7'",
+     "seg": 5442,
+     "j": "Gallardo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-cd-lugo-cultural-leonesa",
@@ -28400,7 +28970,27 @@
     1,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "16'",
+     "seg": 960,
+     "j": "Gallar",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "47'",
+     "seg": 2820,
+     "j": "Iago",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-mirandes-deportivo-fabril",
@@ -28423,7 +29013,18 @@
     0,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "53'",
+     "seg": 3180,
+     "j": "Martín",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-zamora-barakaldo-cf",
@@ -28600,7 +29201,45 @@
     3,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "7'",
+     "seg": 420,
+     "j": "Serpeta",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "41'",
+     "seg": 2460,
+     "j": "Castedo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45+3'",
+     "seg": 2718,
+     "j": "Albert",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "71'",
+     "seg": 4260,
+     "j": "Yasser",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-cd-coria-ud-logrones",
@@ -28623,7 +29262,27 @@
     1,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "14'",
+     "seg": 840,
+     "j": "Morcillo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "62'",
+     "seg": 3720,
+     "j": "Asenjo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-gimnastic-de-tarragona-antequera",
@@ -28646,7 +29305,27 @@
     0,
     2
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "58'",
+     "seg": 3480,
+     "j": "Diz",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "75'",
+     "seg": 4500,
+     "j": "Luismi",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-real-union-pontevedra",
@@ -28676,7 +29355,27 @@
     2,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "86'",
+     "seg": 5160,
+     "j": "Merquelanz",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "89'",
+     "seg": 5340,
+     "j": "Fontán",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-unionistas-de-salamanca-ponferradina",
@@ -28701,7 +29400,8 @@
     0,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": []
   },
   {
    "id": "2627-1-16-bet-rac",
@@ -28848,7 +29548,27 @@
     0,
     2
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "18'",
+     "seg": 1080,
+     "j": "Pau",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "81'",
+     "seg": 4860,
+     "j": "Saidu",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-bilbao-athletic-ud-ourense",
@@ -28871,7 +29591,27 @@
     2,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "6'",
+     "seg": 360,
+     "j": "Vizcay",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "52'",
+     "seg": 3120,
+     "j": "Korkut",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-racing-ferrol-cp-cacereno",
@@ -28896,7 +29636,27 @@
     1,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "39'",
+     "seg": 2340,
+     "j": "Migue",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "54'",
+     "seg": 3240,
+     "j": "Sergio",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-16-atm-val",
@@ -29026,7 +29786,36 @@
     3,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "53'",
+     "seg": 3180,
+     "j": "Burgos",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "79'",
+     "seg": 4740,
+     "j": "Escudero",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "83'",
+     "seg": 4980,
+     "j": "Burgos",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-16-real-murcia-real-jaen",
@@ -29051,7 +29840,45 @@
     3,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "45+2'",
+     "seg": 2712,
+     "j": "Jorge",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "70'",
+     "seg": 4200,
+     "j": "Jorge",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "77'",
+     "seg": 4620,
+     "j": "Meca",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "87'",
+     "seg": 5220,
+     "j": "Keita",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-16-dep-ath",
@@ -29140,7 +29967,18 @@
     0,
     1
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "45+1'",
+     "seg": 2706,
+     "j": "Nacho",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-16-rso-get",
@@ -29321,7 +30159,27 @@
     2,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "7'",
+     "seg": 420,
+     "j": "Ortiz",
+     "lado": "L",
+     "pen": false,
+     "pp": true
+    },
+    {
+     "t": "g",
+     "min": "34'",
+     "seg": 2040,
+     "j": "Obeng",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-16-rma-osa",
@@ -32534,9 +33392,34 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-15T10:07:50+01:00",
-  "cambio": "2026-12-15T09:07:42+01:00",
+  "comprobado": "2026-12-15T11:05:46+01:00",
+  "cambio": "2026-12-15T11:05:46+01:00",
   "historial": [
+   {
+    "hora": "2026-12-15T11:05:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 28,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-cel-atm",
+       "t": "RC Celta – Atlético de Madrid"
+      },
+      {
+       "id": "2627-1-17-ala-elc",
+       "t": "Deportivo Alavés – Elche CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-15T10:07:50+01:00",
     "nuevos": 0,
@@ -33055,22 +33938,6 @@
        "t": "Ponferradina – Bilbao Athletic · confirmado"
       }
      ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-14T12:07:48+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 32,
-    "items": {
-     "resultados": [],
-     "canales": [],
      "horas": [],
      "nuevos": []
     }
