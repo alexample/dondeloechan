@@ -238,8 +238,11 @@ ESPEC.equipo=(id,liga)=>{
   hijos.push(hoja("cal","Calen­dario","calendario",()=>panelCalendario(id)));
   if(fila)hijos.push(hoja("tabla","Tabla","tabla",()=>panelTablaEq(id),{sub:fila.pos+"º"}));
   hijos.push(hoja("forma","Forma","forma",()=>panelForma(id)));
-  hijos.push(grupo("plant","Plantilla","personas",["plantilla",id,liga]));
-  hijos.push(hoja("golEq","Golea­dores","balon",()=>panelGolEq(id,liga)));
+  // 1ª RFEF: no hay fuente de plantillas (ESPN no la cubre), así que no se ofrecen burbujas vacías
+  if(ligaPrincipal(id)!==5){
+    hijos.push(grupo("plant","Plantilla","personas",["plantilla",id,liga]));
+    hijos.push(hoja("golEq","Golea­dores","balon",()=>panelGolEq(id,liga)));
+  }
   const f=FAV.has(id);
   hijos.push({k:"seguir",et:f?"Siguiendo":"Seguir",ic:f?IC.estrellaLlena:IC.estrella,clase:" accion"+(f?" on":""),aria:f?"Dejar de seguir a "+nombre:"Seguir a "+nombre+": destacado y avisos",
     accion:()=>{alternarFav(id,nombre);sonido("accion");pintar(false)}});
