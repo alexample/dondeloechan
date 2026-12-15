@@ -1,8 +1,0 @@
-name: Prueba fuentes (temporal)
-on: workflow_dispatch
-jobs:
-  p:
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@v5
-      - run: python3 prueba_fuentes.py || true
