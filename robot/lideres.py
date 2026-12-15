@@ -63,7 +63,8 @@ def main():
     forzar = "--forzar" in sys.argv
     try:
         viejo = json.load(open(RUTA))
-        if not forzar and time.time() - datetime.fromisoformat(viejo["actualizado"]).timestamp() < 3 * 3600 - 300:
+        falta_liga = "5" not in (viejo.get("ligas") or {})
+        if not forzar and not falta_liga and time.time() - datetime.fromisoformat(viejo["actualizado"]).timestamp() < 3 * 3600 - 300:
             print("Líderes: recientes, no se leen."); return
     except Exception:
         viejo = {}
