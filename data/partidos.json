@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T17:07:48+01:00",
+ "actualizado": "2026-12-15T18:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30442,9 +30442,9 @@
    "visitante": "Villarreal CF",
    "visitanteId": "vil",
    "canales": [
-    "mcopa"
+    "mlc"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ANT"
   },
   {
@@ -30523,9 +30523,9 @@
    "visitante": "Real Sociedad",
    "visitanteId": "rso",
    "canales": [
-    "mcopa"
+    "mlc"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "REU"
   },
   {
@@ -31519,7 +31519,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "EUR",
    "visitanteAbbr": "NAS",
    "etiqueta": "Grupo 2",
@@ -33392,9 +33392,46 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-15T17:07:48+01:00",
-  "cambio": "2026-12-15T17:07:48+01:00",
+  "comprobado": "2026-12-15T18:07:43+01:00",
+  "cambio": "2026-12-15T18:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-15T18:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 5,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: CE Europa – Gimnàstic de Tarragona",
+     "Canal confirmado: Antequera – Villarreal CF",
+     "Canal confirmado: Reus FC Reddis – Real Sociedad"
+    ],
+    "avisos": 28,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-ala-elc",
+       "t": "Deportivo Alavés – Elche CF"
+      },
+      {
+       "id": "2627-5-17-ce-europa-gimnastic-de-tarragona",
+       "t": "CE Europa – Gimnàstic de Tarragona · confirmado"
+      },
+      {
+       "id": "2627-3-1-16-de-final-antequera-vil",
+       "t": "Antequera – Villarreal CF · confirmado"
+      },
+      {
+       "id": "2627-3-1-16-de-final-reus-fc-reddis-rso",
+       "t": "Reus FC Reddis – Real Sociedad · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-15T17:07:48+01:00",
     "nuevos": 0,
@@ -33947,22 +33984,6 @@
        "t": "CD Lugo – Barakaldo CF · confirmado"
       }
      ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-14T20:07:44+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
      "horas": [],
      "nuevos": []
     }
