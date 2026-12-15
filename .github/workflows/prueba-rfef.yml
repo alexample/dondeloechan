@@ -1,0 +1,26 @@
+name: Prueba RFEF (temporal)
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: |
+          python3 - <<'PY' > s.txt 2>&1
+          import urllib.request,re,html
+          UA={"User-Agent":"Mozilla/5.0 (compatible; DondeLoEchan/1.0; +https://alexample.github.io/dondeloechan/)"}
+          def g(u):
+              try:
+                  r=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30);b=r.read()
+                  return r.status,r.geturl(),b.decode('utf-8','replace') if b[:200].decode('latin1').lower().find('iso-8859')<0 else b.decode('latin1')
+              except Exception as e: return str(e)[:80],u,''
+          s,u,t=g("https://marcadores.rfef.es/pnfg/?accion=1")
+          print("A",s,u,len(t))
+          links=sorted(set(re.findall(r'href=["\']([^"\']+)',t)))
+          print("LINKS",len(links)," | ".join(links[:60]))
+          print("TXT",re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',t))[:1500])
+          sel=re.findall(r'<option[^>]*value="([^"]*)"[^>]*>([^<]*)',t)
+          print("OPT"," | ".join(f"{a}={b.strip()}" for a,b in sel[:80]))
+          print("FORMS"," | ".join(re.findall(r'<form[^>]*>',t)[:5]))
+          print("SCRIPTS"," | ".join(re.findall(r'(?:url|src|action)\s*[:=]\s*["\']([^"\']+)',t)[:30]))
+          PY
+          fold -w 3500 s.txt | head -40 | while IFS= read -r l; do echo "::notice::$l"; done
