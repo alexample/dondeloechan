@@ -13,10 +13,13 @@ def nota(*a):
     for i in range(0, min(len(t), 14000), 3500): print("::notice::" + t[i:i+3500])
 plano = lambda t: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", "", t)))
 import time
-for i in range(5):
+for i in range(8):
+    if i: op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
     s, u, t = g("https://marcadores.rfef.es/pnfg/?accion=1"); nota("INTENTO", i, s, u, len(t))
     if len(t) > 5000: break
-    time.sleep(2)
+    s, u, t = g("https://marcadores.rfef.es/pnfg/?accion=1"); nota("INTENTO-b", i, s, u, len(t))
+    if len(t) > 5000: break
+    time.sleep(6)
 nota("PORTADA", s, u, len(t), "obtener" in t, t.count("NFG_"))
 for fn in ["function obtener", "function enjuego", "Primera Federaci", "codacta", "NPcd/NFG"]:
     for m in list(re.finditer(re.escape(fn), t))[:3]:
