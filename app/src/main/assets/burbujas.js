@@ -196,9 +196,9 @@ ESPEC.comp=(liga)=>{
   const t=CLAS&&CLAS[liga];
   if(t&&t.grupos)for(const g of Object.keys(t.grupos))hijos.push(hoja("t:"+g,"Tabla",'tabla',()=>panelTablaComp(liga,g),{sub:g.replace("Grupo ","G"),aria:"Clasificación del "+g}));
   else if(t&&t.filas&&t.filas.length)hijos.push(hoja("tabla","Tabla","tabla",()=>panelTablaComp(liga),{aria:"Clasificación"}));
-  if([1,2,3,4,6].includes(liga)){
+  if([1,2,3,4,5,6].includes(liga)){
     hijos.push(hoja("gol","Golea­dores","balon",()=>panelLideres(liga,"goles")));
-    hijos.push(hoja("asi","Asis­tencias","asist",()=>panelLideres(liga,"asistencias")));
+    if(liga!==5)hijos.push(hoja("asi","Asis­tencias","asist",()=>panelLideres(liga,"asistencias")));
   }
   if(liga===1||liga===2){
     hijos.push(hoja("tar","Tarjetas","tarjeta",()=>panelLideres(liga,"tarjetas")));
@@ -242,7 +242,7 @@ ESPEC.equipo=(id,liga)=>{
   if(ligaPrincipal(id)!==5){
     hijos.push(grupo("plant","Plantilla","personas",["plantilla",id,liga]));
     hijos.push(hoja("golEq","Golea­dores","balon",()=>panelGolEq(id,liga)));
-  }
+  }else hijos.push(hoja("golEq","Golea­dores","balon",()=>panelGolRfef(id)));
   const f=FAV.has(id);
   hijos.push({k:"seguir",et:f?"Siguiendo":"Seguir",ic:f?IC.estrellaLlena:IC.estrella,clase:" accion"+(f?" on":""),aria:f?"Dejar de seguir a "+nombre:"Seguir a "+nombre+": destacado y avisos",
     accion:()=>{alternarFav(id,nombre);sonido("accion");pintar(false)}});
@@ -375,16 +375,33 @@ async function panelGolEq(id,liga){
   const fila=(p,v)=>`<li><button type="button" class="fila" data-ir='${esc(JSON.stringify(["jugador",p.id,nomEq(id),liga]))}'><span class="n">${esc(p.n||"")}</span><span class="t">${esc(p.j)}<small>${p.pj!=null?p.pj+" partidos":""}</small></span><span class="v">${v}</span></button></li>`;
   return `<h3>Goles</h3>${G.length?lista(G.slice(0,8).map(p=>fila(p,p.g))):'<p class="nota">Nadie ha marcado todavía.</p>'}${A.length?`<h3>Asistencias</h3>${lista(A.slice(0,5).map(p=>fila(p,p.a)))}`:""}<p class="nota">Todas las competiciones de la temporada. Fuente: ESPN.</p>`;
 }
+// 1ª RFEF: goleadores del equipo contados con los goles guardados de sus partidos de liga (Futbolme)
+function panelGolRfef(id){
+  const P=partidosEq(id).filter(m=>m.liga===5&&tieneMarcador(m)&&!vivoM(m));
+  const c=new Map();let conDatos=0,sinDatos=0,pp=0;
+  for(const m of P){
+    const tot=m.marcador[0]+m.marcador[1];
+    if(tot&&!(m.goles||[]).length){sinDatos++;continue}
+    conDatos++;
+    const lado=m.localId===id?"L":"V";
+    for(const g of (m.goles||[]))if(g.t==="g"&&g.lado===lado){if(g.pp){pp++;continue}c.set(g.j,(c.get(g.j)||0)+1)}
+  }
+  const L=[...c.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"es"));
+  if(!L.length)return '<p class="nota">Aún no hay goles con nombre en los partidos de 1ª RFEF de este equipo.</p>';
+  return `${lista(L.slice(0,12).map(([j,n],i)=>`<li><span class="n">${i+1}</span><span class="t">${esc(j)}</span><span class="v">${n}</span></li>`))}
+    <p class="nota">1ª RFEF, temporada actual (${conDatos} partidos${sinDatos?`; faltan los goleadores de ${sinDatos}`:""}${pp?`; ${pp} en propia puerta a favor`:""}). Fuente: Futbolme.</p>`;
+}
 async function panelLideres(liga,tipo){
   const d=await lideres();const L=d&&d.ligas&&d.ligas[liga]&&d.ligas[liga][tipo];
   if(!L||!L.length)return '<p class="nota">Aún no hay datos (se actualizan cada 3 horas).</p>';
-  const fila=(p,i,v,s)=>{const eq=idPorNombre(p.eq);return `<li><button type="button" class="fila" data-ir='${esc(JSON.stringify(["jugador",p.id,p.eq,liga]))}'><span class="n">${i+1}</span><span class="t">${esc(p.j)}<small>${esc(p.eq)}${s?" · "+s:""}</small></span><span class="v">${v}</span></button></li>`};
+  const fila=(p,i,v,s)=>{const cont=`<span class="n">${i+1}</span><span class="t">${esc(p.j)}<small>${esc(p.eq)}${p.grupo?" · "+esc(p.grupo):""}${s?" · "+s:""}</small></span><span class="v">${v}</span>`;
+    return String(p.id).startsWith("fm")?`<li>${cont}</li>`:`<li><button type="button" class="fila" data-ir='${esc(JSON.stringify(["jugador",p.id,p.eq,liga]))}'>${cont}</button></li>`};
   let filas;
   if(tipo==="tarjetas")filas=L.map((p,i)=>fila(p,i,`${p.ta}<small> 🟨</small>${p.tr?` ${p.tr}<small> 🟥</small>`:""}`,""));
   else if(tipo==="porteros")filas=L.map((p,i)=>fila(p,i,String(p.media).replace(".",","),`${p.gc} goles en ${p.pj} partidos · ${p.par} paradas`));
   else filas=L.map((p,i)=>fila(p,i,p.v,p.pj!=null?p.pj+" partidos":""));
   const exp={goles:"Máximos goleadores",asistencias:"Máximos asistentes",tarjetas:"Más amonestados (las rojas cuentan triple)",porteros:"Menos goles encajados por partido (mínimo 3 partidos)"}[tipo];
-  return `<p class="nota">${exp}. Fuente: ESPN${d.actualizado?" · "+esc(ago(d.actualizado)):""}.</p>${lista(filas)}`;
+  return `<p class="nota">${exp}. Fuente: ${liga===5?"Futbolme":"ESPN"}${d.actualizado?" · "+esc(ago(d.actualizado)):""}.</p>${lista(filas)}`;
 }
 function panelJugador(p,eq,que){
   const dato=(v,t)=>`<div class="bur-dato"><b>${v==null?"—":esc(String(v))}</b><small>${t}</small></div>`;
