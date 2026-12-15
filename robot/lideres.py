@@ -38,6 +38,34 @@ def n(v):
     try: return int(round(float(v)))
     except Exception: return 0
 
+def goleadores_futbolme():
+    """1ª RFEF: tabla de goleadores de los dos grupos en Futbolme (ESPN no cubre la categoría)."""
+    import html as H
+    filas = []
+    for grupo, ruta in (("Grupo 1", "primera-federacion-grupo-1/3055"), ("Grupo 2", "primera-federacion-grupo-2/3056")):
+        time.sleep(4)
+        try:
+            r = urllib.request.urlopen(urllib.request.Request("https://futbolme.com/resultados-directo/torneo/" + ruta + "/goleadores",
+                                                             headers={"User-Agent": UA}), timeout=30)
+            t = r.read().decode("utf-8", "replace")
+        except Exception as e:
+            print("  ✗ Futbolme", grupo, e); continue
+        for tr in re.findall(r"<tr[^>]*>([\s\S]*?)</tr>", t):
+            if "jugador.php" not in tr:
+                continue
+            tds = [H.unescape(re.sub(r"<[^>]+>", " ", x)).strip() for x in re.findall(r"<td[^>]*>([\s\S]*?)</td>", tr)]
+            tds = [re.sub(r"\s+", " ", x) for x in tds]
+            a = re.search(r"jugador\.php\?id=(\d+)[^>]*>([^<]+)<", tr)
+            nums = [x for x in tds if x.isdigit()]
+            if not a or not nums:
+                continue
+            eqs = [x for x in tds if x and not x.isdigit() and x != H.unescape(a.group(2)).strip()]
+            filas.append({"id": "fm" + a.group(1), "j": H.unescape(a.group(2)).strip(), "eq": (eqs[0] if eqs else "").split("  ")[0].strip(),
+                          "grupo": grupo, "v": int(nums[-1]), "pj": None})
+    filas.sort(key=lambda x: -x["v"])
+    return filas[:30]
+
+
 def main():
     forzar = "--forzar" in sys.argv
     try:
@@ -81,6 +109,12 @@ def main():
             L = viejo["ligas"][str(liga)]          # si ESPN falla, se queda lo anterior
         out["ligas"][str(liga)] = L
         print(f"Líderes {lg}: {len(L['goles'])} goleadores, {len(L['asistencias'])} asistentes, {len(L['tarjetas'])} tarjetas, {len(L['porteros'])} porteros")
+    g5 = goleadores_futbolme()
+    if g5:
+        out["ligas"]["5"] = {"goles": g5, "asistencias": [], "tarjetas": [], "porteros": [], "fuente": "Futbolme"}
+        print(f"Líderes 1ª RFEF (Futbolme): {len(g5)} goleadores")
+    elif (viejo.get("ligas") or {}).get("5"):
+        out["ligas"]["5"] = viejo["ligas"]["5"]
     with open(RUTA, "w") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
 
