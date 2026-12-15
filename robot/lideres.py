@@ -9,11 +9,12 @@ from datetime import datetime, timezone
 RUTA = os.path.join(os.path.dirname(__file__), "..", "data", "lideres.json")
 LIGAS = {1: "esp.1", 2: "esp.2", 3: "esp.copa_del_rey", 4: "uefa.champions", 6: "uefa.europa.conf"}
 POS = {"G": "POR", "GK": "POR"}
+UA = "Mozilla/5.0 (compatible; DondeLoEchan/1.0; +https://alexample.github.io/dondeloechan/)"
 
 def get(url):
     for i in range(3):
         try:
-            r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; DondeLoEchan/1.0; +https://alexample.github.io/dondeloechan/)"}), timeout=30)
+            r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30)
             return json.loads(r.read())
         except Exception as e:
             err = e; time.sleep(2)
