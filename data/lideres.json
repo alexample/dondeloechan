@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T09:11:00+00:00",
+ "actualizado": "2026-12-15T10:24:18+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -1941,6 +1941,254 @@
    ],
    "tarjetas": [],
    "porteros": []
+  },
+  "5": {
+   "goles": [
+    {
+     "id": "fm50050",
+     "j": "Albert",
+     "eq": "Villarreal B",
+     "grupo": "Grupo 2",
+     "v": 11,
+     "pj": null
+    },
+    {
+     "id": "fm46083",
+     "j": "Anai",
+     "eq": "Logroñés",
+     "grupo": "Grupo 1",
+     "v": 10,
+     "pj": null
+    },
+    {
+     "id": "fm46810",
+     "j": "Santamaría",
+     "eq": "Avilés Ind",
+     "grupo": "Grupo 1",
+     "v": 9,
+     "pj": null
+    },
+    {
+     "id": "fm48345",
+     "j": "Siverio",
+     "eq": "Jaén",
+     "grupo": "Grupo 2",
+     "v": 9,
+     "pj": null
+    },
+    {
+     "id": "fm47239",
+     "j": "Galarza",
+     "eq": "R Unión",
+     "grupo": "Grupo 1",
+     "v": 8,
+     "pj": null
+    },
+    {
+     "id": "fm45694",
+     "j": "Destiny",
+     "eq": "Antequera",
+     "grupo": "Grupo 2",
+     "v": 8,
+     "pj": null
+    },
+    {
+     "id": "fm47960",
+     "j": "Ribeiro",
+     "eq": "Cartagena",
+     "grupo": "Grupo 2",
+     "v": 8,
+     "pj": null
+    },
+    {
+     "id": "fm46361",
+     "j": "Gómez",
+     "eq": "Unionistas",
+     "grupo": "Grupo 1",
+     "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm45637",
+     "j": "Escudero",
+     "eq": "Extremadura",
+     "grupo": "Grupo 1",
+     "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm48561",
+     "j": "Unzueta",
+     "eq": "Mirandés",
+     "grupo": "Grupo 1",
+     "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm46421",
+     "j": "Domènech",
+     "eq": "At Madrileño",
+     "grupo": "Grupo 2",
+     "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm45594",
+     "j": "Aparicio",
+     "eq": "Alcorcón",
+     "grupo": "Grupo 2",
+     "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm57615",
+     "j": "Keita",
+     "eq": "Jaén",
+     "grupo": "Grupo 2",
+     "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm46189",
+     "j": "Berlanga",
+     "eq": "Alcorcón",
+     "grupo": "Grupo 2",
+     "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm45309",
+     "j": "Martín",
+     "eq": "Fabril",
+     "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm45916",
+     "j": "Gallar",
+     "eq": "Lugo",
+     "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm48373",
+     "j": "Rubi",
+     "eq": "Arenas",
+     "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm56899",
+     "j": "Burgos",
+     "eq": "Extremadura",
+     "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm51836",
+     "j": "Marcos",
+     "eq": "Cartagena",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm50356",
+     "j": "Fofana",
+     "eq": "Villarreal B",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm46161",
+     "j": "Jardí",
+     "eq": "Zaragoza",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm61652",
+     "j": "Bermejo",
+     "eq": "Sant Andreu",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm48072",
+     "j": "Alexis",
+     "eq": "Sant Andreu",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm45554",
+     "j": "Flakus",
+     "eq": "Murcia",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm47803",
+     "j": "Osama",
+     "eq": "Cacereño",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
+     "id": "fm61101",
+     "j": "Hallsson",
+     "eq": "Mérida",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
+     "id": "fm48676",
+     "j": "Guerrero",
+     "eq": "Fabril",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
+     "id": "fm46841",
+     "j": "Delgado",
+     "eq": "C Leonesa",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
+     "id": "fm45611",
+     "j": "Sofiane",
+     "eq": "Mérida",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
+     "id": "fm56312",
+     "j": "Vizcay",
+     "eq": "Athletic B",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    }
+   ],
+   "asistencias": [],
+   "tarjetas": [],
+   "porteros": [],
+   "fuente": "Futbolme"
   }
  }
 }
