@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T18:07:43+01:00",
+ "actualizado": "2026-12-15T19:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -31540,7 +31540,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "MER",
    "visitanteAbbr": "EXT",
    "etiqueta": "Grupo 1"
@@ -31558,7 +31558,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "PON",
    "visitanteAbbr": "MIR",
    "etiqueta": "Grupo 1",
@@ -31577,7 +31577,7 @@
     "mliga",
     "mliga3"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-1-17-get-lev",
@@ -31591,7 +31591,7 @@
    "canales": [
     "daznll"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-19-and-cad",
@@ -31606,7 +31606,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-19-spo-leg",
@@ -31621,7 +31621,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-17-villarreal-b-ue-sant-andreu",
@@ -33392,9 +33392,57 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-15T18:07:43+01:00",
-  "cambio": "2026-12-15T18:07:43+01:00",
+  "comprobado": "2026-12-15T19:07:46+01:00",
+  "cambio": "2026-12-15T19:07:46+01:00",
   "historial": [
+   {
+    "hora": "2026-12-15T19:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 7,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Getafe CF – Levante UD",
+     "Canal confirmado: Deportivo Alavés – Elche CF",
+     "Canal confirmado: Real Sporting – CD Leganés",
+     "Canal confirmado: FC Andorra – Cádiz CF",
+     "Canal confirmado: Pontevedra – Mirandés",
+     "Canal confirmado: Mérida – CD Extremadura"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-ala-elc",
+       "t": "Deportivo Alavés – Elche CF"
+      },
+      {
+       "id": "2627-1-17-get-lev",
+       "t": "Getafe CF – Levante UD · confirmado"
+      },
+      {
+       "id": "2627-2-19-spo-leg",
+       "t": "Real Sporting – CD Leganés · confirmado"
+      },
+      {
+       "id": "2627-2-19-and-cad",
+       "t": "FC Andorra – Cádiz CF · confirmado"
+      },
+      {
+       "id": "2627-5-17-pontevedra-mirandes",
+       "t": "Pontevedra – Mirandés · confirmado"
+      },
+      {
+       "id": "2627-5-17-merida-cd-extremadura",
+       "t": "Mérida – CD Extremadura · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-15T18:07:43+01:00",
     "nuevos": 0,
@@ -33948,42 +33996,6 @@
     "items": {
      "resultados": [],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-14T21:07:55+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda"
-    ],
-    "detalle": [
-     "Canal confirmado: FC Barcelona – Real Sociedad",
-     "Canal confirmado: UD Almería – Real Valladolid",
-     "Canal confirmado: CD Lugo – Barakaldo CF"
-    ],
-    "avisos": 23,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-17-bar-rso",
-       "t": "FC Barcelona – Real Sociedad · confirmado"
-      },
-      {
-       "id": "2627-2-19-alm-vll",
-       "t": "UD Almería – Real Valladolid · confirmado"
-      },
-      {
-       "id": "2627-5-17-cd-lugo-barakaldo-cf",
-       "t": "CD Lugo – Barakaldo CF · confirmado"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
