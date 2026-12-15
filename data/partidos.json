@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T23:07:45+01:00",
+ "actualizado": "2026-12-15T09:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -29725,7 +29725,9 @@
    "visitante": "Valencia CF",
    "visitanteId": "val",
    "canales": [
-    "mliga2"
+    "mliga2",
+    "tdp",
+    "rtveplay"
    ],
    "provisional": false,
    "localAbbr": "SAN"
@@ -30206,7 +30208,8 @@
    "visitante": "RCD Espanyol",
    "visitanteId": "esp",
    "canales": [
-    "mliga"
+    "mliga",
+    "mliga3"
    ],
    "provisional": false
   },
@@ -30274,7 +30277,8 @@
    "visitante": "Villarreal CF",
    "visitanteId": "vil",
    "canales": [
-    "mliga"
+    "mliga",
+    "mliga2"
    ],
    "provisional": false
   },
@@ -30402,7 +30406,8 @@
    "visitante": "Real Sociedad",
    "visitanteId": "rso",
    "canales": [
-    "mliga"
+    "mliga",
+    "mliga3"
    ],
    "provisional": false
   },
@@ -30614,6 +30619,7 @@
    "visitanteId": "atm",
    "canales": [
     "mliga",
+    "mliga3",
     "mplus7",
     "orange1"
    ],
@@ -30710,7 +30716,8 @@
    "visitante": "Elche CF",
    "visitanteId": "elc",
    "canales": [
-    "mliga"
+    "mliga",
+    "mliga3"
    ],
    "provisional": true
   },
@@ -32527,9 +32534,50 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-15T08:07:48+01:00",
-  "cambio": "2026-12-14T23:07:45+01:00",
+  "comprobado": "2026-12-15T09:07:42+01:00",
+  "cambio": "2026-12-15T09:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-15T09:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 6,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 10,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-val-esp",
+       "t": "Valencia CF – RCD Espanyol"
+      },
+      {
+       "id": "2627-1-17-osa-vil",
+       "t": "CA Osasuna – Villarreal CF"
+      },
+      {
+       "id": "2627-1-17-bar-rso",
+       "t": "FC Barcelona – Real Sociedad"
+      },
+      {
+       "id": "2627-1-17-cel-atm",
+       "t": "RC Celta – Atlético de Madrid"
+      },
+      {
+       "id": "2627-1-17-ala-elc",
+       "t": "Deportivo Alavés – Elche CF"
+      },
+      {
+       "id": "2627-3-1-16-de-final-ue-sant-andreu-val",
+       "t": "UE Sant Andreu – Valencia CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-15T08:07:48+01:00",
     "nuevos": 0,
@@ -33011,22 +33059,6 @@
     "tablas": [],
     "detalle": [],
     "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-14T10:07:48+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 23,
     "items": {
      "resultados": [],
      "canales": [],
