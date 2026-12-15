@@ -6,13 +6,15 @@ jobs:
     steps:
       - run: |
           python3 - <<'PY' > s.txt 2>&1
-          import urllib.request,re,html
+          import urllib.request,re,html,http.cookiejar
+          op=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
           UA={"User-Agent":"Mozilla/5.0 (compatible; DondeLoEchan/1.0; +https://alexample.github.io/dondeloechan/)"}
           def g(u):
               try:
-                  r=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30);b=r.read()
+                  r=op.open(urllib.request.Request(u,headers=UA),timeout=30);b=r.read()
                   return r.status,r.geturl(),b.decode('utf-8','replace') if b[:200].decode('latin1').lower().find('iso-8859')<0 else b.decode('latin1')
               except Exception as e: return str(e)[:80],u,''
+          g("https://marcadores.rfef.es/pnfg/?accion=1")
           s,u,t=g("https://marcadores.rfef.es/pnfg/?accion=1")
           print("A",s,u,len(t))
           links=sorted(set(re.findall(r'href=["\']([^"\']+)',t)))
