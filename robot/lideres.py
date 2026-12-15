@@ -50,18 +50,10 @@ def goleadores_futbolme():
             t = r.read().decode("utf-8", "replace")
         except Exception as e:
             print("  ✗ Futbolme", grupo, e); continue
-        for tr in re.findall(r"<tr[^>]*>([\s\S]*?)</tr>", t):
-            if "jugador.php" not in tr:
-                continue
-            tds = [H.unescape(re.sub(r"<[^>]+>", " ", x)).strip() for x in re.findall(r"<td[^>]*>([\s\S]*?)</td>", tr)]
-            tds = [re.sub(r"\s+", " ", x) for x in tds]
-            a = re.search(r"jugador\.php\?id=(\d+)[^>]*>([^<]+)<", tr)
-            nums = [x for x in tds if x.isdigit()]
-            if not a or not nums:
-                continue
-            eqs = [x for x in tds if x and not x.isdigit() and x != H.unescape(a.group(2)).strip()]
-            filas.append({"id": "fm" + a.group(1), "j": H.unescape(a.group(2)).strip(), "eq": (eqs[0] if eqs else "").split("  ")[0].strip(),
-                          "grupo": grupo, "v": int(nums[-1]), "pj": None})
+        i = t.find('id="goleadores"')
+        tabla = t[i:t.find("</table>", i)] if i >= 0 else ""
+        for jid, jn, en, gl in re.findall(r'/jugador/[^/"]+/(\d+)"[^>]*>\s*([^<]+?)\s*</a>[\s\S]*?/equipo/[^"]+"[^>]*>\s*([^<]+?)\s*</a>[\s\S]*?<td[^>]*>\s*(\d+)\s*</td>', tabla):
+            filas.append({"id": "fm" + jid, "j": H.unescape(jn), "eq": H.unescape(en), "grupo": grupo, "v": int(gl), "pj": None})
     filas.sort(key=lambda x: -x["v"])
     return filas[:30]
 
