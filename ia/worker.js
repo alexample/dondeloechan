@@ -310,6 +310,14 @@ async function fichaExtra(request, env, ctx, origen) {
     capacidad: ven.capacity || null, tiempo }, origen, x.estado === "in" ? 30 : 300);
 }
 
+const normA = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+// Nombres de las webs de origen → nuestro id (robot/alias.json), para emparejar los equipos de VAVEL
+async function aliasRobot(ctx) {
+  try {
+    const d = await guardadoX("alias-robot", 86400, ctx, async () => (await fetch("https://raw.githubusercontent.com/Alexample/dondeloechan/main/robot/alias.json")).json());
+    return d || {};
+  } catch (e) { return {}; }
+}
 async function partidoVivo(request, env, ctx) {
   const u = new URL(request.url), liga = +u.searchParams.get("liga"), fecha = u.searchParams.get("fecha") || "";
   const local = (u.searchParams.get("local") || "").slice(0, 60), visitante = (u.searchParams.get("visitante") || "").slice(0, 60);
@@ -317,7 +325,15 @@ async function partidoVivo(request, env, ctx) {
   if (!/^\d{8}$/.test(fecha) || !local || !visitante) return resp({ encontrado: false, error: "Parámetros no válidos." });
   let lista = [];
   if (liga === 5) {
-    lista = (await rfefFotmob(ctx, fecha)).map(x => ({ ...x, homeTeam: { name: x.local }, awayTeam: { name: x.visitante } }));
+    try { lista = (await rfefFotmob(ctx, fecha)).map(x => ({ ...x, homeTeam: { name: x.local }, awayTeam: { name: x.visitante } })); } catch (e) { lista = []; }
+    const fm = lista.find(x => parecido(local, x.homeTeam) && parecido(visitante, x.awayTeam));
+    if (fm) return resp({ encontrado: true, fuente: "FotMob", estado: fm.estado, gl: fm.gl, gv: fm.gv, reloj: fm.reloj || "", parte: fm.parte || 0, detalle: fm.detalle || "", eventos: fm.eventos || [] });
+    // FotMob ya no responde (pide autenticación desde dic. 2026): marcador de VAVEL, sin goleadores
+    const [vv, alias] = await Promise.all([rfefVavel(ctx), aliasRobot(ctx)]);
+    const igual = (nuestro, suyo) => alias[normA(suyo)] === normA(nuestro).replace(/ /g, "-") || parecido(nuestro, { name: suyo });
+    const v = vv.find(x => igual(local, x.local) && igual(visitante, x.visitante));
+    if (!v) return resp({ encontrado: false });
+    return resp({ encontrado: true, fuente: "VAVEL", estado: v.estado, gl: v.gl, gv: v.gv, reloj: "", parte: 0, detalle: v.detalle || "", eventos: [] });
   } else if (ESPN_DE_LIGA[liga]) {
     lista = await espnPartidos([ESPN_DE_LIGA[liga]], [fecha], ctx);
   }
@@ -478,11 +494,8 @@ async function rfefFotmob(ctx, fecha) {
   return out;
 }
 
-async function rfefVivo(env, ctx, origen) {
-  try {
-    const p = await rfefFotmob(ctx);
-    return new Response(JSON.stringify({ fuente: "FotMob", partidos: p }), { status: 200, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...cors(origen) } });
-  } catch (e) { /* si FotMob falla, VAVEL */ }
+// 1ª RFEF desde VAVEL (calendario y resultados de los dos grupos): marcador y estado, sin minuto ni goleadores.
+async function rfefVavel(ctx) {
   const cache = caches.default, out = [];
   await Promise.all(["primera-federacion-grupo-1/calendario", "primera-federacion-grupo-2/calendario",
                      "primera-federacion-grupo-1/resultados", "primera-federacion-grupo-2/resultados"].map(async ruta => {
@@ -507,6 +520,14 @@ async function rfefVivo(env, ctx, origen) {
       out.push({ grupo: g.slice(-1), local: DESHTML(h[1]), visitante: DESHTML(a[1]), gl: +sc[1], gv: +sc[2], estado, detalle: det });
     }
   }));
+  return out;
+}
+async function rfefVivo(env, ctx, origen) {
+  try {
+    const p = await rfefFotmob(ctx);
+    return new Response(JSON.stringify({ fuente: "FotMob", partidos: p }), { status: 200, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...cors(origen) } });
+  } catch (e) { /* si FotMob falla, VAVEL */ }
+  const out = await rfefVavel(ctx);
   return new Response(JSON.stringify({ fuente: "VAVEL", partidos: out }), { status: 200, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...cors(origen) } });
 }
 
