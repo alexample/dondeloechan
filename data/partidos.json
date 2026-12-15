@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T11:05:46+01:00",
+ "actualizado": "2026-12-15T12:07:44+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -31332,7 +31332,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "TER",
    "visitanteAbbr": "CAR",
    "etiqueta": "Grupo 2",
@@ -31353,7 +31353,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "RFE",
    "visitanteAbbr": "ZAM",
    "etiqueta": "Grupo 1"
@@ -33392,9 +33392,45 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-15T11:19:29+01:00",
-  "cambio": "2026-12-15T11:05:46+01:00",
+  "comprobado": "2026-12-15T12:07:44+01:00",
+  "cambio": "2026-12-15T12:07:44+01:00",
   "historial": [
+   {
+    "hora": "2026-12-15T12:07:44+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 6,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Racing Ferrol – Zamora",
+     "Canal confirmado: CD Teruel – Cartagena"
+    ],
+    "avisos": 28,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-cel-atm",
+       "t": "RC Celta – Atlético de Madrid"
+      },
+      {
+       "id": "2627-1-17-ala-elc",
+       "t": "Deportivo Alavés – Elche CF"
+      },
+      {
+       "id": "2627-5-17-racing-ferrol-zamora",
+       "t": "Racing Ferrol – Zamora · confirmado"
+      },
+      {
+       "id": "2627-5-17-cd-teruel-cartagena",
+       "t": "CD Teruel – Cartagena · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-15T11:19:29+01:00",
     "nuevos": 0,
@@ -33912,34 +33948,6 @@
     "items": {
      "resultados": [],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-14T14:07:57+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: Sevilla FC – Real Racing Club",
-     "Canal confirmado: CE Sabadell – UD Las Palmas"
-    ],
-    "avisos": 10,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-17-sev-rac",
-       "t": "Sevilla FC – Real Racing Club · confirmado"
-      },
-      {
-       "id": "2627-2-19-sab-lpa",
-       "t": "CE Sabadell – UD Las Palmas · confirmado"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
