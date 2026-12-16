@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T19:07:45+01:00",
+ "actualizado": "2026-12-16T21:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30640,7 +30640,54 @@
    "canales": [
     "mliga4"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "5'",
+     "seg": 261,
+     "j": "Varo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "21'",
+     "seg": 1257,
+     "j": "Martín Conde",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "32'",
+     "seg": 1875,
+     "j": "Ilias Kostis",
+     "lado": "V",
+     "pen": false,
+     "pp": true
+    },
+    {
+     "t": "g",
+     "min": "49'",
+     "seg": 2922,
+     "j": "Varo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "57'",
+     "seg": 3401,
+     "j": "Ilias Kostis",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-1-16-de-final-gir-ala",
@@ -30654,7 +30701,36 @@
    "canales": [
     "mlc2"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "6'",
+     "seg": 350,
+     "j": "Miguel Rodríguez",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45'+2'",
+     "seg": 2700,
+     "j": "Carles Aleñá",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "54'",
+     "seg": 3210,
+     "j": "Carles Aleñá",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-1-16-de-final-reus-fc-reddis-rso",
@@ -30669,7 +30745,36 @@
     "mlc"
    ],
    "provisional": false,
-   "localAbbr": "REU"
+   "localAbbr": "REU",
+   "goles": [
+    {
+     "t": "g",
+     "min": "31'",
+     "seg": 1824,
+     "j": "Pol Fernández",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "50'",
+     "seg": 2973,
+     "j": "Orri Óskarsson",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "65'",
+     "seg": 3874,
+     "j": "Jon Aramburu",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-1-16-de-final-arosa-sc-atm",
@@ -31829,7 +31934,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-1-17-ath-bet",
@@ -31843,7 +31948,7 @@
    "canales": [
     "daznll"
    ],
-   "provisional": true
+   "provisional": false
   }
  ],
  "clasificacion": {
@@ -33535,9 +33640,37 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-16T20:07:45+01:00",
-  "cambio": "2026-12-16T19:07:45+01:00",
+  "comprobado": "2026-12-16T21:07:42+01:00",
+  "cambio": "2026-12-16T21:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-16T21:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Athletic Club – Real Betis",
+     "Canal confirmado: Celta Fortuna – CD Eldense"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-17-ath-bet",
+       "t": "Athletic Club – Real Betis · confirmado"
+      },
+      {
+       "id": "2627-2-19-clb-eld",
+       "t": "Celta Fortuna – CD Eldense · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-16T20:07:45+01:00",
     "nuevos": 0,
@@ -33920,34 +34053,6 @@
     "avisos": 6,
     "items": {
      "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-15T22:07:46+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 2,
-    "tablas": [],
-    "detalle": [
-     "Resultado: Zamora 0-3 Real Betis",
-     "Resultado: CE Europa 1-0 Málaga CF"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-3-1-16-de-final-zamora-bet",
-       "t": "Zamora 0-3 Real Betis"
-      },
-      {
-       "id": "2627-3-1-16-de-final-ce-europa-mal",
-       "t": "CE Europa 1-0 Málaga CF"
-      }
-     ],
      "canales": [],
      "horas": [],
      "nuevos": []
