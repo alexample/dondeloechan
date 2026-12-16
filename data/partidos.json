@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T22:42:27+01:00",
+ "actualizado": "2026-12-16T23:07:50+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30804,7 +30804,54 @@
     "mliga"
    ],
    "provisional": false,
-   "localAbbr": "ARO"
+   "localAbbr": "ARO",
+   "goles": [
+    {
+     "t": "g",
+     "min": "11'",
+     "seg": 644,
+     "j": "Cristian Romero",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "56'",
+     "seg": 3355,
+     "j": "Arnau Ortiz",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "60'",
+     "seg": 3578,
+     "j": "Arnau Ortiz",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "74'",
+     "seg": 4416,
+     "j": "Arnau Ortiz",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "80'",
+     "seg": 4773,
+     "j": "Arnau Ortiz",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-1-16-de-final-mirandes-dep",
@@ -30819,7 +30866,36 @@
     "mliga3"
    ],
    "provisional": false,
-   "localAbbr": "MIR"
+   "localAbbr": "MIR",
+   "goles": [
+    {
+     "t": "g",
+     "min": "67'",
+     "seg": 4008,
+     "j": "Raúl Martínez Moreno",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "73'",
+     "seg": 4348,
+     "j": "Adama Traoré",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+1'",
+     "seg": 5400,
+     "j": "Bil Nsongo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-1-16-de-final-rayo-majadahonda-osa",
@@ -30834,7 +30910,36 @@
     "mlc3"
    ],
    "provisional": false,
-   "localAbbr": "MAJ"
+   "localAbbr": "MAJ",
+   "goles": [
+    {
+     "t": "g",
+     "min": "52'",
+     "seg": 3104,
+     "j": "Jorge Herrando",
+     "lado": "L",
+     "pen": false,
+     "pp": true
+    },
+    {
+     "t": "g",
+     "min": "58'",
+     "seg": 3440,
+     "j": "Rubén Quintanilla",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "67'",
+     "seg": 4008,
+     "j": "Raúl García",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-1-16-de-final-ue-sant-andreu-val",
@@ -30851,7 +30956,36 @@
     "rtveplay"
    ],
    "provisional": false,
-   "localAbbr": "SAN"
+   "localAbbr": "SAN",
+   "goles": [
+    {
+     "t": "g",
+     "min": "31'",
+     "seg": 1860,
+     "j": "Alexis García",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "58'",
+     "seg": 3478,
+     "j": "Hugo Duro",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'+1'",
+     "seg": 5400,
+     "j": "Hugo Duro",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-3-1-16-de-final-and-ten",
@@ -33655,9 +33789,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-16T22:42:27+01:00",
-  "cambio": "2026-12-16T22:42:27+01:00",
+  "comprobado": "2026-12-16T23:07:50+01:00",
+  "cambio": "2026-12-16T23:07:50+01:00",
   "historial": [
+   {
+    "hora": "2026-12-16T23:07:50+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 19,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-16T22:42:27+01:00",
     "nuevos": 0,
@@ -34053,22 +34203,6 @@
    },
    {
     "hora": "2026-12-16T02:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-16T01:07:48+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
