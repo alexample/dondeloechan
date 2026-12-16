@@ -33525,9 +33525,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-16T17:07:43+01:00",
+  "comprobado": "2026-12-16T18:07:44+01:00",
   "cambio": "2026-12-16T01:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-16T18:07:44+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 28,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-16T17:07:43+01:00",
     "nuevos": 0,
@@ -33928,54 +33944,6 @@
     "items": {
      "resultados": [],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-15T19:07:46+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 7,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: Getafe CF – Levante UD",
-     "Canal confirmado: Deportivo Alavés – Elche CF",
-     "Canal confirmado: Real Sporting – CD Leganés",
-     "Canal confirmado: FC Andorra – Cádiz CF",
-     "Canal confirmado: Pontevedra – Mirandés",
-     "Canal confirmado: Mérida – CD Extremadura"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-17-ala-elc",
-       "t": "Deportivo Alavés – Elche CF"
-      },
-      {
-       "id": "2627-1-17-get-lev",
-       "t": "Getafe CF – Levante UD · confirmado"
-      },
-      {
-       "id": "2627-2-19-spo-leg",
-       "t": "Real Sporting – CD Leganés · confirmado"
-      },
-      {
-       "id": "2627-2-19-and-cad",
-       "t": "FC Andorra – Cádiz CF · confirmado"
-      },
-      {
-       "id": "2627-5-17-pontevedra-mirandes",
-       "t": "Pontevedra – Mirandés · confirmado"
-      },
-      {
-       "id": "2627-5-17-merida-cd-extremadura",
-       "t": "Mérida – CD Extremadura · confirmado"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
