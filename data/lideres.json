@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T06:09:36+00:00",
+ "actualizado": "2026-12-16T09:10:05+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -1084,6 +1084,20 @@
      "id": "322993",
      "j": "Robbie Ure",
      "eq": "Sevilla",
+     "pj": 3,
+     "v": 4
+    },
+    {
+     "id": "359149",
+     "j": "Pau Sans",
+     "eq": "Real Zaragoza",
+     "pj": 3,
+     "v": 4
+    },
+    {
+     "id": "353692",
+     "j": "Khalid Noureddine",
+     "eq": "CE Europa",
      "pj": 2,
      "v": 4
     },
@@ -1095,23 +1109,23 @@
      "v": 4
     },
     {
-     "id": "359149",
-     "j": "Pau Sans",
-     "eq": "Real Zaragoza",
-     "pj": 2,
-     "v": 4
+     "id": "70224",
+     "j": "Rodrigo Riquelme",
+     "eq": "Real Betis",
+     "pj": 3,
+     "v": 3
+    },
+    {
+     "id": "395605",
+     "j": "Ibán",
+     "eq": "FC Cartagena",
+     "pj": 3,
+     "v": 3
     },
     {
      "id": "313024",
      "j": "Alexandre Alemão",
      "eq": "Rayo Vallecano",
-     "pj": 2,
-     "v": 3
-    },
-    {
-     "id": "70224",
-     "j": "Rodrigo Riquelme",
-     "eq": "Real Betis",
      "pj": 2,
      "v": 3
     },
@@ -1130,37 +1144,58 @@
      "v": 3
     },
     {
-     "id": "353692",
-     "j": "Khalid Noureddine",
-     "eq": "CE Europa",
-     "pj": 1,
-     "v": 3
-    },
-    {
-     "id": "257211",
-     "j": "Adam Buksa",
-     "eq": "Mallorca",
-     "pj": 2,
+     "id": "401044",
+     "j": "Yussif Saidu",
+     "eq": "Real Zaragoza",
+     "pj": 3,
      "v": 2
     },
     {
      "id": "321191",
      "j": "Marcelo dos Santos",
      "eq": "FC Cartagena",
-     "pj": 2,
+     "pj": 3,
      "v": 2
     },
     {
      "id": "3110513",
      "j": "Juani",
      "eq": "Málaga",
-     "pj": 2,
+     "pj": 3,
+     "v": 2
+    },
+    {
+     "id": "356228",
+     "j": "Manu Bueno",
+     "eq": "Sevilla",
+     "pj": 3,
      "v": 2
     },
     {
      "id": "347359",
      "j": "Peque",
      "eq": "Sevilla",
+     "pj": 3,
+     "v": 2
+    },
+    {
+     "id": "264150",
+     "j": "Adrià Gené",
+     "eq": "Antequera CF",
+     "pj": 3,
+     "v": 2
+    },
+    {
+     "id": "388602",
+     "j": "Chupete",
+     "eq": "Málaga",
+     "pj": 3,
+     "v": 2
+    },
+    {
+     "id": "257211",
+     "j": "Adam Buksa",
+     "eq": "Mallorca",
      "pj": 2,
      "v": 2
     },
@@ -1179,44 +1214,9 @@
      "v": 2
     },
     {
-     "id": "401044",
-     "j": "Yussif Saidu",
-     "eq": "Real Zaragoza",
-     "pj": 2,
-     "v": 2
-    },
-    {
-     "id": "395605",
-     "j": "Ibán",
-     "eq": "FC Cartagena",
-     "pj": 2,
-     "v": 2
-    },
-    {
      "id": "384414",
      "j": "Jonathan Asp Jensen",
      "eq": "Deportivo",
-     "pj": 2,
-     "v": 2
-    },
-    {
-     "id": "280806",
-     "j": "Harvey Elliott",
-     "eq": "Valencia",
-     "pj": 2,
-     "v": 2
-    },
-    {
-     "id": "124413",
-     "j": "Ricardo Vaz",
-     "eq": "Reus FC Reddis",
-     "pj": 2,
-     "v": 2
-    },
-    {
-     "id": "323935",
-     "j": "Grant-Leon Ranos",
-     "eq": "Tenerife",
      "pj": 2,
      "v": 2
     }
@@ -1226,6 +1226,13 @@
      "id": "331737",
      "j": "Marcos Cuenca",
      "eq": "Real Zaragoza",
+     "pj": 3,
+     "v": 3
+    },
+    {
+     "id": "254270",
+     "j": "Chidera Ejuke",
+     "eq": "Sevilla",
      "pj": 2,
      "v": 3
     },
@@ -1237,16 +1244,51 @@
      "v": 3
     },
     {
-     "id": "254270",
-     "j": "Chidera Ejuke",
-     "eq": "Sevilla",
+     "id": "176399",
+     "j": "João Cancelo",
+     "eq": "Barcelona",
      "pj": 1,
      "v": 3
+    },
+    {
+     "id": "347359",
+     "j": "Peque",
+     "eq": "Sevilla",
+     "pj": 3,
+     "v": 2
+    },
+    {
+     "id": "300279",
+     "j": "Cristian Fernández",
+     "eq": "Antequera CF",
+     "pj": 3,
+     "v": 2
+    },
+    {
+     "id": "3109216",
+     "j": "Joan Mascaró Amer",
+     "eq": "CE Europa",
+     "pj": 3,
+     "v": 2
+    },
+    {
+     "id": "268601",
+     "j": "Aitor Ruibal",
+     "eq": "Real Betis",
+     "pj": 2,
+     "v": 2
     },
     {
      "id": "377792",
      "j": "Mikel Jauregizar",
      "eq": "Athletic Club",
+     "pj": 2,
+     "v": 2
+    },
+    {
+     "id": "3101324",
+     "j": "Nizar El Jmili",
+     "eq": "Villarreal",
      "pj": 2,
      "v": 2
     },
@@ -1279,13 +1321,6 @@
      "v": 2
     },
     {
-     "id": "300279",
-     "j": "Cristian Fernández",
-     "eq": "Antequera CF",
-     "pj": 2,
-     "v": 2
-    },
-    {
      "id": "260256",
      "j": "Ander Guevara",
      "eq": "Alavés",
@@ -1304,20 +1339,6 @@
      "j": "Eneko Delgado",
      "eq": "Sestao",
      "pj": 2,
-     "v": 2
-    },
-    {
-     "id": "268601",
-     "j": "Aitor Ruibal",
-     "eq": "Real Betis",
-     "pj": 1,
-     "v": 2
-    },
-    {
-     "id": "3101324",
-     "j": "Nizar El Jmili",
-     "eq": "Villarreal",
-     "pj": 1,
      "v": 2
     },
     {
@@ -1340,27 +1361,6 @@
      "eq": "Athletic Club",
      "pj": 1,
      "v": 2
-    },
-    {
-     "id": "276067",
-     "j": "Giorgi Tsitaishvili",
-     "eq": "Rayo Vallecano",
-     "pj": 2,
-     "v": 1
-    },
-    {
-     "id": "264217",
-     "j": "Óscar Valentín",
-     "eq": "Rayo Vallecano",
-     "pj": 2,
-     "v": 1
-    },
-    {
-     "id": "389448",
-     "j": "Matia Barzic",
-     "eq": "Elche",
-     "pj": 2,
-     "v": 1
     }
    ],
    "tarjetas": [],
@@ -2001,14 +2001,6 @@
      "pj": null
     },
     {
-     "id": "fm48561",
-     "j": "Unzueta",
-     "eq": "Mirandés",
-     "grupo": "Grupo 1",
-     "v": 7,
-     "pj": null
-    },
-    {
      "id": "fm46361",
      "j": "Gómez",
      "eq": "Unionistas",
@@ -2020,6 +2012,14 @@
      "id": "fm45637",
      "j": "Escudero",
      "eq": "Extremadura",
+     "grupo": "Grupo 1",
+     "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm48561",
+     "j": "Unzueta",
+     "eq": "Mirandés",
      "grupo": "Grupo 1",
      "v": 7,
      "pj": null
@@ -2089,25 +2089,17 @@
      "pj": null
     },
     {
-     "id": "fm51836",
-     "j": "Marcos",
-     "eq": "Cartagena",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm50356",
-     "j": "Fofana",
-     "eq": "Villarreal B",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
      "id": "fm46161",
      "j": "Jardí",
      "eq": "Zaragoza",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm48072",
+     "j": "Alexis",
+     "eq": "Sant Andreu",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
@@ -2129,35 +2121,19 @@
      "pj": null
     },
     {
-     "id": "fm48072",
-     "j": "Alexis",
-     "eq": "Sant Andreu",
+     "id": "fm51836",
+     "j": "Marcos",
+     "eq": "Cartagena",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
     },
     {
-     "id": "fm56312",
-     "j": "Vizcay",
-     "eq": "Athletic B",
-     "grupo": "Grupo 1",
-     "v": 5,
-     "pj": null
-    },
-    {
-     "id": "fm45925",
-     "j": "Pau",
-     "eq": "Unionistas",
-     "grupo": "Grupo 1",
-     "v": 5,
-     "pj": null
-    },
-    {
-     "id": "fm61101",
-     "j": "Hallsson",
-     "eq": "Mérida",
-     "grupo": "Grupo 1",
-     "v": 5,
+     "id": "fm50356",
+     "j": "Fofana",
+     "eq": "Villarreal B",
+     "grupo": "Grupo 2",
+     "v": 6,
      "pj": null
     },
     {
@@ -2180,6 +2156,30 @@
      "id": "fm46717",
      "j": "Chiqui",
      "eq": "Lugo",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
+     "id": "fm48676",
+     "j": "Guerrero",
+     "eq": "Fabril",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
+     "id": "fm45611",
+     "j": "Sofiane",
+     "eq": "Mérida",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
+     "id": "fm56312",
+     "j": "Vizcay",
+     "eq": "Athletic B",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null
