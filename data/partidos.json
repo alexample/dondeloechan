@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T21:07:42+01:00",
+ "actualizado": "2026-12-16T22:42:27+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -30687,7 +30687,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    3,
+    1
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-1-16-de-final-gir-ala",
@@ -30730,7 +30735,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    0,
+    3
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-1-16-de-final-reus-fc-reddis-rso",
@@ -30774,7 +30784,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-3-1-16-de-final-arosa-sc-atm",
@@ -33640,9 +33655,42 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-16T22:07:49+01:00",
-  "cambio": "2026-12-16T21:07:42+01:00",
+  "comprobado": "2026-12-16T22:42:27+01:00",
+  "cambio": "2026-12-16T22:42:27+01:00",
   "historial": [
+   {
+    "hora": "2026-12-16T22:42:27+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 3,
+    "tablas": [],
+    "detalle": [
+     "Resultado: CD Castellón 3-1 Albacete BP",
+     "Resultado: Reus FC Reddis 1-2 Real Sociedad",
+     "Resultado: Girona FC 0-3 Deportivo Alavés"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-3-1-16-de-final-cas-alb",
+       "t": "CD Castellón 3-1 Albacete BP"
+      },
+      {
+       "id": "2627-3-1-16-de-final-reus-fc-reddis-rso",
+       "t": "Reus FC Reddis 1-2 Real Sociedad"
+      },
+      {
+       "id": "2627-3-1-16-de-final-gir-ala",
+       "t": "Girona FC 0-3 Deportivo Alavés"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-16T22:07:49+01:00",
     "nuevos": 0,
@@ -34030,29 +34078,6 @@
     "avisos": 6,
     "items": {
      "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-16T00:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 1,
-    "tablas": [],
-    "detalle": [
-     "Resultado: Real Zaragoza 0-3 FC Barcelona"
-    ],
-    "avisos": 28,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-3-1-16-de-final-real-zaragoza-bar",
-       "t": "Real Zaragoza 0-3 FC Barcelona"
-      }
-     ],
      "canales": [],
      "horas": [],
      "nuevos": []
