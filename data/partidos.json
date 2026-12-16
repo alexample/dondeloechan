@@ -33525,9 +33525,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-16T16:07:50+01:00",
+  "comprobado": "2026-12-16T17:07:43+01:00",
   "cambio": "2026-12-16T01:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-16T17:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-16T16:07:50+01:00",
     "nuevos": 0,
@@ -33958,43 +33974,6 @@
       {
        "id": "2627-5-17-merida-cd-extremadura",
        "t": "Mérida – CD Extremadura · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-15T18:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 5,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: CE Europa – Gimnàstic de Tarragona",
-     "Canal confirmado: Antequera – Villarreal CF",
-     "Canal confirmado: Reus FC Reddis – Real Sociedad"
-    ],
-    "avisos": 28,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-17-ala-elc",
-       "t": "Deportivo Alavés – Elche CF"
-      },
-      {
-       "id": "2627-5-17-ce-europa-gimnastic-de-tarragona",
-       "t": "CE Europa – Gimnàstic de Tarragona · confirmado"
-      },
-      {
-       "id": "2627-3-1-16-de-final-antequera-vil",
-       "t": "Antequera – Villarreal CF · confirmado"
-      },
-      {
-       "id": "2627-3-1-16-de-final-reus-fc-reddis-rso",
-       "t": "Reus FC Reddis – Real Sociedad · confirmado"
       }
      ],
      "horas": [],
