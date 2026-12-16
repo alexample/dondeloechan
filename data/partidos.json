@@ -33525,9 +33525,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-16T15:07:43+01:00",
+  "comprobado": "2026-12-16T16:07:50+01:00",
   "cambio": "2026-12-16T01:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-16T16:07:50+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-16T15:07:43+01:00",
     "nuevos": 0,
@@ -33979,38 +33995,6 @@
       {
        "id": "2627-3-1-16-de-final-reus-fc-reddis-rso",
        "t": "Reus FC Reddis – Real Sociedad · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-15T17:07:48+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 5,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: RC Celta – Atlético de Madrid",
-     "Canal confirmado: CD Tenerife – Real Oviedo"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-17-cel-atm",
-       "t": "RC Celta – Atlético de Madrid"
-      },
-      {
-       "id": "2627-1-17-ala-elc",
-       "t": "Deportivo Alavés – Elche CF"
-      },
-      {
-       "id": "2627-2-19-ten-ovi",
-       "t": "CD Tenerife – Real Oviedo · confirmado"
       }
      ],
      "horas": [],

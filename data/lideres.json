@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T12:09:37+00:00",
+ "actualizado": "2026-12-16T15:09:51+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -1985,14 +1985,6 @@
      "pj": null
     },
     {
-     "id": "fm45694",
-     "j": "Destiny",
-     "eq": "Antequera",
-     "grupo": "Grupo 2",
-     "v": 8,
-     "pj": null
-    },
-    {
      "id": "fm47960",
      "j": "Ribeiro",
      "eq": "Cartagena",
@@ -2001,11 +1993,11 @@
      "pj": null
     },
     {
-     "id": "fm48561",
-     "j": "Unzueta",
-     "eq": "Mirandés",
-     "grupo": "Grupo 1",
-     "v": 7,
+     "id": "fm45694",
+     "j": "Destiny",
+     "eq": "Antequera",
+     "grupo": "Grupo 2",
+     "v": 8,
      "pj": null
     },
     {
@@ -2020,6 +2012,14 @@
      "id": "fm45637",
      "j": "Escudero",
      "eq": "Extremadura",
+     "grupo": "Grupo 1",
+     "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm48561",
+     "j": "Unzueta",
+     "eq": "Mirandés",
      "grupo": "Grupo 1",
      "v": 7,
      "pj": null
@@ -2057,14 +2057,6 @@
      "pj": null
     },
     {
-     "id": "fm45916",
-     "j": "Gallar",
-     "eq": "Lugo",
-     "grupo": "Grupo 1",
-     "v": 6,
-     "pj": null
-    },
-    {
      "id": "fm48373",
      "j": "Rubi",
      "eq": "Arenas",
@@ -2089,10 +2081,10 @@
      "pj": null
     },
     {
-     "id": "fm48072",
-     "j": "Alexis",
-     "eq": "Sant Andreu",
-     "grupo": "Grupo 2",
+     "id": "fm45916",
+     "j": "Gallar",
+     "eq": "Lugo",
+     "grupo": "Grupo 1",
      "v": 6,
      "pj": null
     },
@@ -2137,27 +2129,11 @@
      "pj": null
     },
     {
-     "id": "fm56312",
-     "j": "Vizcay",
-     "eq": "Athletic B",
-     "grupo": "Grupo 1",
-     "v": 5,
-     "pj": null
-    },
-    {
-     "id": "fm61101",
-     "j": "Hallsson",
-     "eq": "Mérida",
-     "grupo": "Grupo 1",
-     "v": 5,
-     "pj": null
-    },
-    {
-     "id": "fm45925",
-     "j": "Pau",
-     "eq": "Unionistas",
-     "grupo": "Grupo 1",
-     "v": 5,
+     "id": "fm48072",
+     "j": "Alexis",
+     "eq": "Sant Andreu",
+     "grupo": "Grupo 2",
+     "v": 6,
      "pj": null
     },
     {
@@ -2180,6 +2156,30 @@
      "id": "fm46717",
      "j": "Chiqui",
      "eq": "Lugo",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
+     "id": "fm48676",
+     "j": "Guerrero",
+     "eq": "Fabril",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
+     "id": "fm45611",
+     "j": "Sofiane",
+     "eq": "Mérida",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
+     "id": "fm56312",
+     "j": "Vizcay",
+     "eq": "Athletic B",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null
