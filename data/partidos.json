@@ -33535,9 +33535,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-16T19:07:45+01:00",
+  "comprobado": "2026-12-16T20:07:45+01:00",
   "cambio": "2026-12-16T19:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-16T20:07:45+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-16T19:07:45+01:00",
     "nuevos": 0,
@@ -33933,39 +33949,6 @@
       }
      ],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-15T21:07:50+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: RC Deportivo – Real Madrid",
-     "Canal confirmado: CD Castellón – Granada CF",
-     "Canal confirmado: Villarreal B – UE Sant Andreu"
-    ],
-    "avisos": 19,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-17-dep-rma",
-       "t": "RC Deportivo – Real Madrid · confirmado"
-      },
-      {
-       "id": "2627-2-19-cas-gra",
-       "t": "CD Castellón – Granada CF · confirmado"
-      },
-      {
-       "id": "2627-5-17-villarreal-b-ue-sant-andreu",
-       "t": "Villarreal B – UE Sant Andreu · confirmado"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
