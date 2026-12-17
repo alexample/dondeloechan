@@ -33810,9 +33810,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-17T18:07:43+01:00",
+  "comprobado": "2026-12-17T19:07:43+01:00",
   "cambio": "2026-12-17T14:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-17T19:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-17T18:07:43+01:00",
     "nuevos": 0,
@@ -34236,39 +34252,6 @@
     "avisos": 19,
     "items": {
      "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-16T22:42:27+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 3,
-    "tablas": [],
-    "detalle": [
-     "Resultado: CD Castellón 3-1 Albacete BP",
-     "Resultado: Reus FC Reddis 1-2 Real Sociedad",
-     "Resultado: Girona FC 0-3 Deportivo Alavés"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-3-1-16-de-final-cas-alb",
-       "t": "CD Castellón 3-1 Albacete BP"
-      },
-      {
-       "id": "2627-3-1-16-de-final-reus-fc-reddis-rso",
-       "t": "Reus FC Reddis 1-2 Real Sociedad"
-      },
-      {
-       "id": "2627-3-1-16-de-final-gir-ala",
-       "t": "Girona FC 0-3 Deportivo Alavés"
-      }
-     ],
      "canales": [],
      "horas": [],
      "nuevos": []
