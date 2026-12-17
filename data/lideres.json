@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T18:09:38+00:00",
+ "actualizado": "2026-12-17T21:09:42+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -2025,17 +2025,17 @@
      "pj": null
     },
     {
-     "id": "fm46421",
-     "j": "Domènech",
-     "eq": "At Madrileño",
+     "id": "fm46189",
+     "j": "Berlanga",
+     "eq": "Alcorcón",
      "grupo": "Grupo 2",
      "v": 7,
      "pj": null
     },
     {
-     "id": "fm45594",
-     "j": "Aparicio",
-     "eq": "Alcorcón",
+     "id": "fm46421",
+     "j": "Domènech",
+     "eq": "At Madrileño",
      "grupo": "Grupo 2",
      "v": 7,
      "pj": null
@@ -2049,8 +2049,8 @@
      "pj": null
     },
     {
-     "id": "fm46189",
-     "j": "Berlanga",
+     "id": "fm45594",
+     "j": "Aparicio",
      "eq": "Alcorcón",
      "grupo": "Grupo 2",
      "v": 7,
@@ -2089,17 +2089,9 @@
      "pj": null
     },
     {
-     "id": "fm51836",
-     "j": "Marcos",
-     "eq": "Cartagena",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm50356",
-     "j": "Fofana",
-     "eq": "Villarreal B",
+     "id": "fm48072",
+     "j": "Alexis",
+     "eq": "Sant Andreu",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
@@ -2113,6 +2105,14 @@
      "pj": null
     },
     {
+     "id": "fm51836",
+     "j": "Marcos",
+     "eq": "Cartagena",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
      "id": "fm61652",
      "j": "Bermejo",
      "eq": "Sant Andreu",
@@ -2121,17 +2121,17 @@
      "pj": null
     },
     {
-     "id": "fm45554",
-     "j": "Flakus",
-     "eq": "Murcia",
+     "id": "fm50356",
+     "j": "Fofana",
+     "eq": "Villarreal B",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
     },
     {
-     "id": "fm48072",
-     "j": "Alexis",
-     "eq": "Sant Andreu",
+     "id": "fm45554",
+     "j": "Flakus",
+     "eq": "Murcia",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
