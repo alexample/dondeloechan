@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T21:12:51+00:00",
+ "actualizado": "2026-12-17T00:09:48+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -2057,17 +2057,17 @@
      "pj": null
     },
     {
-     "id": "fm56899",
-     "j": "Burgos",
-     "eq": "Extremadura",
+     "id": "fm45916",
+     "j": "Gallar",
+     "eq": "Lugo",
      "grupo": "Grupo 1",
      "v": 6,
      "pj": null
     },
     {
-     "id": "fm45916",
-     "j": "Gallar",
-     "eq": "Lugo",
+     "id": "fm56899",
+     "j": "Burgos",
+     "eq": "Extremadura",
      "grupo": "Grupo 1",
      "v": 6,
      "pj": null
@@ -2089,14 +2089,6 @@
      "pj": null
     },
     {
-     "id": "fm48072",
-     "j": "Alexis",
-     "eq": "Sant Andreu",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
      "id": "fm46161",
      "j": "Jardí",
      "eq": "Zaragoza",
@@ -2105,9 +2097,9 @@
      "pj": null
     },
     {
-     "id": "fm51836",
-     "j": "Marcos",
-     "eq": "Cartagena",
+     "id": "fm48072",
+     "j": "Alexis",
+     "eq": "Sant Andreu",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
@@ -2121,9 +2113,9 @@
      "pj": null
     },
     {
-     "id": "fm50356",
-     "j": "Fofana",
-     "eq": "Villarreal B",
+     "id": "fm51836",
+     "j": "Marcos",
+     "eq": "Cartagena",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
@@ -2137,9 +2129,25 @@
      "pj": null
     },
     {
-     "id": "fm46717",
-     "j": "Chiqui",
-     "eq": "Lugo",
+     "id": "fm50356",
+     "j": "Fofana",
+     "eq": "Villarreal B",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm61101",
+     "j": "Hallsson",
+     "eq": "Mérida",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
+     "id": "fm46841",
+     "j": "Delgado",
+     "eq": "C Leonesa",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null
@@ -2172,14 +2180,6 @@
      "id": "fm45925",
      "j": "Pau",
      "eq": "Unionistas",
-     "grupo": "Grupo 1",
-     "v": 5,
-     "pj": null
-    },
-    {
-     "id": "fm61101",
-     "j": "Hallsson",
-     "eq": "Mérida",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null
