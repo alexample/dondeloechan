@@ -33810,9 +33810,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-17T17:07:54+01:00",
+  "comprobado": "2026-12-17T17:31:28+01:00",
   "cambio": "2026-12-17T14:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-17T17:31:28+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-17T17:07:54+01:00",
     "nuevos": 0,
@@ -34254,34 +34270,6 @@
     "items": {
      "resultados": [],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-16T21:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: Athletic Club – Real Betis",
-     "Canal confirmado: Celta Fortuna – CD Eldense"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-17-ath-bet",
-       "t": "Athletic Club – Real Betis · confirmado"
-      },
-      {
-       "id": "2627-2-19-clb-eld",
-       "t": "Celta Fortuna – CD Eldense · confirmado"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
