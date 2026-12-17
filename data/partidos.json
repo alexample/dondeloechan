@@ -33810,9 +33810,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-17T15:07:50+01:00",
+  "comprobado": "2026-12-17T16:07:48+01:00",
   "cambio": "2026-12-17T14:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-17T16:07:48+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-17T15:07:50+01:00",
     "nuevos": 0,
@@ -34265,34 +34281,6 @@
     "avisos": 6,
     "items": {
      "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-16T19:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 2,
-    "tablas": [],
-    "detalle": [
-     "Resultado: Antequera 1-1 Villarreal CF",
-     "Resultado: Cartagena 1-1 Sevilla FC"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-3-1-16-de-final-antequera-vil",
-       "t": "Antequera 1-1 Villarreal CF"
-      },
-      {
-       "id": "2627-3-1-16-de-final-cartagena-sev",
-       "t": "Cartagena 1-1 Sevilla FC"
-      }
-     ],
      "canales": [],
      "horas": [],
      "nuevos": []
