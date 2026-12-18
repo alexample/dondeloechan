@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T06:09:51+00:00",
+ "actualizado": "2026-12-18T09:09:39+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -1123,6 +1123,13 @@
      "v": 4
     },
     {
+     "id": "276996",
+     "j": "Robert Navarro",
+     "eq": "Athletic Club",
+     "pj": 3,
+     "v": 3
+    },
+    {
      "id": "233802",
      "j": "Carles Aleñá",
      "eq": "Alavés",
@@ -1147,6 +1154,13 @@
      "id": "395605",
      "j": "Ibán",
      "eq": "FC Cartagena",
+     "pj": 3,
+     "v": 3
+    },
+    {
+     "id": "344667",
+     "j": "Julian Rijkhoff",
+     "eq": "FC Andorra",
      "pj": 3,
      "v": 3
     },
@@ -1205,23 +1219,16 @@
      "eq": "Málaga",
      "pj": 3,
      "v": 2
-    },
-    {
-     "id": "356228",
-     "j": "Manu Bueno",
-     "eq": "Sevilla",
-     "pj": 3,
-     "v": 2
-    },
-    {
-     "id": "83494",
-     "j": "Miguel Rodríguez",
-     "eq": "Alavés",
-     "pj": 3,
-     "v": 2
     }
    ],
    "asistencias": [
+    {
+     "id": "377792",
+     "j": "Mikel Jauregizar",
+     "eq": "Athletic Club",
+     "pj": 3,
+     "v": 3
+    },
     {
      "id": "209580",
      "j": "Enrique Barja",
@@ -1289,13 +1296,6 @@
      "id": "268601",
      "j": "Aitor Ruibal",
      "eq": "Real Betis",
-     "pj": 2,
-     "v": 2
-    },
-    {
-     "id": "377792",
-     "j": "Mikel Jauregizar",
-     "eq": "Athletic Club",
      "pj": 2,
      "v": 2
     },
@@ -1657,30 +1657,100 @@
   "6": {
    "goles": [
     {
+     "id": "299619",
+     "j": "Ibrahim Adel",
+     "eq": "FC Nordsjælland",
+     "pj": 6,
+     "v": 6
+    },
+    {
      "id": "234989",
      "j": "Niklas Castro",
      "eq": "SK Brann",
-     "pj": 5,
+     "pj": 6,
+     "v": 4
+    },
+    {
+     "id": "345645",
+     "j": "Edan Diop",
+     "eq": "AS Monaco",
+     "pj": 6,
      "v": 4
     },
     {
      "id": "147012",
      "j": "Santiago Godoy",
      "eq": "CSKA Sofia",
-     "pj": 5,
-     "v": 3
-    },
-    {
-     "id": "299619",
-     "j": "Ibrahim Adel",
-     "eq": "FC Nordsjælland",
-     "pj": 5,
+     "pj": 6,
      "v": 3
     },
     {
      "id": "277007",
      "j": "Noah Holm",
      "eq": "SK Brann",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "233140",
+     "j": "Gianluca Scamacca",
+     "eq": "Atalanta",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "359400",
+     "j": "Ibrahim Osman",
+     "eq": "Brighton & Hove Albion",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "278210",
+     "j": "Éderson",
+     "eq": "Atalanta",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "162484",
+     "j": "Mohamed Elyounoussi",
+     "eq": "F.C. København",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "322244",
+     "j": "Samed Bazdar",
+     "eq": "Sint-Truidense",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "320850",
+     "j": "Elmin Rastoder",
+     "eq": "Panathinaikos",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "202100",
+     "j": "Albian Ajeti",
+     "eq": "FC Lugano",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "212250",
+     "j": "Cyriel Dessers",
+     "eq": "Panathinaikos",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "305350",
+     "j": "Ildi Gruda",
+     "eq": "Egnatia",
      "pj": 5,
      "v": 3
     },
@@ -1692,52 +1762,24 @@
      "v": 3
     },
     {
-     "id": "359400",
-     "j": "Ibrahim Osman",
-     "eq": "Brighton & Hove Albion",
-     "pj": 5,
-     "v": 3
-    },
-    {
-     "id": "345645",
-     "j": "Edan Diop",
-     "eq": "AS Monaco",
-     "pj": 5,
-     "v": 3
-    },
-    {
-     "id": "202100",
-     "j": "Albian Ajeti",
-     "eq": "FC Lugano",
-     "pj": 5,
-     "v": 3
-    },
-    {
-     "id": "322244",
-     "j": "Samed Bazdar",
-     "eq": "Sint-Truidense",
-     "pj": 5,
-     "v": 3
-    },
-    {
-     "id": "320850",
-     "j": "Elmin Rastoder",
-     "eq": "Panathinaikos",
-     "pj": 5,
-     "v": 3
-    },
-    {
-     "id": "212250",
-     "j": "Cyriel Dessers",
-     "eq": "Panathinaikos",
-     "pj": 5,
-     "v": 3
-    },
-    {
      "id": "305372",
      "j": "Tolu Arokodare",
      "eq": "Ajax Amsterdam",
+     "pj": 5,
+     "v": 3
+    },
+    {
+     "id": "282643",
+     "j": "Folarin Balogun",
+     "eq": "AS Monaco",
      "pj": 4,
+     "v": 3
+    },
+    {
+     "id": "364585",
+     "j": "Franculino Djú",
+     "eq": "Trabzonspor",
+     "pj": 3,
      "v": 3
     },
     {
@@ -1748,52 +1790,10 @@
      "v": 3
     },
     {
-     "id": "364585",
-     "j": "Franculino Djú",
-     "eq": "Trabzonspor",
-     "pj": 2,
-     "v": 3
-    },
-    {
-     "id": "310801",
-     "j": "Tiago Araújo",
-     "eq": "KAA Gent",
-     "pj": 5,
-     "v": 2
-    },
-    {
-     "id": "344576",
-     "j": "Faysal Choaib",
-     "eq": "Inter D'Escaldes",
-     "pj": 5,
-     "v": 2
-    },
-    {
-     "id": "250068",
-     "j": "Marc Gual",
-     "eq": "Kairat Almaty",
-     "pj": 5,
-     "v": 2
-    },
-    {
-     "id": "304225",
-     "j": "Nils Reichmuth",
-     "eq": "FC Thun",
-     "pj": 5,
-     "v": 2
-    },
-    {
-     "id": "324043",
-     "j": "Vicente Taborda",
-     "eq": "Panathinaikos",
-     "pj": 5,
-     "v": 2
-    },
-    {
-     "id": "345579",
-     "j": "Daouda Weidmann",
-     "eq": "FC Twente",
-     "pj": 5,
+     "id": "170209",
+     "j": "Matthias Ginter",
+     "eq": "SC Freiburg",
+     "pj": 6,
      "v": 2
     }
    ],
@@ -1802,20 +1802,62 @@
      "id": "180927",
      "j": "Stefano Sensi",
      "eq": "CSKA Sofia",
-     "pj": 5,
+     "pj": 6,
+     "v": 4
+    },
+    {
+     "id": "299619",
+     "j": "Ibrahim Adel",
+     "eq": "FC Nordsjælland",
+     "pj": 6,
      "v": 3
     },
     {
      "id": "239724",
      "j": "Alexandru Cicaldau",
      "eq": "Universitatea Craiova",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "303808",
+     "j": "Pau Víctor",
+     "eq": "Braga",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "345737",
+     "j": "Vladimir Lucic",
+     "eq": "Red Star Belgrade",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "359400",
+     "j": "Ibrahim Osman",
+     "eq": "Brighton & Hove Albion",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "365703",
+     "j": "Andrews Tetteh",
+     "eq": "Panathinaikos",
+     "pj": 6,
+     "v": 3
+    },
+    {
+     "id": "310002",
+     "j": "Carlos Mora",
+     "eq": "Universitatea Craiova",
      "pj": 5,
      "v": 3
     },
     {
-     "id": "299619",
-     "j": "Ibrahim Adel",
-     "eq": "FC Nordsjælland",
+     "id": "265984",
+     "j": "Víctor Gómez",
+     "eq": "Braga",
      "pj": 5,
      "v": 3
     },
@@ -1823,20 +1865,6 @@
      "id": "173896",
      "j": "Mohamed Salah",
      "eq": "Trabzonspor",
-     "pj": 5,
-     "v": 3
-    },
-    {
-     "id": "303808",
-     "j": "Pau Víctor",
-     "eq": "Braga",
-     "pj": 5,
-     "v": 3
-    },
-    {
-     "id": "359400",
-     "j": "Ibrahim Osman",
-     "eq": "Brighton & Hove Albion",
      "pj": 5,
      "v": 3
     },
@@ -1848,94 +1876,66 @@
      "v": 3
     },
     {
-     "id": "310002",
-     "j": "Carlos Mora",
-     "eq": "Universitatea Craiova",
-     "pj": 4,
-     "v": 3
-    },
-    {
      "id": "385442",
      "j": "Pablo Molina",
      "eq": "Inter D'Escaldes",
-     "pj": 5,
+     "pj": 6,
      "v": 2
     },
     {
-     "id": "305410",
-     "j": "Luka Juricic",
-     "eq": "Borac Banja Luka",
-     "pj": 5,
+     "id": "222595",
+     "j": "Rade Krunic",
+     "eq": "Red Star Belgrade",
+     "pj": 6,
+     "v": 2
+    },
+    {
+     "id": "372632",
+     "j": "Juho Lähteenmäki",
+     "eq": "FC Nordsjælland",
+     "pj": 6,
+     "v": 2
+    },
+    {
+     "id": "283819",
+     "j": "Guillem Jaime",
+     "eq": "Egnatia",
+     "pj": 6,
      "v": 2
     },
     {
      "id": "345579",
      "j": "Daouda Weidmann",
      "eq": "FC Twente",
-     "pj": 5,
+     "pj": 6,
      "v": 2
     },
     {
-     "id": "345737",
-     "j": "Vladimir Lucic",
-     "eq": "Red Star Belgrade",
-     "pj": 5,
+     "id": "324583",
+     "j": "Younes Taha",
+     "eq": "FC Twente",
+     "pj": 6,
      "v": 2
     },
     {
-     "id": "403927",
-     "j": "Abdellah Ouazane",
-     "eq": "Ajax Amsterdam",
-     "pj": 5,
+     "id": "132659",
+     "j": "Pascal Gross",
+     "eq": "Brighton & Hove Albion",
+     "pj": 6,
+     "v": 2
+    },
+    {
+     "id": "356080",
+     "j": "Andrés García",
+     "eq": "Getafe",
+     "pj": 6,
      "v": 2
     },
     {
      "id": "319631",
      "j": "Daniel Correia",
      "eq": "FC Lugano",
-     "pj": 5,
-     "v": 2
-    },
-    {
-     "id": "365703",
-     "j": "Andrews Tetteh",
-     "eq": "Panathinaikos",
-     "pj": 5,
-     "v": 2
-    },
-    {
-     "id": "278061",
-     "j": "Georginio Rutter",
-     "eq": "Brighton & Hove Albion",
-     "pj": 4,
-     "v": 2
-    },
-    {
-     "id": "305372",
-     "j": "Tolu Arokodare",
-     "eq": "Ajax Amsterdam",
-     "pj": 4,
-     "v": 2
-    },
-    {
-     "id": "325609",
-     "j": "Oscar Gloukh",
-     "eq": "Ajax Amsterdam",
-     "pj": 4,
-     "v": 2
-    },
-    {
-     "id": "402292",
-     "j": "Adriano Jagusic",
-     "eq": "Panathinaikos",
-     "pj": 4,
-     "v": 2
-    },
-    {
-     "id": "277315",
-     "j": "Thomas van den Belt",
-     "eq": "FC Twente",
-     "pj": 3,
+     "pj": 6,
      "v": 2
     }
    ],
@@ -1985,17 +1985,17 @@
      "pj": null
     },
     {
-     "id": "fm45694",
-     "j": "Destiny",
-     "eq": "Antequera",
+     "id": "fm47960",
+     "j": "Ribeiro",
+     "eq": "Cartagena",
      "grupo": "Grupo 2",
      "v": 8,
      "pj": null
     },
     {
-     "id": "fm47960",
-     "j": "Ribeiro",
-     "eq": "Cartagena",
+     "id": "fm45694",
+     "j": "Destiny",
+     "eq": "Antequera",
      "grupo": "Grupo 2",
      "v": 8,
      "pj": null
@@ -2025,14 +2025,6 @@
      "pj": null
     },
     {
-     "id": "fm46189",
-     "j": "Berlanga",
-     "eq": "Alcorcón",
-     "grupo": "Grupo 2",
-     "v": 7,
-     "pj": null
-    },
-    {
      "id": "fm46421",
      "j": "Domènech",
      "eq": "At Madrileño",
@@ -2054,6 +2046,22 @@
      "eq": "Jaén",
      "grupo": "Grupo 2",
      "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm46189",
+     "j": "Berlanga",
+     "eq": "Alcorcón",
+     "grupo": "Grupo 2",
+     "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm56899",
+     "j": "Burgos",
+     "eq": "Extremadura",
+     "grupo": "Grupo 1",
+     "v": 6,
      "pj": null
     },
     {
@@ -2081,17 +2089,17 @@
      "pj": null
     },
     {
-     "id": "fm56899",
-     "j": "Burgos",
-     "eq": "Extremadura",
-     "grupo": "Grupo 1",
+     "id": "fm46161",
+     "j": "Jardí",
+     "eq": "Zaragoza",
+     "grupo": "Grupo 2",
      "v": 6,
      "pj": null
     },
     {
-     "id": "fm45554",
-     "j": "Flakus",
-     "eq": "Murcia",
+     "id": "fm61652",
+     "j": "Bermejo",
+     "eq": "Sant Andreu",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
@@ -2105,9 +2113,9 @@
      "pj": null
     },
     {
-     "id": "fm46161",
-     "j": "Jardí",
-     "eq": "Zaragoza",
+     "id": "fm45554",
+     "j": "Flakus",
+     "eq": "Murcia",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
@@ -2126,22 +2134,6 @@
      "eq": "Villarreal B",
      "grupo": "Grupo 2",
      "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm61652",
-     "j": "Bermejo",
-     "eq": "Sant Andreu",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm46717",
-     "j": "Chiqui",
-     "eq": "Lugo",
-     "grupo": "Grupo 1",
-     "v": 5,
      "pj": null
     },
     {
@@ -2172,6 +2164,14 @@
      "id": "fm45925",
      "j": "Pau",
      "eq": "Unionistas",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
+     "id": "fm46717",
+     "j": "Chiqui",
+     "eq": "Lugo",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null

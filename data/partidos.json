@@ -34630,9 +34630,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-18T09:07:47+01:00",
+  "comprobado": "2026-12-18T10:07:41+01:00",
   "cambio": "2026-12-18T00:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-18T10:07:41+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 7,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-18T09:07:47+01:00",
     "nuevos": 0,
@@ -35110,51 +35126,6 @@
     "items": {
      "resultados": [],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-17T14:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 7,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-17-osa-vil",
-       "t": "CA Osasuna – Villarreal CF"
-      },
-      {
-       "id": "2627-1-17-cel-atm",
-       "t": "RC Celta – Atlético de Madrid"
-      },
-      {
-       "id": "2627-1-17-get-lev",
-       "t": "Getafe CF – Levante UD"
-      },
-      {
-       "id": "2627-1-17-ala-elc",
-       "t": "Deportivo Alavés – Elche CF"
-      },
-      {
-       "id": "2627-2-19-alm-vll",
-       "t": "UD Almería – Real Valladolid"
-      },
-      {
-       "id": "2627-2-19-and-cad",
-       "t": "FC Andorra – Cádiz CF"
-      },
-      {
-       "id": "2627-2-19-cas-gra",
-       "t": "CD Castellón – Granada CF"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
