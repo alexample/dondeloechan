@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T12:09:49+00:00",
+ "actualizado": "2026-12-18T15:09:45+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -2057,6 +2057,14 @@
      "pj": null
     },
     {
+     "id": "fm48373",
+     "j": "Rubi",
+     "eq": "Arenas",
+     "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
      "id": "fm45309",
      "j": "Martín",
      "eq": "Fabril",
@@ -2076,14 +2084,6 @@
      "id": "fm45916",
      "j": "Gallar",
      "eq": "Lugo",
-     "grupo": "Grupo 1",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm48373",
-     "j": "Rubi",
-     "eq": "Arenas",
      "grupo": "Grupo 1",
      "v": 6,
      "pj": null
@@ -2137,6 +2137,14 @@
      "pj": null
     },
     {
+     "id": "fm61101",
+     "j": "Hallsson",
+     "eq": "Mérida",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
      "id": "fm46841",
      "j": "Delgado",
      "eq": "C Leonesa",
@@ -2148,14 +2156,6 @@
      "id": "fm47803",
      "j": "Osama",
      "eq": "Cacereño",
-     "grupo": "Grupo 1",
-     "v": 5,
-     "pj": null
-    },
-    {
-     "id": "fm46717",
-     "j": "Chiqui",
-     "eq": "Lugo",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null
