@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:07:43+01:00",
+ "actualizado": "2026-12-18T23:07:44+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -33803,7 +33803,7 @@
   "5": {
    "grupos": {
     "Grupo 1": {
-     "tras": "Jornada 16",
+     "tras": "Jornada 17",
      "filas": [
       [
        "cd-lugo",
@@ -33818,13 +33818,13 @@
       ],
       [
        "ud-logrones",
-       16,
-       8,
+       17,
+       9,
        5,
        3,
-       28,
+       31,
        19,
-       29,
+       32,
        "UD Logroñés"
       ],
       [
@@ -33861,17 +33861,6 @@
        "Mérida"
       ],
       [
-       "real-union",
-       16,
-       6,
-       6,
-       4,
-       26,
-       21,
-       24,
-       "Real Unión"
-      ],
-      [
        "mirandes",
        16,
        7,
@@ -33881,6 +33870,17 @@
        16,
        24,
        "Mirandés"
+      ],
+      [
+       "real-union",
+       17,
+       6,
+       6,
+       5,
+       26,
+       24,
+       24,
+       "Real Unión"
       ],
       [
        "pontevedra",
@@ -34657,9 +34657,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-18T22:07:43+01:00",
-  "cambio": "2026-12-18T22:07:43+01:00",
+  "comprobado": "2026-12-18T23:07:44+01:00",
+  "cambio": "2026-12-18T23:07:44+01:00",
   "historial": [
+   {
+    "hora": "2026-12-18T23:07:44+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-18T22:07:43+01:00",
     "nuevos": 0,
@@ -35032,22 +35050,6 @@
    },
    {
     "hora": "2026-12-18T03:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 7,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-18T02:07:42+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
