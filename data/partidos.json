@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T18:07:43+01:00",
+ "actualizado": "2026-12-18T22:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -32202,7 +32202,32 @@
    "provisional": false,
    "localAbbr": "ATM",
    "visitanteAbbr": "ALG",
-   "etiqueta": "Grupo 2"
+   "etiqueta": "Grupo 2",
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "18'",
+     "seg": 1080,
+     "j": "Santos",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "30'",
+     "seg": 1800,
+     "j": "Óscar",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-17-ud-logrones-real-union",
@@ -34116,6 +34141,17 @@
        "UE Sant Andreu"
       ],
       [
+       "atletico-madrileno",
+       17,
+       5,
+       6,
+       6,
+       26,
+       26,
+       21,
+       "Atlético Madrileño"
+      ],
+      [
        "real-madrid-castilla",
        16,
        5,
@@ -34138,15 +34174,15 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
-       16,
+       "algeciras-cf",
+       17,
        5,
-       5,
-       6,
-       25,
-       25,
-       20,
-       "Atlético Madrileño"
+       4,
+       8,
+       22,
+       28,
+       19,
+       "Algeciras CF"
       ],
       [
        "ce-europa",
@@ -34158,17 +34194,6 @@
        27,
        19,
        "CE Europa"
-      ],
-      [
-       "algeciras-cf",
-       16,
-       5,
-       3,
-       8,
-       21,
-       27,
-       18,
-       "Algeciras CF"
       ],
       [
        "gimnastic-de-tarragona",
@@ -34632,9 +34657,34 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-18T21:07:51+01:00",
-  "cambio": "2026-12-18T18:07:43+01:00",
+  "comprobado": "2026-12-18T22:07:43+01:00",
+  "cambio": "2026-12-18T22:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-18T22:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 1,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Atlético Madrileño 1-1 Algeciras CF"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-17-atletico-madrileno-algeciras-cf",
+       "t": "Atlético Madrileño 1-1 Algeciras CF"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-18T21:07:51+01:00",
     "nuevos": 0,
@@ -34998,22 +35048,6 @@
    },
    {
     "hora": "2026-12-18T02:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 7,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-18T01:31:41+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
