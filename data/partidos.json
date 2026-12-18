@@ -34632,9 +34632,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-18T19:07:46+01:00",
+  "comprobado": "2026-12-18T19:52:09+01:00",
   "cambio": "2026-12-18T18:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-18T19:52:09+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-18T19:07:46+01:00",
     "nuevos": 0,
@@ -35017,111 +35033,6 @@
       {
        "id": "2627-3-1-16-de-final-gra-ath",
        "t": "Granada CF 0-6 Athletic Club"
-      }
-     ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-17T23:07:47+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 17,
-    "tablas": [
-     "Conference"
-    ],
-    "detalle": [
-     "Resultado: Ajax 1-2 Getafe CF",
-     "Resultado: AS Monaco 6-0 Lincoln Red Imps",
-     "Resultado: Atalanta 4-0 Mjällby AIF",
-     "Resultado: Borac Banja Luka 0-6 Riga FC",
-     "Resultado: SC Braga 4-2 Klubi Sportiv Egnatia",
-     "Resultado: CSKA Sofia 4-1 FC Thun",
-     "Resultado: Lugano 2-0 Sint-Truiden VV",
-     "Resultado: FC Midtjylland 0-0 Hajduk Split",
-     "Resultado: Nordsjælland 5-1 KuPS",
-     "Resultado: Twente 1-0 FC Kairat",
-     "Resultado: Inter Club d'Escaldes 0-0 AGF Aarhus",
-     "Resultado: FKB Jablonec 1-0 FC Iberia 1999",
-     "Resultado: Gent 2-0 SK Brann",
-     "Resultado: Kauno Žalgiris 0-3 Freiburg",
-     "Resultado: Pafos FC 0-2 Hearts",
-     "Resultado: Panathinaikos 1-1 Brighton",
-     "Resultado: Crvena Zvezda 2-1 Trabzonspor"
-    ],
-    "avisos": 19,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-6-fase-liga-j6-ajax-get",
-       "t": "Ajax 1-2 Getafe CF"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-as-monaco-lincoln-red-imps",
-       "t": "AS Monaco 6-0 Lincoln Red Imps"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-atalanta-mjallby-aif",
-       "t": "Atalanta 4-0 Mjällby AIF"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-borac-banja-luka-riga-fc",
-       "t": "Borac Banja Luka 0-6 Riga FC"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-sc-braga-klubi-sportiv-egnatia",
-       "t": "SC Braga 4-2 Klubi Sportiv Egnatia"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-cska-sofia-fc-thun",
-       "t": "CSKA Sofia 4-1 FC Thun"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-lugano-sint-truiden-vv",
-       "t": "Lugano 2-0 Sint-Truiden VV"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fc-midtjylland-hajduk-split",
-       "t": "FC Midtjylland 0-0 Hajduk Split"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-nordsjaelland-kups",
-       "t": "Nordsjælland 5-1 KuPS"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-twente-fc-kairat",
-       "t": "Twente 1-0 FC Kairat"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-inter-club-d-escaldes-agf-aarhus",
-       "t": "Inter Club d'Escaldes 0-0 AGF Aarhus"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-fkb-jablonec-fc-iberia-1999",
-       "t": "FKB Jablonec 1-0 FC Iberia 1999"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-gent-sk-brann",
-       "t": "Gent 2-0 SK Brann"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-kauno-zalgiris-freiburg",
-       "t": "Kauno Žalgiris 0-3 Freiburg"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-pafos-fc-hearts",
-       "t": "Pafos FC 0-2 Hearts"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-panathinaikos-brighton",
-       "t": "Panathinaikos 1-1 Brighton"
-      },
-      {
-       "id": "2627-6-fase-liga-j6-crvena-zvezda-trabzonspor",
-       "t": "Crvena Zvezda 2-1 Trabzonspor"
       }
      ],
      "canales": [],
