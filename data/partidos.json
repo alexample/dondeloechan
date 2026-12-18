@@ -34632,9 +34632,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-18T18:07:43+01:00",
+  "comprobado": "2026-12-18T19:07:46+01:00",
   "cambio": "2026-12-18T18:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-18T19:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 19,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-18T18:07:43+01:00",
     "nuevos": 0,
@@ -35108,22 +35124,6 @@
        "t": "Crvena Zvezda 2-1 Trabzonspor"
       }
      ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-17T22:11:14+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
      "canales": [],
      "horas": [],
      "nuevos": []
