@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T15:12:50+00:00",
+ "actualizado": "2026-12-19T18:09:44+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -1985,6 +1985,14 @@
      "pj": null
     },
     {
+     "id": "fm47960",
+     "j": "Ribeiro",
+     "eq": "Cartagena",
+     "grupo": "Grupo 2",
+     "v": 8,
+     "pj": null
+    },
+    {
      "id": "fm45694",
      "j": "Destiny",
      "eq": "Antequera",
@@ -1993,11 +2001,11 @@
      "pj": null
     },
     {
-     "id": "fm47960",
-     "j": "Ribeiro",
-     "eq": "Cartagena",
-     "grupo": "Grupo 2",
-     "v": 8,
+     "id": "fm48561",
+     "j": "Unzueta",
+     "eq": "Mirandés",
+     "grupo": "Grupo 1",
+     "v": 7,
      "pj": null
     },
     {
@@ -2013,22 +2021,6 @@
      "j": "Escudero",
      "eq": "Extremadura",
      "grupo": "Grupo 1",
-     "v": 7,
-     "pj": null
-    },
-    {
-     "id": "fm48561",
-     "j": "Unzueta",
-     "eq": "Mirandés",
-     "grupo": "Grupo 1",
-     "v": 7,
-     "pj": null
-    },
-    {
-     "id": "fm46189",
-     "j": "Berlanga",
-     "eq": "Alcorcón",
-     "grupo": "Grupo 2",
      "v": 7,
      "pj": null
     },
@@ -2057,6 +2049,22 @@
      "pj": null
     },
     {
+     "id": "fm46189",
+     "j": "Berlanga",
+     "eq": "Alcorcón",
+     "grupo": "Grupo 2",
+     "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm56899",
+     "j": "Burgos",
+     "eq": "Extremadura",
+     "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
      "id": "fm45916",
      "j": "Gallar",
      "eq": "Lugo",
@@ -2081,10 +2089,26 @@
      "pj": null
     },
     {
-     "id": "fm56899",
-     "j": "Burgos",
-     "eq": "Extremadura",
-     "grupo": "Grupo 1",
+     "id": "fm46161",
+     "j": "Jardí",
+     "eq": "Zaragoza",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm61652",
+     "j": "Bermejo",
+     "eq": "Sant Andreu",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm46570",
+     "j": "Pau",
+     "eq": "Zaragoza",
+     "grupo": "Grupo 2",
      "v": 6,
      "pj": null
     },
@@ -2113,9 +2137,9 @@
      "pj": null
     },
     {
-     "id": "fm46161",
-     "j": "Jardí",
-     "eq": "Zaragoza",
+     "id": "fm46302",
+     "j": "Lancho",
+     "eq": "Alcorcón",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
@@ -2129,9 +2153,9 @@
      "pj": null
     },
     {
-     "id": "fm61652",
-     "j": "Bermejo",
-     "eq": "Sant Andreu",
+     "id": "fm46590",
+     "j": "Omar",
+     "eq": "Alcorcón",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
@@ -2145,33 +2169,9 @@
      "pj": null
     },
     {
-     "id": "fm45925",
-     "j": "Pau",
-     "eq": "Unionistas",
-     "grupo": "Grupo 1",
-     "v": 5,
-     "pj": null
-    },
-    {
      "id": "fm46841",
      "j": "Delgado",
      "eq": "C Leonesa",
-     "grupo": "Grupo 1",
-     "v": 5,
-     "pj": null
-    },
-    {
-     "id": "fm47803",
-     "j": "Osama",
-     "eq": "Cacereño",
-     "grupo": "Grupo 1",
-     "v": 5,
-     "pj": null
-    },
-    {
-     "id": "fm46717",
-     "j": "Chiqui",
-     "eq": "Lugo",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null

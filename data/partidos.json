@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T18:07:40+01:00",
+ "actualizado": "2026-12-19T19:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -32490,7 +32490,32 @@
     "mliga",
     "mliga3"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    0,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "9'",
+     "seg": 497,
+     "j": "Roberto Fernández",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45'+1'",
+     "seg": 2700,
+     "j": "Copete",
+     "lado": "V",
+     "pen": false,
+     "pp": true
+    }
+   ]
   },
   {
    "id": "2627-2-19-ceu-eib",
@@ -32505,7 +32530,32 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    0,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "23'",
+     "seg": 1335,
+     "j": "Jon Magunacelaya",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "65'",
+     "seg": 3876,
+     "j": "Javier Martón",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-17-alcorcon-rayo-majadahonda",
@@ -32524,7 +32574,50 @@
    "localAbbr": "ALC",
    "visitanteAbbr": "MAJ",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    4,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "3'",
+     "seg": 180,
+     "j": "Lancho",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "19'",
+     "seg": 1140,
+     "j": "Irurita",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "41'",
+     "seg": 2460,
+     "j": "Omar",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "45+3'",
+     "seg": 2718,
+     "j": "Omar",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-17-real-zaragoza-hercules",
@@ -32544,7 +32637,59 @@
    "provisional": false,
    "localAbbr": "ZAR",
    "visitanteAbbr": "HER",
-   "etiqueta": "Grupo 2"
+   "etiqueta": "Grupo 2",
+   "marcador": [
+    5,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "7'",
+     "seg": 420,
+     "j": "Miki",
+     "lado": "L",
+     "pen": false,
+     "pp": true
+    },
+    {
+     "t": "g",
+     "min": "31'",
+     "seg": 1860,
+     "j": "Pau",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "52'",
+     "seg": 3120,
+     "j": "Pau",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "69'",
+     "seg": 4140,
+     "j": "Saidu",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'",
+     "seg": 5400,
+     "j": "Diego",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-17-osa-vil",
@@ -33182,6 +33327,16 @@
      29
     ],
     [
+     "vil",
+     17,
+     8,
+     3,
+     6,
+     28,
+     21,
+     27
+    ],
+    [
      "rso",
      17,
      8,
@@ -33199,16 +33354,6 @@
      4,
      26,
      17,
-     24
-    ],
-    [
-     "vil",
-     16,
-     7,
-     3,
-     6,
-     26,
-     20,
      24
     ],
     [
@@ -33253,12 +33398,12 @@
     ],
     [
      "osa",
-     16,
+     17,
      5,
      4,
-     7,
-     16,
-     29,
+     8,
+     17,
+     31,
      19
     ],
     [
@@ -33357,6 +33502,16 @@
      39
     ],
     [
+     "gir",
+     19,
+     10,
+     4,
+     5,
+     31,
+     17,
+     34
+    ],
+    [
      "eib",
      19,
      9,
@@ -33377,16 +33532,6 @@
      32
     ],
     [
-     "gir",
-     18,
-     9,
-     4,
-     5,
-     30,
-     17,
-     31
-    ],
-    [
      "mll",
      18,
      8,
@@ -33397,24 +33542,24 @@
      31
     ],
     [
-     "bur",
-     18,
+     "cor",
+     19,
      9,
      3,
-     6,
-     25,
-     24,
+     7,
+     37,
+     32,
      30
     ],
     [
-     "cor",
-     18,
+     "bur",
+     19,
      9,
-     2,
+     3,
      7,
-     36,
-     31,
-     29
+     25,
+     25,
+     30
     ],
     [
      "lpa",
@@ -33517,6 +33662,16 @@
      18
     ],
     [
+     "rsb",
+     19,
+     4,
+     5,
+     10,
+     22,
+     33,
+     17
+    ],
+    [
      "clb",
      18,
      3,
@@ -33524,16 +33679,6 @@
      8,
      23,
      31,
-     16
-    ],
-    [
-     "rsb",
-     18,
-     4,
-     4,
-     10,
-     21,
-     32,
      16
     ],
     [
@@ -34187,18 +34332,29 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 16",
+     "tras": "Jornada 17",
      "filas": [
       [
        "real-zaragoza",
-       16,
-       11,
+       17,
+       12,
        4,
        1,
-       31,
+       36,
        13,
-       37,
+       40,
        "Real Zaragoza"
+      ],
+      [
+       "alcorcon",
+       17,
+       8,
+       8,
+       1,
+       36,
+       15,
+       32,
+       "Alcorcón"
       ],
       [
        "cartagena",
@@ -34210,17 +34366,6 @@
        16,
        31,
        "Cartagena"
-      ],
-      [
-       "alcorcon",
-       16,
-       7,
-       8,
-       1,
-       32,
-       15,
-       29,
-       "Alcorcón"
       ],
       [
        "real-murcia",
@@ -34257,12 +34402,12 @@
       ],
       [
        "hercules",
-       16,
+       17,
        7,
        3,
-       6,
+       7,
        17,
-       19,
+       24,
        24,
        "Hércules"
       ],
@@ -34300,17 +34445,6 @@
        "UE Sant Andreu"
       ],
       [
-       "atletico-madrileno",
-       17,
-       5,
-       6,
-       6,
-       26,
-       26,
-       21,
-       "Atlético Madrileño"
-      ],
-      [
        "real-madrid-castilla",
        16,
        5,
@@ -34333,15 +34467,15 @@
        "SD Huesca"
       ],
       [
-       "algeciras-cf",
+       "atletico-madrileno",
        17,
        5,
-       4,
-       8,
-       22,
-       28,
-       19,
-       "Algeciras CF"
+       6,
+       6,
+       26,
+       26,
+       21,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -34353,6 +34487,17 @@
        27,
        19,
        "CE Europa"
+      ],
+      [
+       "algeciras-cf",
+       17,
+       5,
+       4,
+       8,
+       22,
+       28,
+       19,
+       "Algeciras CF"
       ],
       [
        "gimnastic-de-tarragona",
@@ -34389,12 +34534,12 @@
       ],
       [
        "rayo-majadahonda",
-       16,
+       17,
        3,
        2,
+       12,
        11,
-       11,
-       20,
+       24,
        11,
        "Rayo Majadahonda"
       ],
@@ -34816,9 +34961,51 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-19T18:07:40+01:00",
-  "cambio": "2026-12-19T18:07:40+01:00",
+  "comprobado": "2026-12-19T19:07:42+01:00",
+  "cambio": "2026-12-19T19:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-19T19:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 4,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Valencia CF 0-2 RCD Espanyol",
+     "Resultado: AD Ceuta FC 0-2 SD Eibar",
+     "Resultado: Alcorcón 4-0 Rayo Majadahonda",
+     "Resultado: Real Zaragoza 5-0 Hércules"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-17-val-esp",
+       "t": "Valencia CF 0-2 RCD Espanyol"
+      },
+      {
+       "id": "2627-2-19-ceu-eib",
+       "t": "AD Ceuta FC 0-2 SD Eibar"
+      },
+      {
+       "id": "2627-5-17-alcorcon-rayo-majadahonda",
+       "t": "Alcorcón 4-0 Rayo Majadahonda"
+      },
+      {
+       "id": "2627-5-17-real-zaragoza-hercules",
+       "t": "Real Zaragoza 5-0 Hércules"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-19T18:07:40+01:00",
     "nuevos": 0,
@@ -35254,22 +35441,6 @@
        "t": "Atlético Madrileño 1-1 Algeciras CF"
       }
      ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-18T21:07:51+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 19,
-    "items": {
-     "resultados": [],
      "canales": [],
      "horas": [],
      "nuevos": []
