@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T19:23:29+01:00",
+ "actualizado": "2026-12-19T20:07:40+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -33501,14 +33501,14 @@
      39
     ],
     [
-     "gir",
+     "bur",
      19,
      10,
-     4,
-     5,
-     31,
-     17,
-     34
+     3,
+     6,
+     27,
+     25,
+     33
     ],
     [
      "eib",
@@ -33541,6 +33541,16 @@
      32
     ],
     [
+     "gir",
+     19,
+     9,
+     4,
+     6,
+     31,
+     19,
+     31
+    ],
+    [
      "mll",
      18,
      8,
@@ -33549,16 +33559,6 @@
      20,
      11,
      31
-    ],
-    [
-     "bur",
-     19,
-     9,
-     3,
-     7,
-     25,
-     25,
-     30
     ],
     [
      "lpa",
@@ -34106,7 +34106,7 @@
   "5": {
    "grupos": {
     "Grupo 1": {
-     "tras": "Jornada 16",
+     "tras": "Jornada 17",
      "filas": [
       [
        "cd-lugo",
@@ -34331,7 +34331,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 16",
+     "tras": "Jornada 17",
      "filas": [
       [
        "real-zaragoza",
@@ -34444,17 +34444,6 @@
        "UE Sant Andreu"
       ],
       [
-       "atletico-madrileno",
-       17,
-       5,
-       6,
-       6,
-       26,
-       26,
-       21,
-       "Atlético Madrileño"
-      ],
-      [
        "real-madrid-castilla",
        16,
        5,
@@ -34477,15 +34466,15 @@
        "SD Huesca"
       ],
       [
-       "algeciras-cf",
+       "atletico-madrileno",
        17,
        5,
-       4,
-       8,
-       22,
-       28,
-       19,
-       "Algeciras CF"
+       6,
+       6,
+       26,
+       26,
+       21,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -34497,6 +34486,17 @@
        27,
        19,
        "CE Europa"
+      ],
+      [
+       "algeciras-cf",
+       17,
+       5,
+       4,
+       8,
+       22,
+       28,
+       19,
+       "Algeciras CF"
       ],
       [
        "gimnastic-de-tarragona",
@@ -34532,17 +34532,6 @@
        "CD Teruel"
       ],
       [
-       "juventud-torremolinos",
-       16,
-       2,
-       5,
-       9,
-       15,
-       28,
-       11,
-       "Juventud Torremolinos"
-      ],
-      [
        "rayo-majadahonda",
        17,
        3,
@@ -34552,6 +34541,17 @@
        24,
        11,
        "Rayo Majadahonda"
+      ],
+      [
+       "juventud-torremolinos",
+       16,
+       2,
+       5,
+       9,
+       15,
+       28,
+       11,
+       "Juventud Torremolinos"
       ]
      ]
     }
@@ -34960,9 +34960,28 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-19T19:23:29+01:00",
-  "cambio": "2026-12-19T19:23:29+01:00",
+  "comprobado": "2026-12-19T20:07:40+01:00",
+  "cambio": "2026-12-19T20:07:40+01:00",
   "historial": [
+   {
+    "hora": "2026-12-19T20:07:40+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-19T19:23:29+01:00",
     "nuevos": 0,
@@ -35415,24 +35434,6 @@
     "tablas": [],
     "detalle": [],
     "avisos": 19,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-18T23:07:44+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 6,
     "items": {
      "resultados": [],
      "canales": [],
