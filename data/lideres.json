@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T21:09:49+00:00",
+ "actualizado": "2026-12-19T00:09:39+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -2001,14 +2001,6 @@
      "pj": null
     },
     {
-     "id": "fm46361",
-     "j": "Gómez",
-     "eq": "Unionistas",
-     "grupo": "Grupo 1",
-     "v": 7,
-     "pj": null
-    },
-    {
      "id": "fm45637",
      "j": "Escudero",
      "eq": "Extremadura",
@@ -2025,10 +2017,10 @@
      "pj": null
     },
     {
-     "id": "fm46189",
-     "j": "Berlanga",
-     "eq": "Alcorcón",
-     "grupo": "Grupo 2",
+     "id": "fm46361",
+     "j": "Gómez",
+     "eq": "Unionistas",
+     "grupo": "Grupo 1",
      "v": 7,
      "pj": null
     },
@@ -2057,9 +2049,25 @@
      "pj": null
     },
     {
+     "id": "fm46189",
+     "j": "Berlanga",
+     "eq": "Alcorcón",
+     "grupo": "Grupo 2",
+     "v": 7,
+     "pj": null
+    },
+    {
      "id": "fm45916",
      "j": "Gallar",
      "eq": "Lugo",
+     "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm56899",
+     "j": "Burgos",
+     "eq": "Extremadura",
      "grupo": "Grupo 1",
      "v": 6,
      "pj": null
@@ -2081,10 +2089,10 @@
      "pj": null
     },
     {
-     "id": "fm56899",
-     "j": "Burgos",
-     "eq": "Extremadura",
-     "grupo": "Grupo 1",
+     "id": "fm51836",
+     "j": "Marcos",
+     "eq": "Cartagena",
+     "grupo": "Grupo 2",
      "v": 6,
      "pj": null
     },
@@ -2092,22 +2100,6 @@
      "id": "fm50356",
      "j": "Fofana",
      "eq": "Villarreal B",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm45554",
-     "j": "Flakus",
-     "eq": "Murcia",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm48072",
-     "j": "Alexis",
-     "eq": "Sant Andreu",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
@@ -2129,17 +2121,33 @@
      "pj": null
     },
     {
-     "id": "fm51836",
-     "j": "Marcos",
-     "eq": "Cartagena",
+     "id": "fm48072",
+     "j": "Alexis",
+     "eq": "Sant Andreu",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
     },
     {
-     "id": "fm45925",
-     "j": "Pau",
-     "eq": "Unionistas",
+     "id": "fm45554",
+     "j": "Flakus",
+     "eq": "Murcia",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm45910",
+     "j": "Ortiz",
+     "eq": "Ibiza",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm47803",
+     "j": "Osama",
+     "eq": "Cacereño",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null
@@ -2161,14 +2169,6 @@
      "pj": null
     },
     {
-     "id": "fm47803",
-     "j": "Osama",
-     "eq": "Cacereño",
-     "grupo": "Grupo 1",
-     "v": 5,
-     "pj": null
-    },
-    {
      "id": "fm48676",
      "j": "Guerrero",
      "eq": "Fabril",
@@ -2177,9 +2177,9 @@
      "pj": null
     },
     {
-     "id": "fm46717",
-     "j": "Chiqui",
-     "eq": "Lugo",
+     "id": "fm45611",
+     "j": "Sofiane",
+     "eq": "Mérida",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null
