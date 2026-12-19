@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T19:07:42+01:00",
+ "actualizado": "2026-12-19T19:23:29+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -32574,7 +32574,6 @@
    "localAbbr": "ALC",
    "visitanteAbbr": "MAJ",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     4,
     0
@@ -33332,7 +33331,7 @@
      8,
      3,
      6,
-     28,
+     29,
      21,
      27
     ],
@@ -33403,7 +33402,7 @@
      4,
      8,
      17,
-     31,
+     32,
      19
     ],
     [
@@ -33532,6 +33531,16 @@
      32
     ],
     [
+     "cor",
+     19,
+     10,
+     2,
+     7,
+     38,
+     32,
+     32
+    ],
+    [
      "mll",
      18,
      8,
@@ -33540,16 +33549,6 @@
      20,
      11,
      31
-    ],
-    [
-     "cor",
-     19,
-     9,
-     3,
-     7,
-     37,
-     32,
-     30
     ],
     [
      "bur",
@@ -33662,16 +33661,6 @@
      18
     ],
     [
-     "rsb",
-     19,
-     4,
-     5,
-     10,
-     22,
-     33,
-     17
-    ],
-    [
      "clb",
      18,
      3,
@@ -33679,6 +33668,16 @@
      8,
      23,
      31,
+     16
+    ],
+    [
+     "rsb",
+     19,
+     4,
+     4,
+     11,
+     22,
+     34,
      16
     ],
     [
@@ -34107,7 +34106,7 @@
   "5": {
    "grupos": {
     "Grupo 1": {
-     "tras": "Jornada 17",
+     "tras": "Jornada 16",
      "filas": [
       [
        "cd-lugo",
@@ -34332,7 +34331,7 @@
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 17",
+     "tras": "Jornada 16",
      "filas": [
       [
        "real-zaragoza",
@@ -34445,6 +34444,17 @@
        "UE Sant Andreu"
       ],
       [
+       "atletico-madrileno",
+       17,
+       5,
+       6,
+       6,
+       26,
+       26,
+       21,
+       "Atlético Madrileño"
+      ],
+      [
        "real-madrid-castilla",
        16,
        5,
@@ -34467,15 +34477,15 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
+       "algeciras-cf",
        17,
        5,
-       6,
-       6,
-       26,
-       26,
-       21,
-       "Atlético Madrileño"
+       4,
+       8,
+       22,
+       28,
+       19,
+       "Algeciras CF"
       ],
       [
        "ce-europa",
@@ -34487,17 +34497,6 @@
        27,
        19,
        "CE Europa"
-      ],
-      [
-       "algeciras-cf",
-       17,
-       5,
-       4,
-       8,
-       22,
-       28,
-       19,
-       "Algeciras CF"
       ],
       [
        "gimnastic-de-tarragona",
@@ -34533,17 +34532,6 @@
        "CD Teruel"
       ],
       [
-       "rayo-majadahonda",
-       17,
-       3,
-       2,
-       12,
-       11,
-       24,
-       11,
-       "Rayo Majadahonda"
-      ],
-      [
        "juventud-torremolinos",
        16,
        2,
@@ -34553,6 +34541,17 @@
        28,
        11,
        "Juventud Torremolinos"
+      ],
+      [
+       "rayo-majadahonda",
+       17,
+       3,
+       2,
+       12,
+       11,
+       24,
+       11,
+       "Rayo Majadahonda"
       ]
      ]
     }
@@ -34961,9 +34960,29 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-19T19:07:42+01:00",
-  "cambio": "2026-12-19T19:07:42+01:00",
+  "comprobado": "2026-12-19T19:23:29+01:00",
+  "cambio": "2026-12-19T19:23:29+01:00",
   "historial": [
+   {
+    "hora": "2026-12-19T19:23:29+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 19,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-19T19:07:42+01:00",
     "nuevos": 0,
@@ -35416,31 +35435,6 @@
     "avisos": 6,
     "items": {
      "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-18T22:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 1,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Atlético Madrileño 1-1 Algeciras CF"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-5-17-atletico-madrileno-algeciras-cf",
-       "t": "Atlético Madrileño 1-1 Algeciras CF"
-      }
-     ],
      "canales": [],
      "horas": [],
      "nuevos": []
