@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T23:05:30+01:00",
+ "actualizado": "2026-12-20T00:07:40+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -33162,7 +33162,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    3,
+    0
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-2-19-alm-vll",
@@ -34536,13 +34541,13 @@
      "filas": [
       [
        "cd-lugo",
-       16,
-       11,
+       17,
+       12,
        3,
        2,
-       26,
-       14,
-       36,
+       29,
+       16,
+       39,
        "CD Lugo"
       ],
       [
@@ -34656,17 +34661,6 @@
        "Racing Ferrol"
       ],
       [
-       "barakaldo-cf",
-       15,
-       5,
-       6,
-       4,
-       15,
-       15,
-       21,
-       "Barakaldo CF"
-      ],
-      [
        "cd-coria",
        17,
        5,
@@ -34676,6 +34670,17 @@
        26,
        21,
        "CD Coria"
+      ],
+      [
+       "barakaldo-cf",
+       16,
+       5,
+       6,
+       5,
+       17,
+       18,
+       21,
+       "Barakaldo CF"
       ],
       [
        "cultural-leonesa",
@@ -35386,9 +35391,34 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-19T23:05:30+01:00",
-  "cambio": "2026-12-19T23:05:30+01:00",
+  "comprobado": "2026-12-20T00:07:40+01:00",
+  "cambio": "2026-12-20T00:07:40+01:00",
   "historial": [
+   {
+    "hora": "2026-12-20T00:07:40+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 1,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: FC Barcelona 3-0 Real Sociedad"
+    ],
+    "avisos": 28,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-17-bar-rso",
+       "t": "FC Barcelona 3-0 Real Sociedad"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-19T23:05:30+01:00",
     "nuevos": 0,
@@ -35883,22 +35913,6 @@
    },
    {
     "hora": "2026-12-19T03:06:53+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-19T02:07:42+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
