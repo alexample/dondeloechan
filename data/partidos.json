@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T22:07:45+01:00",
+ "actualizado": "2026-12-19T23:05:30+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -32359,7 +32359,8 @@
     0,
     0
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": []
   },
   {
    "id": "2627-1-17-sev-rac",
@@ -32925,7 +32926,23 @@
    "localAbbr": "CAC",
    "visitanteAbbr": "COR",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    0,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "8'",
+     "seg": 480,
+     "j": "Jacobo",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-17-cultural-leonesa-real-aviles-industrial",
@@ -32945,7 +32962,50 @@
    "provisional": false,
    "localAbbr": "CUL",
    "visitanteAbbr": "AVI",
-   "etiqueta": "Grupo 1"
+   "etiqueta": "Grupo 1",
+   "marcador": [
+    1,
+    3
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "19'",
+     "seg": 1140,
+     "j": "Abelenda",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "38'",
+     "seg": 2280,
+     "j": "Abelenda",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "55'",
+     "seg": 3300,
+     "j": "Bicho",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "82'",
+     "seg": 4920,
+     "j": "Santamaría",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-17-real-jaen-juventud-torremolinos",
@@ -32964,7 +33024,41 @@
    "localAbbr": "JAE",
    "visitanteAbbr": "TOR",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "14'",
+     "seg": 840,
+     "j": "Mauro",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "64'",
+     "seg": 3840,
+     "j": "Krug",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90+6'",
+     "seg": 5436,
+     "j": "Garcés",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-17-ud-ourense-deportivo-fabril",
@@ -32990,7 +33084,32 @@
    "localAbbr": "OUR",
    "visitanteAbbr": "FAB",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite TVG; completo, en FANPLAY TV y FootballClub."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite TVG; completo, en FANPLAY TV y FootballClub.",
+   "marcador": [
+    0,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "84'",
+     "seg": 5040,
+     "j": "Guerrero",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90+4'",
+     "seg": 5424,
+     "j": "Koke",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-17-bar-rso",
@@ -33005,7 +33124,45 @@
     "mliga",
     "mliga3"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "1'",
+     "seg": 34,
+     "j": "Raphinha",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "5'",
+     "seg": 286,
+     "j": "Raphinha",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "38'",
+     "seg": 2270,
+     "j": "Gerard Martín",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "51'",
+     "seg": 3025,
+     "j": "João Cancelo",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-19-alm-vll",
@@ -33022,7 +33179,50 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    3
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "7'",
+     "seg": 386,
+     "j": "Adrián Arnun",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "9'",
+     "seg": 517,
+     "j": "Adrián Arnun",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "17'",
+     "seg": 980,
+     "j": "Adrián Arnun",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "78'",
+     "seg": 4663,
+     "j": "Sergio Arribas",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-17-cd-lugo-barakaldo-cf",
@@ -33042,7 +33242,59 @@
    "provisional": false,
    "localAbbr": "LUG",
    "visitanteAbbr": "BAR",
-   "etiqueta": "Grupo 1"
+   "etiqueta": "Grupo 1",
+   "marcador": [
+    3,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "36'",
+     "seg": 2160,
+     "j": "Godoy",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "42'",
+     "seg": 2520,
+     "j": "Chiqui",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "62'",
+     "seg": 3720,
+     "j": "Xemi",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "71'",
+     "seg": 4260,
+     "j": "Trigueros",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "81'",
+     "seg": 4860,
+     "j": "Costa",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-17-cd-teruel-cartagena",
@@ -33455,7 +33707,7 @@
      17,
      0,
      1,
-     70,
+     71,
      18,
      51
     ],
@@ -33516,7 +33768,7 @@
      1,
      9,
      28,
-     36,
+     37,
      25
     ],
     [
@@ -33670,7 +33922,7 @@
      12,
      3,
      4,
-     33,
+     34,
      21,
      39
     ],
@@ -33741,7 +33993,7 @@
      4,
      7,
      31,
-     26,
+     27,
      28
     ],
     [
@@ -34280,7 +34532,7 @@
   "5": {
    "grupos": {
     "Grupo 1": {
-     "tras": "Jornada 16",
+     "tras": "Jornada 17",
      "filas": [
       [
        "cd-lugo",
@@ -34317,13 +34569,13 @@
       ],
       [
        "real-aviles-industrial",
-       16,
-       7,
+       17,
+       8,
        3,
        6,
-       29,
-       23,
+       32,
        24,
+       27,
        "Real Avilés Industrial"
       ],
       [
@@ -34415,13 +34667,24 @@
        "Barakaldo CF"
       ],
       [
-       "cultural-leonesa",
-       16,
-       5,
+       "cd-coria",
+       17,
        5,
        6,
+       6,
+       25,
+       26,
+       21,
+       "CD Coria"
+      ],
+      [
+       "cultural-leonesa",
        17,
-       14,
+       5,
+       5,
+       7,
+       18,
+       17,
        20,
        "Cultural Leonesa"
       ],
@@ -34437,26 +34700,26 @@
        "Zamora"
       ],
       [
-       "cp-cacereno",
-       16,
+       "deportivo-fabril",
+       17,
        5,
        4,
-       7,
-       13,
-       18,
+       8,
+       22,
+       28,
        19,
-       "CP Cacereño"
+       "Deportivo Fabril"
       ],
       [
-       "cd-coria",
-       16,
+       "cp-cacereno",
+       17,
+       5,
        4,
-       6,
-       6,
-       24,
-       26,
-       18,
-       "CD Coria"
+       8,
+       13,
+       19,
+       19,
+       "CP Cacereño"
       ],
       [
        "unionistas-de-salamanca",
@@ -34468,17 +34731,6 @@
        25,
        17,
        "Unionistas de Salamanca"
-      ],
-      [
-       "deportivo-fabril",
-       16,
-       4,
-       4,
-       8,
-       20,
-       28,
-       16,
-       "Deportivo Fabril"
       ],
       [
        "arenas-club",
@@ -34493,19 +34745,19 @@
       ],
       [
        "ud-ourense",
-       16,
+       17,
        2,
        3,
-       11,
+       12,
        8,
-       27,
+       29,
        9,
        "UD Ourense"
       ]
      ]
     },
     "Grupo 2": {
-     "tras": "Jornada 16",
+     "tras": "Jornada 17",
      "filas": [
       [
        "real-zaragoza",
@@ -34597,12 +34849,12 @@
       ],
       [
        "real-jaen",
-       16,
+       17,
        6,
        5,
-       5,
-       26,
-       28,
+       6,
+       27,
+       30,
        23,
        "Real Jaén"
       ],
@@ -34616,17 +34868,6 @@
        23,
        22,
        "UE Sant Andreu"
-      ],
-      [
-       "atletico-madrileno",
-       17,
-       5,
-       6,
-       6,
-       26,
-       26,
-       21,
-       "Atlético Madrileño"
       ],
       [
        "real-madrid-castilla",
@@ -34651,15 +34892,15 @@
        "SD Huesca"
       ],
       [
-       "algeciras-cf",
+       "atletico-madrileno",
        17,
        5,
-       4,
-       8,
-       22,
-       28,
-       19,
-       "Algeciras CF"
+       6,
+       6,
+       26,
+       26,
+       21,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -34671,6 +34912,17 @@
        27,
        19,
        "CE Europa"
+      ],
+      [
+       "algeciras-cf",
+       17,
+       5,
+       4,
+       8,
+       22,
+       28,
+       19,
+       "Algeciras CF"
       ],
       [
        "gimnastic-de-tarragona",
@@ -34695,6 +34947,17 @@
        "Águilas FC"
       ],
       [
+       "juventud-torremolinos",
+       17,
+       3,
+       5,
+       9,
+       17,
+       29,
+       14,
+       "Juventud Torremolinos"
+      ],
+      [
        "cd-teruel",
        16,
        2,
@@ -34704,17 +34967,6 @@
        22,
        12,
        "CD Teruel"
-      ],
-      [
-       "juventud-torremolinos",
-       16,
-       2,
-       5,
-       9,
-       15,
-       28,
-       11,
-       "Juventud Torremolinos"
       ],
       [
        "rayo-majadahonda",
@@ -35134,9 +35386,61 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-19T22:07:45+01:00",
-  "cambio": "2026-12-19T22:07:45+01:00",
+  "comprobado": "2026-12-19T23:05:30+01:00",
+  "cambio": "2026-12-19T23:05:30+01:00",
   "historial": [
+   {
+    "hora": "2026-12-19T23:05:30+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 6,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: UD Almería 1-3 Real Valladolid",
+     "Resultado: CP Cacereño 0-1 CD Coria",
+     "Resultado: Cultural Leonesa 1-3 Real Avilés Industrial",
+     "Resultado: UD Ourense 0-2 Deportivo Fabril",
+     "Resultado: Real Jaén 1-2 Juventud Torremolinos",
+     "Resultado: CD Lugo 3-2 Barakaldo CF"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-2-19-alm-vll",
+       "t": "UD Almería 1-3 Real Valladolid"
+      },
+      {
+       "id": "2627-5-17-cp-cacereno-cd-coria",
+       "t": "CP Cacereño 0-1 CD Coria"
+      },
+      {
+       "id": "2627-5-17-cultural-leonesa-real-aviles-industrial",
+       "t": "Cultural Leonesa 1-3 Real Avilés Industrial"
+      },
+      {
+       "id": "2627-5-17-ud-ourense-deportivo-fabril",
+       "t": "UD Ourense 0-2 Deportivo Fabril"
+      },
+      {
+       "id": "2627-5-17-real-jaen-juventud-torremolinos",
+       "t": "Real Jaén 1-2 Juventud Torremolinos"
+      },
+      {
+       "id": "2627-5-17-cd-lugo-barakaldo-cf",
+       "t": "CD Lugo 3-2 Barakaldo CF"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-19T22:07:45+01:00",
     "nuevos": 0,
@@ -35595,22 +35899,6 @@
    },
    {
     "hora": "2026-12-19T02:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-19T01:07:46+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
