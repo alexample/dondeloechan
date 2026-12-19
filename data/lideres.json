@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T00:09:39+00:00",
+ "actualizado": "2026-12-19T03:09:51+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -2001,6 +2001,14 @@
      "pj": null
     },
     {
+     "id": "fm46361",
+     "j": "Gómez",
+     "eq": "Unionistas",
+     "grupo": "Grupo 1",
+     "v": 7,
+     "pj": null
+    },
+    {
      "id": "fm45637",
      "j": "Escudero",
      "eq": "Extremadura",
@@ -2012,14 +2020,6 @@
      "id": "fm48561",
      "j": "Unzueta",
      "eq": "Mirandés",
-     "grupo": "Grupo 1",
-     "v": 7,
-     "pj": null
-    },
-    {
-     "id": "fm46361",
-     "j": "Gómez",
-     "eq": "Unionistas",
      "grupo": "Grupo 1",
      "v": 7,
      "pj": null
@@ -2057,9 +2057,17 @@
      "pj": null
     },
     {
-     "id": "fm45916",
-     "j": "Gallar",
-     "eq": "Lugo",
+     "id": "fm48373",
+     "j": "Rubi",
+     "eq": "Arenas",
+     "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm45309",
+     "j": "Martín",
+     "eq": "Fabril",
      "grupo": "Grupo 1",
      "v": 6,
      "pj": null
@@ -2073,17 +2081,9 @@
      "pj": null
     },
     {
-     "id": "fm48373",
-     "j": "Rubi",
-     "eq": "Arenas",
-     "grupo": "Grupo 1",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm45309",
-     "j": "Martín",
-     "eq": "Fabril",
+     "id": "fm45916",
+     "j": "Gallar",
+     "eq": "Lugo",
      "grupo": "Grupo 1",
      "v": 6,
      "pj": null
@@ -2113,16 +2113,16 @@
      "pj": null
     },
     {
-     "id": "fm61652",
-     "j": "Bermejo",
+     "id": "fm48072",
+     "j": "Alexis",
      "eq": "Sant Andreu",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
     },
     {
-     "id": "fm48072",
-     "j": "Alexis",
+     "id": "fm61652",
+     "j": "Bermejo",
      "eq": "Sant Andreu",
      "grupo": "Grupo 2",
      "v": 6,
@@ -2145,6 +2145,14 @@
      "pj": null
     },
     {
+     "id": "fm46841",
+     "j": "Delgado",
+     "eq": "C Leonesa",
+     "grupo": "Grupo 1",
+     "v": 5,
+     "pj": null
+    },
+    {
      "id": "fm47803",
      "j": "Osama",
      "eq": "Cacereño",
@@ -2153,17 +2161,9 @@
      "pj": null
     },
     {
-     "id": "fm61101",
-     "j": "Hallsson",
-     "eq": "Mérida",
-     "grupo": "Grupo 1",
-     "v": 5,
-     "pj": null
-    },
-    {
-     "id": "fm46841",
-     "j": "Delgado",
-     "eq": "C Leonesa",
+     "id": "fm46717",
+     "j": "Chiqui",
+     "eq": "Lugo",
      "grupo": "Grupo 1",
      "v": 5,
      "pj": null
