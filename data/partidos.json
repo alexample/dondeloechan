@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T09:07:45+01:00",
+ "actualizado": "2026-12-20T11:07:40+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34875,17 +34875,6 @@
        "UE Sant Andreu"
       ],
       [
-       "atletico-madrileno",
-       17,
-       5,
-       6,
-       6,
-       26,
-       26,
-       21,
-       "Atlético Madrileño"
-      ],
-      [
        "real-madrid-castilla",
        16,
        5,
@@ -34908,15 +34897,15 @@
        "SD Huesca"
       ],
       [
-       "algeciras-cf",
+       "atletico-madrileno",
        17,
        5,
-       4,
-       8,
-       22,
-       28,
-       19,
-       "Algeciras CF"
+       6,
+       6,
+       26,
+       26,
+       21,
+       "Atlético Madrileño"
       ],
       [
        "ce-europa",
@@ -34928,6 +34917,17 @@
        27,
        19,
        "CE Europa"
+      ],
+      [
+       "algeciras-cf",
+       17,
+       5,
+       4,
+       8,
+       22,
+       28,
+       19,
+       "Algeciras CF"
       ],
       [
        "gimnastic-de-tarragona",
@@ -35391,9 +35391,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-20T10:07:43+01:00",
-  "cambio": "2026-12-20T09:07:45+01:00",
+  "comprobado": "2026-12-20T11:07:40+01:00",
+  "cambio": "2026-12-20T11:07:40+01:00",
   "historial": [
+   {
+    "hora": "2026-12-20T11:07:40+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-20T10:07:43+01:00",
     "nuevos": 0,
@@ -35896,25 +35914,6 @@
     "resultados": 0,
     "tablas": [
      "Primera"
-    ],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-19T14:07:41+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda"
     ],
     "detalle": [],
     "avisos": 6,
