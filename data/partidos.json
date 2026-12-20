@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T15:07:42+01:00",
+ "actualizado": "2026-12-20T16:07:40+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -33424,7 +33424,59 @@
    "canales": [
     "daznll"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    3,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "3'",
+     "seg": 171,
+     "j": "Adrián Niño",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "23'",
+     "seg": 1328,
+     "j": "Alfonso Herrero",
+     "lado": "L",
+     "pen": false,
+     "pp": true
+    },
+    {
+     "t": "g",
+     "min": "50'",
+     "seg": 2984,
+     "j": "Adrià Pedrosa",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "52'",
+     "seg": 3070,
+     "j": "Jorge de Frutos",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "82'",
+     "seg": 4885,
+     "j": "Adrián Niño",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-19-alb-mll",
@@ -33460,7 +33512,32 @@
      "how": "Gratis por internet, en su web o aplicación."
     }
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "24'",
+     "seg": 1409,
+     "j": "Josep Cerdà",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "87'",
+     "seg": 5178,
+     "j": "Agus Medina",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-17-antequera-aguilas-fc",
@@ -33865,6 +33942,16 @@
      21
     ],
     [
+     "ray",
+     17,
+     6,
+     3,
+     8,
+     21,
+     32,
+     21
+    ],
+    [
      "rac",
      17,
      6,
@@ -33882,16 +33969,6 @@
      5,
      20,
      24,
-     19
-    ],
-    [
-     "ray",
-     17,
-     5,
-     4,
-     8,
-     19,
-     31,
      19
     ],
     [
@@ -33958,11 +34035,11 @@
      "mal",
      17,
      0,
-     6,
-     11,
-     14,
-     41,
-     6
+     5,
+     12,
+     15,
+     43,
+     5
     ]
    ]
   },
@@ -33990,16 +34067,6 @@
      39
     ],
     [
-     "mll",
-     19,
-     9,
-     7,
-     3,
-     21,
-     11,
-     34
-    ],
-    [
      "bur",
      19,
      10,
@@ -34017,6 +34084,16 @@
      5,
      28,
      19,
+     32
+    ],
+    [
+     "mll",
+     19,
+     8,
+     8,
+     3,
+     21,
+     12,
      32
     ],
     [
@@ -34143,11 +34220,11 @@
      "alb",
      19,
      5,
-     3,
-     11,
-     21,
+     4,
+     10,
+     22,
      29,
-     18
+     19
     ],
     [
      "rsb",
@@ -35449,9 +35526,40 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-20T15:07:42+01:00",
-  "cambio": "2026-12-20T15:07:42+01:00",
+  "comprobado": "2026-12-20T16:07:40+01:00",
+  "cambio": "2026-12-20T16:07:40+01:00",
   "historial": [
+   {
+    "hora": "2026-12-20T16:07:40+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 2,
+    "tablas": [
+     "Primera",
+     "Segunda"
+    ],
+    "detalle": [
+     "Resultado: Rayo Vallecano 3-2 Málaga CF",
+     "Resultado: Albacete BP 1-1 RCD Mallorca"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-17-ray-mal",
+       "t": "Rayo Vallecano 3-2 Málaga CF"
+      },
+      {
+       "id": "2627-2-19-alb-mll",
+       "t": "Albacete BP 1-1 RCD Mallorca"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-20T15:07:42+01:00",
     "nuevos": 0,
@@ -35920,26 +36028,6 @@
     ],
     "detalle": [],
     "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-19T19:23:29+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 19,
     "items": {
      "resultados": [],
      "canales": [],
