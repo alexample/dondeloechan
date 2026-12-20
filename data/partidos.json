@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T17:07:44+01:00",
+ "actualizado": "2026-12-20T18:07:44+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -33575,7 +33575,12 @@
    "localAbbr": "ARE",
    "visitanteAbbr": "UNI",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    2,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-17-sd-huesca-real-madrid-castilla",
@@ -33613,7 +33618,27 @@
     "mplus7",
     "orange1"
    ],
-   "provisional": false
+   "provisional": false,
+   "goles": [
+    {
+     "t": "g",
+     "min": "45'+2'",
+     "seg": 2700,
+     "j": "Marcos Llorente",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "84'",
+     "seg": 5020,
+     "j": "Dávid Hancko",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-19-ten-ovi",
@@ -33867,7 +33892,7 @@
      12,
      2,
      4,
-     38,
+     39,
      22,
      38
     ],
@@ -33998,7 +34023,7 @@
      8,
      7,
      14,
-     20,
+     21,
      14
     ],
     [
@@ -34863,24 +34888,24 @@
       ],
       [
        "unionistas-de-salamanca",
-       16,
+       17,
        5,
-       2,
+       3,
        9,
-       17,
-       25,
-       17,
+       19,
+       27,
+       18,
        "Unionistas de Salamanca"
       ],
       [
        "arenas-club",
-       16,
+       17,
        3,
-       5,
+       6,
        8,
+       17,
+       34,
        15,
-       32,
-       14,
        "Arenas Club"
       ],
       [
@@ -35526,9 +35551,35 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-20T17:07:44+01:00",
-  "cambio": "2026-12-20T17:07:44+01:00",
+  "comprobado": "2026-12-20T18:07:44+01:00",
+  "cambio": "2026-12-20T18:07:44+01:00",
   "historial": [
+   {
+    "hora": "2026-12-20T18:07:44+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 1,
+    "tablas": [
+     "Primera",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Arenas Club 2-2 Unionistas de Salamanca"
+    ],
+    "avisos": 28,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-17-arenas-club-unionistas-de-salamanca",
+       "t": "Arenas Club 2-2 Unionistas de Salamanca"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-20T17:07:44+01:00",
     "nuevos": 0,
@@ -35993,43 +36044,6 @@
     "avisos": 19,
     "items": {
      "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-19T21:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 3,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: CA Osasuna 1-3 Villarreal CF",
-     "Resultado: Burgos CF 3-1 Girona FC",
-     "Resultado: Real Sociedad B 2-2 Córdoba CF"
-    ],
-    "avisos": 19,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-17-osa-vil",
-       "t": "CA Osasuna 1-3 Villarreal CF"
-      },
-      {
-       "id": "2627-2-19-bur-gir",
-       "t": "Burgos CF 3-1 Girona FC"
-      },
-      {
-       "id": "2627-2-19-rsb-cor",
-       "t": "Real Sociedad B 2-2 Córdoba CF"
-      }
-     ],
      "canales": [],
      "horas": [],
      "nuevos": []
