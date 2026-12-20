@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T22:07:41+01:00",
+ "actualizado": "2026-12-20T23:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34097,7 +34097,32 @@
    "provisional": false,
    "localAbbr": "VIB",
    "visitanteAbbr": "SAN",
-   "etiqueta": "Grupo 2"
+   "etiqueta": "Grupo 2",
+   "marcador": [
+    1,
+    1
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "1'",
+     "seg": 60,
+     "j": "Barattucci",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "42'",
+     "seg": 2520,
+     "j": "Bermejo",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-17-dep-rma",
@@ -34111,7 +34136,41 @@
    "canales": [
     "daznll"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    0,
+    3
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "20'",
+     "seg": 1172,
+     "j": "Kylian Mbappé",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "65'",
+     "seg": 3898,
+     "j": "Kylian Mbappé",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "78'",
+     "seg": 4670,
+     "j": "Jude Bellingham",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-19-cas-gra",
@@ -34127,7 +34186,23 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "60'",
+     "seg": 3575,
+     "j": "Israel Suero",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-19-clb-eld",
@@ -34179,7 +34254,7 @@
      14,
      1,
      3,
-     45,
+     47,
      14,
      43
     ],
@@ -34290,7 +34365,7 @@
      7,
      6,
      20,
-     25,
+     27,
      19
     ],
     [
@@ -34371,12 +34446,12 @@
     [
      "cas",
      19,
-     13,
-     5,
+     14,
+     4,
      1,
-     34,
+     35,
      6,
-     44
+     46
     ],
     [
      "alm",
@@ -34387,16 +34462,6 @@
      34,
      21,
      39
-    ],
-    [
-     "gra",
-     19,
-     9,
-     6,
-     4,
-     25,
-     18,
-     33
     ],
     [
      "bur",
@@ -34426,6 +34491,16 @@
      3,
      21,
      12,
+     32
+    ],
+    [
+     "gra",
+     19,
+     9,
+     5,
+     5,
+     25,
+     19,
      32
     ],
     [
@@ -35267,13 +35342,13 @@
       ],
       [
        "villarreal-b",
-       16,
+       17,
        7,
-       7,
+       8,
        2,
-       33,
-       21,
-       28,
+       34,
+       22,
+       29,
        "Villarreal B"
       ],
       [
@@ -35321,6 +35396,17 @@
        "Hércules"
       ],
       [
+       "ue-sant-andreu",
+       17,
+       6,
+       5,
+       6,
+       24,
+       24,
+       23,
+       "UE Sant Andreu"
+      ],
+      [
        "real-jaen",
        17,
        6,
@@ -35332,15 +35418,15 @@
        "Real Jaén"
       ],
       [
-       "ue-sant-andreu",
-       16,
+       "sd-huesca",
+       17,
+       5,
        6,
-       4,
        6,
-       23,
-       23,
-       22,
-       "UE Sant Andreu"
+       19,
+       24,
+       21,
+       "SD Huesca"
       ],
       [
        "atletico-madrileno",
@@ -35352,17 +35438,6 @@
        26,
        21,
        "Atlético Madrileño"
-      ],
-      [
-       "sd-huesca",
-       17,
-       5,
-       6,
-       6,
-       19,
-       24,
-       21,
-       "SD Huesca"
       ],
       [
        "gimnastic-de-tarragona",
@@ -35848,9 +35923,46 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-20T22:07:41+01:00",
-  "cambio": "2026-12-20T22:07:41+01:00",
+  "comprobado": "2026-12-20T23:07:46+01:00",
+  "cambio": "2026-12-20T23:07:46+01:00",
   "historial": [
+   {
+    "hora": "2026-12-20T23:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 3,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: RC Deportivo 0-3 Real Madrid",
+     "Resultado: CD Castellón 1-0 Granada CF",
+     "Resultado: Villarreal B 1-1 UE Sant Andreu"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-17-dep-rma",
+       "t": "RC Deportivo 0-3 Real Madrid"
+      },
+      {
+       "id": "2627-2-19-cas-gra",
+       "t": "CD Castellón 1-0 Granada CF"
+      },
+      {
+       "id": "2627-5-17-villarreal-b-ue-sant-andreu",
+       "t": "Villarreal B 1-1 UE Sant Andreu"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-20T22:07:41+01:00",
     "nuevos": 0,
@@ -36340,22 +36452,6 @@
    },
    {
     "hora": "2026-12-20T03:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 19,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-20T02:07:44+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
