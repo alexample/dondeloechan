@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T19:07:47+01:00",
+ "actualizado": "2026-12-20T19:20:03+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34210,6 +34210,16 @@
      28
     ],
     [
+     "spo",
+     19,
+     8,
+     4,
+     7,
+     18,
+     20,
+     28
+    ],
+    [
      "lpa",
      19,
      8,
@@ -34240,16 +34250,6 @@
      25
     ],
     [
-     "spo",
-     18,
-     7,
-     4,
-     7,
-     16,
-     20,
-     25
-    ],
-    [
      "ten",
      19,
      5,
@@ -34271,22 +34271,22 @@
     ],
     [
      "and",
-     18,
+     19,
      6,
-     2,
+     3,
      10,
      24,
      32,
-     20
+     21
     ],
     [
      "leg",
-     18,
+     19,
      5,
      5,
-     8,
+     9,
      20,
-     30,
+     32,
      20
     ],
     [
@@ -34310,6 +34310,16 @@
      17
     ],
     [
+     "cad",
+     19,
+     3,
+     7,
+     9,
+     26,
+     28,
+     16
+    ],
+    [
      "clb",
      18,
      3,
@@ -34318,16 +34328,6 @@
      23,
      31,
      16
-    ],
-    [
-     "cad",
-     18,
-     3,
-     6,
-     9,
-     26,
-     28,
-     15
     ],
     [
      "ceu",
@@ -35599,9 +35599,27 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-20T19:07:47+01:00",
-  "cambio": "2026-12-20T19:07:47+01:00",
+  "comprobado": "2026-12-20T19:20:03+01:00",
+  "cambio": "2026-12-20T19:20:03+01:00",
   "historial": [
+   {
+    "hora": "2026-12-20T19:20:03+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [
+     "Segunda"
+    ],
+    "detalle": [],
+    "avisos": 19,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-20T19:07:47+01:00",
     "nuevos": 0,
@@ -36049,58 +36067,6 @@
       {
        "id": "2627-1-17-bar-rso",
        "t": "FC Barcelona 3-0 Real Sociedad"
-      }
-     ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-19T23:05:30+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 6,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: UD Almería 1-3 Real Valladolid",
-     "Resultado: CP Cacereño 0-1 CD Coria",
-     "Resultado: Cultural Leonesa 1-3 Real Avilés Industrial",
-     "Resultado: UD Ourense 0-2 Deportivo Fabril",
-     "Resultado: Real Jaén 1-2 Juventud Torremolinos",
-     "Resultado: CD Lugo 3-2 Barakaldo CF"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-2-19-alm-vll",
-       "t": "UD Almería 1-3 Real Valladolid"
-      },
-      {
-       "id": "2627-5-17-cp-cacereno-cd-coria",
-       "t": "CP Cacereño 0-1 CD Coria"
-      },
-      {
-       "id": "2627-5-17-cultural-leonesa-real-aviles-industrial",
-       "t": "Cultural Leonesa 1-3 Real Avilés Industrial"
-      },
-      {
-       "id": "2627-5-17-ud-ourense-deportivo-fabril",
-       "t": "UD Ourense 0-2 Deportivo Fabril"
-      },
-      {
-       "id": "2627-5-17-real-jaen-juventud-torremolinos",
-       "t": "Real Jaén 1-2 Juventud Torremolinos"
-      },
-      {
-       "id": "2627-5-17-cd-lugo-barakaldo-cf",
-       "t": "CD Lugo 3-2 Barakaldo CF"
       }
      ],
      "canales": [],
