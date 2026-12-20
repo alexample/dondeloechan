@@ -35391,9 +35391,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-20T12:07:40+01:00",
+  "comprobado": "2026-12-20T13:07:46+01:00",
   "cambio": "2026-12-20T11:07:40+01:00",
   "historial": [
+   {
+    "hora": "2026-12-20T13:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-20T12:07:40+01:00",
     "nuevos": 0,
@@ -35883,38 +35899,6 @@
       {
        "id": "2627-5-17-ponferradina-bilbao-athletic",
        "t": "Ponferradina 0-0 Bilbao Athletic"
-      }
-     ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-19T16:07:46+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 2,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Sevilla FC 4-0 Real Racing Club",
-     "Resultado: CE Sabadell 2-1 UD Las Palmas"
-    ],
-    "avisos": 19,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-17-sev-rac",
-       "t": "Sevilla FC 4-0 Real Racing Club"
-      },
-      {
-       "id": "2627-2-19-sab-lpa",
-       "t": "CE Sabadell 2-1 UD Las Palmas"
       }
      ],
      "canales": [],
