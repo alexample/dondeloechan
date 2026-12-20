@@ -35391,9 +35391,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-20T07:16:27+01:00",
+  "comprobado": "2026-12-20T08:07:47+01:00",
   "cambio": "2026-12-20T07:16:27+01:00",
   "historial": [
+   {
+    "hora": "2026-12-20T08:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-20T07:16:27+01:00",
     "nuevos": 0,
@@ -35900,24 +35916,6 @@
     "tablas": [],
     "detalle": [],
     "avisos": 28,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-19T11:07:41+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 6,
     "items": {
      "resultados": [],
      "canales": [],
