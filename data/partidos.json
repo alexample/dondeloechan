@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T20:07:44+01:00",
+ "actualizado": "2026-12-20T21:07:41+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -33556,7 +33556,6 @@
    "localAbbr": "ANT",
    "visitanteAbbr": "AGU",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     3,
     0
@@ -33805,7 +33804,6 @@
    "localAbbr": "EUR",
    "visitanteAbbr": "NAS",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite Esport3; completo, en FANPLAY TV y FootballClub.",
    "marcador": [
     0,
     1
@@ -33841,7 +33839,41 @@
    "provisional": false,
    "localAbbr": "MER",
    "visitanteAbbr": "EXT",
-   "etiqueta": "Grupo 1"
+   "etiqueta": "Grupo 1",
+   "marcador": [
+    1,
+    2
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "52'",
+     "seg": 3120,
+     "j": "Sandoval",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "82'",
+     "seg": 4920,
+     "j": "Escudero",
+     "lado": "V",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90+7'",
+     "seg": 5442,
+     "j": "Escudero",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-17-pontevedra-mirandes",
@@ -33860,7 +33892,32 @@
    "localAbbr": "PON",
    "visitanteAbbr": "MIR",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "57'",
+     "seg": 3420,
+     "j": "Yelko",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "83'",
+     "seg": 4980,
+     "j": "Mba",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-17-ala-elc",
@@ -33876,7 +33933,32 @@
     "mliga2",
     "mliga3"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    2,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "59'",
+     "seg": 3539,
+     "j": "Toni Martínez",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "71'",
+     "seg": 4214,
+     "j": "Lucas Boyé",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-1-17-get-lev",
@@ -33891,7 +33973,32 @@
     "daznll",
     "daznll2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "90'+1'",
+     "seg": 5400,
+     "j": "Enes Ünal",
+     "lado": "L",
+     "pen": true,
+     "pp": false
+    },
+    {
+     "t": "r",
+     "min": "90'+2'",
+     "seg": 5400,
+     "j": "Nacho Pérez",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-19-and-cad",
@@ -33906,7 +34013,23 @@
     "hyper2",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    1,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "64'",
+     "seg": 3802,
+     "j": "Lautaro De León",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-2-19-spo-leg",
@@ -33921,7 +34044,41 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    3,
+    0
+   ],
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "23'",
+     "seg": 1328,
+     "j": "Gaspar Campos",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "27'",
+     "seg": 1601,
+     "j": "Pablo Vázquez",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "71'",
+     "seg": 4254,
+     "j": "Antonio Casas",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-17-villarreal-b-ue-sant-andreu",
@@ -34019,13 +34176,13 @@
     ],
     [
      "rma",
-     17,
+     18,
      13,
-     1,
+     2,
      3,
      44,
      14,
-     40
+     41
     ],
     [
      "atm",
@@ -34090,12 +34247,12 @@
     [
      "ala",
      17,
+     6,
+     6,
      5,
-     7,
-     5,
-     25,
+     27,
      24,
-     22
+     24
     ],
     [
      "esp",
@@ -34129,13 +34286,13 @@
     ],
     [
      "dep",
-     16,
+     17,
      4,
-     7,
+     8,
      5,
      20,
      24,
-     19
+     20
     ],
     [
      "osa",
@@ -34158,6 +34315,16 @@
      17
     ],
     [
+     "get",
+     17,
+     4,
+     4,
+     9,
+     9,
+     26,
+     16
+    ],
+    [
      "cel",
      17,
      2,
@@ -34171,31 +34338,21 @@
      "lev",
      17,
      2,
-     8,
      7,
-     22,
-     30,
-     14
-    ],
-    [
-     "get",
-     17,
-     3,
-     5,
-     9,
      8,
-     26,
-     14
+     22,
+     31,
+     13
     ],
     [
      "elc",
      17,
      2,
-     7,
-     8,
+     6,
+     9,
      17,
-     26,
-     13
+     28,
+     12
     ],
     [
      "mal",
@@ -34214,13 +34371,13 @@
    "filas": [
     [
      "cas",
-     18,
+     19,
      13,
-     4,
+     5,
      1,
      34,
      6,
-     43
+     44
     ],
     [
      "alm",
@@ -34231,6 +34388,16 @@
      34,
      21,
      39
+    ],
+    [
+     "gra",
+     19,
+     9,
+     6,
+     4,
+     25,
+     18,
+     33
     ],
     [
      "bur",
@@ -34260,16 +34427,6 @@
      3,
      21,
      12,
-     32
-    ],
-    [
-     "gra",
-     18,
-     9,
-     5,
-     4,
-     25,
-     18,
      32
     ],
     [
@@ -34885,6 +35042,28 @@
        "Real Avilés Industrial"
       ],
       [
+       "pontevedra",
+       17,
+       8,
+       3,
+       6,
+       19,
+       19,
+       27,
+       "Pontevedra"
+      ],
+      [
+       "cd-extremadura",
+       17,
+       8,
+       2,
+       7,
+       33,
+       23,
+       26,
+       "CD Extremadura"
+      ],
+      [
        "racing-ferrol",
        17,
        7,
@@ -34897,25 +35076,14 @@
       ],
       [
        "merida",
-       16,
+       17,
        7,
        3,
-       6,
-       24,
-       18,
+       7,
+       25,
+       20,
        24,
        "Mérida"
-      ],
-      [
-       "mirandes",
-       16,
-       7,
-       3,
-       6,
-       20,
-       16,
-       24,
-       "Mirandés"
       ],
       [
        "real-union",
@@ -34929,6 +35097,17 @@
        "Real Unión"
       ],
       [
+       "mirandes",
+       17,
+       7,
+       3,
+       7,
+       20,
+       18,
+       24,
+       "Mirandés"
+      ],
+      [
        "ponferradina",
        17,
        5,
@@ -34938,28 +35117,6 @@
        12,
        24,
        "Ponferradina"
-      ],
-      [
-       "pontevedra",
-       16,
-       7,
-       3,
-       6,
-       17,
-       19,
-       24,
-       "Pontevedra"
-      ],
-      [
-       "cd-extremadura",
-       16,
-       7,
-       2,
-       7,
-       31,
-       22,
-       23,
-       "CD Extremadura"
       ],
       [
        "cd-coria",
@@ -35187,17 +35344,6 @@
        "UE Sant Andreu"
       ],
       [
-       "sd-huesca",
-       17,
-       5,
-       6,
-       6,
-       19,
-       24,
-       21,
-       "SD Huesca"
-      ],
-      [
        "atletico-madrileno",
        17,
        5,
@@ -35209,15 +35355,26 @@
        "Atlético Madrileño"
       ],
       [
-       "ce-europa",
-       16,
+       "sd-huesca",
+       17,
+       5,
        6,
-       1,
-       9,
-       15,
-       27,
+       6,
        19,
-       "CE Europa"
+       24,
+       21,
+       "SD Huesca"
+      ],
+      [
+       "gimnastic-de-tarragona",
+       17,
+       5,
+       5,
+       7,
+       19,
+       24,
+       20,
+       "Gimnàstic de Tarragona"
       ],
       [
        "algeciras-cf",
@@ -35231,15 +35388,15 @@
        "Algeciras CF"
       ],
       [
-       "gimnastic-de-tarragona",
-       16,
-       4,
-       5,
-       7,
-       18,
-       24,
+       "ce-europa",
        17,
-       "Gimnàstic de Tarragona"
+       6,
+       1,
+       10,
+       15,
+       28,
+       19,
+       "CE Europa"
       ],
       [
        "aguilas-fc",
@@ -35692,9 +35849,61 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-20T20:07:44+01:00",
-  "cambio": "2026-12-20T20:07:44+01:00",
+  "comprobado": "2026-12-20T21:07:41+01:00",
+  "cambio": "2026-12-20T21:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-20T21:07:41+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 6,
+    "tablas": [
+     "Primera",
+     "Segunda",
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: Deportivo Alavés 2-0 Elche CF",
+     "Resultado: Getafe CF 1-0 Levante UD",
+     "Resultado: FC Andorra 1-0 Cádiz CF",
+     "Resultado: Real Sporting 3-0 CD Leganés",
+     "Resultado: Mérida 1-2 CD Extremadura",
+     "Resultado: Pontevedra 2-0 Mirandés"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-17-ala-elc",
+       "t": "Deportivo Alavés 2-0 Elche CF"
+      },
+      {
+       "id": "2627-1-17-get-lev",
+       "t": "Getafe CF 1-0 Levante UD"
+      },
+      {
+       "id": "2627-2-19-and-cad",
+       "t": "FC Andorra 1-0 Cádiz CF"
+      },
+      {
+       "id": "2627-2-19-spo-leg",
+       "t": "Real Sporting 3-0 CD Leganés"
+      },
+      {
+       "id": "2627-5-17-merida-cd-extremadura",
+       "t": "Mérida 1-2 CD Extremadura"
+      },
+      {
+       "id": "2627-5-17-pontevedra-mirandes",
+       "t": "Pontevedra 2-0 Mirandés"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-20T20:07:44+01:00",
     "nuevos": 0,
@@ -36155,22 +36364,6 @@
     ],
     "detalle": [],
     "avisos": 19,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-20T01:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
     "items": {
      "resultados": [],
      "canales": [],
