@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T14:07:41+01:00",
+ "actualizado": "2026-12-20T14:16:40+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -33332,7 +33332,12 @@
    "localAbbr": "TER",
    "visitanteAbbr": "CAR",
    "etiqueta": "Grupo 2",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite Aragón TV; completo, en FANPLAY TV y FootballClub."
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite Aragón TV; completo, en FANPLAY TV y FootballClub.",
+   "marcador": [
+    1,
+    3
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-5-17-racing-ferrol-zamora",
@@ -34776,6 +34781,17 @@
        "Real Zaragoza"
       ],
       [
+       "cartagena",
+       17,
+       10,
+       4,
+       3,
+       31,
+       17,
+       34,
+       "Cartagena"
+      ],
+      [
        "alcorcon",
        17,
        8,
@@ -34785,17 +34801,6 @@
        15,
        32,
        "Alcorcón"
-      ],
-      [
-       "cartagena",
-       16,
-       9,
-       4,
-       3,
-       28,
-       16,
-       31,
-       "Cartagena"
       ],
       [
        "real-murcia",
@@ -34875,6 +34880,17 @@
        "UE Sant Andreu"
       ],
       [
+       "atletico-madrileno",
+       17,
+       5,
+       6,
+       6,
+       26,
+       26,
+       21,
+       "Atlético Madrileño"
+      ],
+      [
        "real-madrid-castilla",
        16,
        5,
@@ -34897,15 +34913,15 @@
        "SD Huesca"
       ],
       [
-       "atletico-madrileno",
+       "algeciras-cf",
        17,
        5,
-       6,
-       6,
-       26,
-       26,
-       21,
-       "Atlético Madrileño"
+       4,
+       8,
+       22,
+       28,
+       19,
+       "Algeciras CF"
       ],
       [
        "ce-europa",
@@ -34917,17 +34933,6 @@
        27,
        19,
        "CE Europa"
-      ],
-      [
-       "algeciras-cf",
-       17,
-       5,
-       4,
-       8,
-       22,
-       28,
-       19,
-       "Algeciras CF"
       ],
       [
        "gimnastic-de-tarragona",
@@ -34964,12 +34969,12 @@
       ],
       [
        "cd-teruel",
-       16,
+       17,
        2,
        6,
-       8,
-       8,
-       22,
+       9,
+       9,
+       25,
        12,
        "CD Teruel"
       ],
@@ -35391,9 +35396,34 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-20T14:07:41+01:00",
-  "cambio": "2026-12-20T14:07:41+01:00",
+  "comprobado": "2026-12-20T14:16:40+01:00",
+  "cambio": "2026-12-20T14:16:40+01:00",
   "historial": [
+   {
+    "hora": "2026-12-20T14:16:40+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 1,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Resultado: CD Teruel 1-3 Cartagena"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-5-17-cd-teruel-cartagena",
+       "t": "CD Teruel 1-3 Cartagena"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-20T14:07:41+01:00",
     "nuevos": 0,
@@ -35874,25 +35904,6 @@
        "t": "Real Zaragoza 5-0 Hércules"
       }
      ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-19T18:07:40+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda"
-    ],
-    "detalle": [],
-    "avisos": 28,
-    "items": {
-     "resultados": [],
      "canales": [],
      "horas": [],
      "nuevos": []
