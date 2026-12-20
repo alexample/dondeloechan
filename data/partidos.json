@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T18:07:44+01:00",
+ "actualizado": "2026-12-20T19:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -33575,12 +33575,49 @@
    "localAbbr": "ARE",
    "visitanteAbbr": "UNI",
    "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "marcador": [
     2,
     2
    ],
-   "estado": "final"
+   "estado": "final",
+   "goles": [
+    {
+     "t": "g",
+     "min": "8'",
+     "seg": 480,
+     "j": "Rubi",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "20'",
+     "seg": 1200,
+     "j": "Gael",
+     "lado": "L",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "55'",
+     "seg": 3300,
+     "j": "Alcalde",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    },
+    {
+     "t": "g",
+     "min": "90'",
+     "seg": 5400,
+     "j": "Kylian",
+     "lado": "V",
+     "pen": false,
+     "pp": false
+    }
+   ]
   },
   {
    "id": "2627-5-17-sd-huesca-real-madrid-castilla",
@@ -33638,7 +33675,12 @@
      "pen": false,
      "pp": false
     }
-   ]
+   ],
+   "marcador": [
+    0,
+    2
+   ],
+   "estado": "final"
   },
   {
    "id": "2627-2-19-ten-ovi",
@@ -33654,7 +33696,13 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": false
+   "provisional": false,
+   "marcador": [
+    0,
+    0
+   ],
+   "estado": "final",
+   "goles": []
   },
   {
    "id": "2627-5-17-ce-europa-gimnastic-de-tarragona",
@@ -33947,6 +33995,16 @@
      24
     ],
     [
+     "ala",
+     17,
+     5,
+     7,
+     5,
+     25,
+     24,
+     22
+    ],
+    [
      "esp",
      17,
      5,
@@ -33954,16 +34012,6 @@
      6,
      19,
      17,
-     21
-    ],
-    [
-     "ala",
-     16,
-     5,
-     6,
-     5,
-     25,
-     24,
      21
     ],
     [
@@ -34028,33 +34076,33 @@
     ],
     [
      "lev",
-     16,
+     17,
      2,
-     7,
+     8,
      7,
      22,
      30,
-     13
+     14
     ],
     [
      "get",
-     16,
+     17,
      3,
-     4,
+     5,
      9,
      8,
      26,
-     13
+     14
     ],
     [
      "elc",
-     16,
+     17,
      2,
-     6,
+     7,
      8,
      17,
      26,
-     12
+     13
     ],
     [
      "mal",
@@ -35551,9 +35599,39 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-20T18:07:44+01:00",
-  "cambio": "2026-12-20T18:07:44+01:00",
+  "comprobado": "2026-12-20T19:07:47+01:00",
+  "cambio": "2026-12-20T19:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-20T19:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 2,
+    "tablas": [
+     "Primera"
+    ],
+    "detalle": [
+     "Resultado: RC Celta 0-2 Atlético de Madrid",
+     "Resultado: CD Tenerife 0-0 Real Oviedo"
+    ],
+    "avisos": 19,
+    "items": {
+     "resultados": [
+      {
+       "id": "2627-1-17-cel-atm",
+       "t": "RC Celta 0-2 Atlético de Madrid"
+      },
+      {
+       "id": "2627-2-19-ten-ovi",
+       "t": "CD Tenerife 0-0 Real Oviedo"
+      }
+     ],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-20T18:07:44+01:00",
     "nuevos": 0,
@@ -36025,25 +36103,6 @@
        "t": "CD Lugo 3-2 Barakaldo CF"
       }
      ],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-19T22:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera",
-     "Segunda"
-    ],
-    "detalle": [],
-    "avisos": 19,
-    "items": {
-     "resultados": [],
      "canales": [],
      "horas": [],
      "nuevos": []
