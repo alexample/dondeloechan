@@ -35923,9 +35923,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-21T19:07:44+01:00",
+  "comprobado": "2026-12-21T19:54:57+01:00",
   "cambio": "2026-12-21T13:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-21T19:54:57+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-21T19:07:44+01:00",
     "nuevos": 0,
@@ -36301,43 +36317,6 @@
     "avisos": 6,
     "items": {
      "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-20T23:07:46+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 3,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: RC Deportivo 0-3 Real Madrid",
-     "Resultado: CD Castellón 1-0 Granada CF",
-     "Resultado: Villarreal B 1-1 UE Sant Andreu"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-17-dep-rma",
-       "t": "RC Deportivo 0-3 Real Madrid"
-      },
-      {
-       "id": "2627-2-19-cas-gra",
-       "t": "CD Castellón 1-0 Granada CF"
-      },
-      {
-       "id": "2627-5-17-villarreal-b-ue-sant-andreu",
-       "t": "Villarreal B 1-1 UE Sant Andreu"
-      }
-     ],
      "canales": [],
      "horas": [],
      "nuevos": []
