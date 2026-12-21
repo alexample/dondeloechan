@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T12:13:02+00:00",
+ "actualizado": "2026-12-21T15:10:07+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -2041,14 +2041,6 @@
      "pj": null
     },
     {
-     "id": "fm46189",
-     "j": "Berlanga",
-     "eq": "Alcorcón",
-     "grupo": "Grupo 2",
-     "v": 7,
-     "pj": null
-    },
-    {
      "id": "fm46421",
      "j": "Domènech",
      "eq": "At Madrileño",
@@ -2081,9 +2073,17 @@
      "pj": null
     },
     {
-     "id": "fm45309",
-     "j": "Martín",
-     "eq": "Fabril",
+     "id": "fm46189",
+     "j": "Berlanga",
+     "eq": "Alcorcón",
+     "grupo": "Grupo 2",
+     "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm46717",
+     "j": "Chiqui",
+     "eq": "Lugo",
      "grupo": "Grupo 1",
      "v": 6,
      "pj": null
@@ -2091,6 +2091,22 @@
     {
      "id": "fm48676",
      "j": "Guerrero",
+     "eq": "Fabril",
+     "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm45916",
+     "j": "Gallar",
+     "eq": "Lugo",
+     "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm45309",
+     "j": "Martín",
      "eq": "Fabril",
      "grupo": "Grupo 1",
      "v": 6,
@@ -2105,18 +2121,18 @@
      "pj": null
     },
     {
-     "id": "fm46717",
-     "j": "Chiqui",
-     "eq": "Lugo",
-     "grupo": "Grupo 1",
+     "id": "fm48072",
+     "j": "Alexis",
+     "eq": "Sant Andreu",
+     "grupo": "Grupo 2",
      "v": 6,
      "pj": null
     },
     {
-     "id": "fm45916",
-     "j": "Gallar",
-     "eq": "Lugo",
-     "grupo": "Grupo 1",
+     "id": "fm46590",
+     "j": "Omar",
+     "eq": "Alcorcón",
+     "grupo": "Grupo 2",
      "v": 6,
      "pj": null
     },
@@ -2124,14 +2140,6 @@
      "id": "fm59474",
      "j": "Barattucci",
      "eq": "Villarreal B",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm48072",
-     "j": "Alexis",
-     "eq": "Sant Andreu",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
@@ -2172,14 +2180,6 @@
      "id": "fm46302",
      "j": "Lancho",
      "eq": "Alcorcón",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm46570",
-     "j": "Pau",
-     "eq": "Zaragoza",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
