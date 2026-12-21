@@ -35923,9 +35923,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-21T17:07:43+01:00",
+  "comprobado": "2026-12-21T18:07:47+01:00",
   "cambio": "2026-12-21T13:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-21T18:07:47+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 28,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-21T17:07:43+01:00",
     "nuevos": 0,
@@ -36324,58 +36340,6 @@
     "avisos": 6,
     "items": {
      "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-20T21:07:41+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 6,
-    "tablas": [
-     "Primera",
-     "Segunda",
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Resultado: Deportivo Alavés 2-0 Elche CF",
-     "Resultado: Getafe CF 1-0 Levante UD",
-     "Resultado: FC Andorra 1-0 Cádiz CF",
-     "Resultado: Real Sporting 3-0 CD Leganés",
-     "Resultado: Mérida 1-2 CD Extremadura",
-     "Resultado: Pontevedra 2-0 Mirandés"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [
-      {
-       "id": "2627-1-17-ala-elc",
-       "t": "Deportivo Alavés 2-0 Elche CF"
-      },
-      {
-       "id": "2627-1-17-get-lev",
-       "t": "Getafe CF 1-0 Levante UD"
-      },
-      {
-       "id": "2627-2-19-and-cad",
-       "t": "FC Andorra 1-0 Cádiz CF"
-      },
-      {
-       "id": "2627-2-19-spo-leg",
-       "t": "Real Sporting 3-0 CD Leganés"
-      },
-      {
-       "id": "2627-5-17-merida-cd-extremadura",
-       "t": "Mérida 1-2 CD Extremadura"
-      },
-      {
-       "id": "2627-5-17-pontevedra-mirandes",
-       "t": "Pontevedra 2-0 Mirandés"
-      }
-     ],
      "canales": [],
      "horas": [],
      "nuevos": []
