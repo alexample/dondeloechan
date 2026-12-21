@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:10:07+00:00",
+ "actualizado": "2026-12-21T18:09:47+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -2081,17 +2081,25 @@
      "pj": null
     },
     {
-     "id": "fm46717",
-     "j": "Chiqui",
-     "eq": "Lugo",
+     "id": "fm48676",
+     "j": "Guerrero",
+     "eq": "Fabril",
      "grupo": "Grupo 1",
      "v": 6,
      "pj": null
     },
     {
-     "id": "fm48676",
-     "j": "Guerrero",
-     "eq": "Fabril",
+     "id": "fm56899",
+     "j": "Burgos",
+     "eq": "Extremadura",
+     "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm46717",
+     "j": "Chiqui",
+     "eq": "Lugo",
      "grupo": "Grupo 1",
      "v": 6,
      "pj": null
@@ -2109,30 +2117,6 @@
      "j": "Martín",
      "eq": "Fabril",
      "grupo": "Grupo 1",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm56899",
-     "j": "Burgos",
-     "eq": "Extremadura",
-     "grupo": "Grupo 1",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm48072",
-     "j": "Alexis",
-     "eq": "Sant Andreu",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm46590",
-     "j": "Omar",
-     "eq": "Alcorcón",
-     "grupo": "Grupo 2",
      "v": 6,
      "pj": null
     },
@@ -2180,6 +2164,22 @@
      "id": "fm46302",
      "j": "Lancho",
      "eq": "Alcorcón",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm46570",
+     "j": "Pau",
+     "eq": "Zaragoza",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm48072",
+     "j": "Alexis",
+     "eq": "Sant Andreu",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
