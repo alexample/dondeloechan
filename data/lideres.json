@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T09:10:48+00:00",
+ "actualizado": "2026-12-21T12:13:02+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -1993,9 +1993,9 @@
      "pj": null
     },
     {
-     "id": "fm45694",
-     "j": "Destiny",
-     "eq": "Antequera",
+     "id": "fm47960",
+     "j": "Ribeiro",
+     "eq": "Cartagena",
      "grupo": "Grupo 2",
      "v": 8,
      "pj": null
@@ -2009,9 +2009,9 @@
      "pj": null
     },
     {
-     "id": "fm47960",
-     "j": "Ribeiro",
-     "eq": "Cartagena",
+     "id": "fm45694",
+     "j": "Destiny",
+     "eq": "Antequera",
      "grupo": "Grupo 2",
      "v": 8,
      "pj": null
@@ -2041,17 +2041,17 @@
      "pj": null
     },
     {
-     "id": "fm46421",
-     "j": "Domènech",
-     "eq": "At Madrileño",
+     "id": "fm46189",
+     "j": "Berlanga",
+     "eq": "Alcorcón",
      "grupo": "Grupo 2",
      "v": 7,
      "pj": null
     },
     {
-     "id": "fm57615",
-     "j": "Keita",
-     "eq": "Jaén",
+     "id": "fm46421",
+     "j": "Domènech",
+     "eq": "At Madrileño",
      "grupo": "Grupo 2",
      "v": 7,
      "pj": null
@@ -2065,17 +2065,17 @@
      "pj": null
     },
     {
-     "id": "fm61652",
-     "j": "Bermejo",
-     "eq": "Sant Andreu",
+     "id": "fm57615",
+     "j": "Keita",
+     "eq": "Jaén",
      "grupo": "Grupo 2",
      "v": 7,
      "pj": null
     },
     {
-     "id": "fm46189",
-     "j": "Berlanga",
-     "eq": "Alcorcón",
+     "id": "fm61652",
+     "j": "Bermejo",
+     "eq": "Sant Andreu",
      "grupo": "Grupo 2",
      "v": 7,
      "pj": null
@@ -2097,14 +2097,6 @@
      "pj": null
     },
     {
-     "id": "fm45916",
-     "j": "Gallar",
-     "eq": "Lugo",
-     "grupo": "Grupo 1",
-     "v": 6,
-     "pj": null
-    },
-    {
      "id": "fm56899",
      "j": "Burgos",
      "eq": "Extremadura",
@@ -2117,6 +2109,46 @@
      "j": "Chiqui",
      "eq": "Lugo",
      "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm45916",
+     "j": "Gallar",
+     "eq": "Lugo",
+     "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm59474",
+     "j": "Barattucci",
+     "eq": "Villarreal B",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm48072",
+     "j": "Alexis",
+     "eq": "Sant Andreu",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm46161",
+     "j": "Jardí",
+     "eq": "Zaragoza",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm50356",
+     "j": "Fofana",
+     "eq": "Villarreal B",
+     "grupo": "Grupo 2",
      "v": 6,
      "pj": null
     },
@@ -2140,38 +2172,6 @@
      "id": "fm46302",
      "j": "Lancho",
      "eq": "Alcorcón",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm50356",
-     "j": "Fofana",
-     "eq": "Villarreal B",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm46590",
-     "j": "Omar",
-     "eq": "Alcorcón",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm59474",
-     "j": "Barattucci",
-     "eq": "Villarreal B",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm46161",
-     "j": "Jardí",
-     "eq": "Zaragoza",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
