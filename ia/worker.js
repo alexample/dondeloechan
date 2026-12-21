@@ -982,6 +982,64 @@ async function resultadoOficial(gid, codacta) {
   const p = (d.part || []).find(x => String(x[11]) === String(codacta));
   return p && p[7] !== null && p[8] !== null ? [p[7], p[8]] : null;
 }
+// ---------- Marcador en directo aportado por los padres ----------
+// Cada móvil manda su marcador; el servidor guarda el último de cada móvil y devuelve el consenso.
+// Contra trolleos: 1 envío por minuto y móvil, el marcador solo puede cambiar de gol en gol respecto
+// a lo que ese móvil dijo antes, máximo 30 envíos por hora y conexión, y el peso es mayor si el
+// móvil dice estar en el campo (por GPS) y si coincide con otros.
+async function vivoTabla(env) {
+  await env.CANTERA_DB.prepare("CREATE TABLE IF NOT EXISTS vivo (clave TEXT, gid TEXT, disp TEXT, gl INTEGER, gv INTEGER, minuto INTEGER, cerca INTEGER, ip TEXT, ts INTEGER, PRIMARY KEY (clave, disp))").run();
+  await env.CANTERA_DB.prepare("CREATE INDEX IF NOT EXISTS vivo_gid ON vivo (gid, ts)").run();
+}
+function consensoVivo(filas, ahora) {
+  const vivas = filas.filter(f => ahora - f.ts < 30 * 60000);
+  if (!vivas.length) return null;
+  const votos = new Map();
+  for (const f of vivas) {
+    const k = f.gl + "-" + f.gv, frescura = ahora - f.ts < 10 * 60000 ? 1 : 0.5;
+    const v = votos.get(k) || { gl: f.gl, gv: f.gv, peso: 0, n: 0, cerca: 0, ts: 0 };
+    v.peso += (f.cerca ? 3 : 1) * frescura; v.n++; if (f.cerca) v.cerca++; v.ts = Math.max(v.ts, f.ts);
+    votos.set(k, v);
+  }
+  const orden = [...votos.values()].sort((a, b) => b.peso - a.peso || b.ts - a.ts);
+  const g = orden[0], total = vivas.length, otros = total - g.n;
+  const confianza = (g.cerca >= 2 || (g.cerca >= 1 && g.n >= 3)) && otros <= g.n / 3 ? "alta" : (g.cerca >= 1 || g.n >= 2) && otros < g.n ? "media" : "baja";
+  return { gl: g.gl, gv: g.gv, n: g.n, cerca: g.cerca, total, discrepan: otros, confianza, ts: g.ts, minuto: Math.max(...vivas.filter(f => f.gl === g.gl && f.gv === g.gv).map(f => f.minuto || 0)) };
+}
+async function canteraVivo(request, env, origen) {
+  if (!env.CANTERA_DB) return json({ error: "Sin base de datos." }, 503, origen);
+  const ahora = Date.now();
+  try { await vivoTabla(env); } catch (e) { }
+  if (request.method === "GET") {
+    const gid = String(new URL(request.url).searchParams.get("gid") || "").slice(0, 20);
+    if (!/^\d{1,12}$/.test(gid)) return json({ error: "gid" }, 400, origen);
+    const { results } = await env.CANTERA_DB.prepare("SELECT clave, gl, gv, minuto, cerca, ts FROM vivo WHERE gid = ? AND ts > ?").bind(gid, ahora - 3 * 3600000).all();
+    const por = {};
+    for (const f of results || []) (por[f.clave] = por[f.clave] || []).push(f);
+    const out = {};
+    for (const [k, fs] of Object.entries(por)) { const c = consensoVivo(fs, ahora); if (c) out[k] = c; }
+    return json({ vivo: out, ahora }, 200, origen);
+  }
+  let b; try { b = await request.json(); } catch { return json({ error: "JSON no válido." }, 400, origen); }
+  const clave = String(b.clave || ""), gid = String(b.gid || ""), disp = String(b.disp || "");
+  const gl = Number(b.gl), gv = Number(b.gv), minuto = Math.max(0, Math.min(130, Number(b.minuto) || 0)), cerca = b.cerca ? 1 : 0;
+  if (!/^\d{1,12}\|\d{1,3}\|\d{1,12}$/.test(clave) || !/^\d{1,12}$/.test(gid) || !/^[a-z0-9]{12,40}$/.test(disp)) return json({ error: "Datos no válidos." }, 400, origen);
+  if (!Number.isInteger(gl) || !Number.isInteger(gv) || gl < 0 || gv < 0 || gl > 25 || gv > 25) return json({ error: "Marcador no válido." }, 400, origen);
+  const ip = await sha256Corto(request.headers.get("CF-Connecting-IP") || "?");
+  const porIp = await env.CANTERA_DB.prepare("SELECT COUNT(*) AS n FROM vivo WHERE ip = ? AND ts > ?").bind(ip, ahora - 3600000).first();
+  if (porIp && porIp.n >= 30) return json({ error: "Demasiados envíos desde esta conexión. Prueba más tarde." }, 429, origen);
+  const prev = await env.CANTERA_DB.prepare("SELECT gl, gv, ts FROM vivo WHERE clave = ? AND disp = ?").bind(clave, disp).first();
+  if (prev) {
+    if (ahora - prev.ts < 60000) return json({ error: "Espera un minuto entre envíos." }, 429, origen);
+    const salto = Math.abs(gl - prev.gl) + Math.abs(gv - prev.gv);
+    if (salto > 1) return json({ error: "El marcador solo puede cambiar de gol en gol." }, 409, origen);
+  }
+  await env.CANTERA_DB.prepare("INSERT OR REPLACE INTO vivo (clave, gid, disp, gl, gv, minuto, cerca, ip, ts) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)").bind(clave, gid, disp, gl, gv, minuto, cerca, ip, ahora).run();
+  const { results } = await env.CANTERA_DB.prepare("SELECT gl, gv, minuto, cerca, ts FROM vivo WHERE clave = ? AND ts > ?").bind(clave, ahora - 3 * 3600000).all();
+  return json({ ok: true, consenso: consensoVivo(results || [], ahora) }, 200, origen);
+}
+async function sha256Corto(t) { const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("cm-vivo|" + t)); return [...new Uint8Array(h)].slice(0, 8).map(x => x.toString(16).padStart(2, "0")).join(""); }
+
 async function canteraActas(request, env, origen) {
   if (!env.CANTERA_DB) return json({ error: "Sin base de datos." }, 503, origen);
   const u = new URL(request.url);
@@ -1080,6 +1138,7 @@ export default {
     if (new URL(request.url).pathname === "/cantera-tiempo") return canteraTiempo(request, env, origen);
     if (new URL(request.url).pathname === "/cantera-previa") return canteraPrevia(request, env, origen);
     if (new URL(request.url).pathname === "/cantera-club") return canteraClub(request, env, origen);
+    if (new URL(request.url).pathname === "/cantera-vivo") return canteraVivo(request, env, origen);
     for (const [ruta, fn] of [["/equipo", equipoDatos], ["/ficha", fichaExtra]]) {
       if (request.method === "GET" && new URL(request.url).pathname === ruta) {
         if (!ORIGENES.includes(origen)) return json({ error: "Origen no permitido." }, 403, origen);
