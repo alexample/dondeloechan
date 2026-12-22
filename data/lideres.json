@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T06:09:32+00:00",
+ "actualizado": "2026-12-22T09:09:42+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -266,17 +266,17 @@
      "v": 4
     },
     {
-     "id": "250465",
-     "j": "Pedri",
-     "eq": "Barcelona",
+     "id": "214412",
+     "j": "Iñaki Williams",
+     "eq": "Athletic Club",
      "pj": 17,
      "v": 4
     },
     {
-     "id": "214412",
-     "j": "Iñaki Williams",
-     "eq": "Athletic Club",
-     "pj": 16,
+     "id": "250465",
+     "j": "Pedri",
+     "eq": "Barcelona",
+     "pj": 17,
      "v": 4
     },
     {
@@ -461,9 +461,9 @@
      "id": "222375",
      "j": "Unai Simón",
      "eq": "Athletic Club",
-     "pj": 16,
-     "gc": 17,
-     "par": 46,
+     "pj": 17,
+     "gc": 18,
+     "par": 49,
      "media": 1.06
     },
     {
@@ -515,10 +515,10 @@
      "id": "283892",
      "j": "Álvaro Valles",
      "eq": "Real Betis",
-     "pj": 16,
-     "gc": 23,
-     "par": 60,
-     "media": 1.44
+     "pj": 17,
+     "gc": 25,
+     "par": 62,
+     "media": 1.47
     },
     {
      "id": "165334",
@@ -543,6 +543,13 @@
   "2": {
    "goles": [
     {
+     "id": "367442",
+     "j": "Alvaro Marin",
+     "eq": "RC Celta Fortuna",
+     "pj": 19,
+     "v": 10
+    },
+    {
      "id": "331812",
      "j": "Percan",
      "eq": "Córdoba",
@@ -561,13 +568,6 @@
      "j": "Miguel de la Fuente",
      "eq": "Almería",
      "pj": 19,
-     "v": 9
-    },
-    {
-     "id": "367442",
-     "j": "Alvaro Marin",
-     "eq": "RC Celta Fortuna",
-     "pj": 18,
      "v": 9
     },
     {
@@ -641,6 +641,13 @@
      "v": 6
     },
     {
+     "id": "308145",
+     "j": "Roberto López",
+     "eq": "Eldense",
+     "pj": 13,
+     "v": 6
+    },
+    {
      "id": "231344",
      "j": "Curro",
      "eq": "Burgos",
@@ -673,13 +680,6 @@
      "j": "Taisei Miyashiro",
      "eq": "Las Palmas",
      "pj": 16,
-     "v": 5
-    },
-    {
-     "id": "312376",
-     "j": "Carlos Domínguez",
-     "eq": "Real Oviedo",
-     "pj": 15,
      "v": 5
     }
    ],
@@ -869,6 +869,13 @@
      "tr": 0
     },
     {
+     "id": "113146",
+     "j": "Justin Smith",
+     "eq": "Eldense",
+     "ta": 8,
+     "tr": 0
+    },
+    {
      "id": "374626",
      "j": "Adrià Capdevila",
      "eq": "RC Celta Fortuna",
@@ -935,13 +942,6 @@
      "id": "259821",
      "j": "Gregorio Sierra",
      "eq": "Burgos",
-     "ta": 7,
-     "tr": 0
-    },
-    {
-     "id": "113146",
-     "j": "Justin Smith",
-     "eq": "Eldense",
      "ta": 7,
      "tr": 0
     },
@@ -2017,6 +2017,14 @@
      "pj": null
     },
     {
+     "id": "fm48373",
+     "j": "Rubi",
+     "eq": "Arenas",
+     "grupo": "Grupo 1",
+     "v": 7,
+     "pj": null
+    },
+    {
      "id": "fm46361",
      "j": "Gómez",
      "eq": "Unionistas",
@@ -2029,22 +2037,6 @@
      "j": "Unzueta",
      "eq": "Mirandés",
      "grupo": "Grupo 1",
-     "v": 7,
-     "pj": null
-    },
-    {
-     "id": "fm48373",
-     "j": "Rubi",
-     "eq": "Arenas",
-     "grupo": "Grupo 1",
-     "v": 7,
-     "pj": null
-    },
-    {
-     "id": "fm61652",
-     "j": "Bermejo",
-     "eq": "Sant Andreu",
-     "grupo": "Grupo 2",
      "v": 7,
      "pj": null
     },
@@ -2065,14 +2057,6 @@
      "pj": null
     },
     {
-     "id": "fm57615",
-     "j": "Keita",
-     "eq": "Jaén",
-     "grupo": "Grupo 2",
-     "v": 7,
-     "pj": null
-    },
-    {
      "id": "fm45594",
      "j": "Aparicio",
      "eq": "Alcorcón",
@@ -2081,8 +2065,32 @@
      "pj": null
     },
     {
+     "id": "fm57615",
+     "j": "Keita",
+     "eq": "Jaén",
+     "grupo": "Grupo 2",
+     "v": 7,
+     "pj": null
+    },
+    {
+     "id": "fm61652",
+     "j": "Bermejo",
+     "eq": "Sant Andreu",
+     "grupo": "Grupo 2",
+     "v": 7,
+     "pj": null
+    },
+    {
      "id": "fm45309",
      "j": "Martín",
+     "eq": "Fabril",
+     "grupo": "Grupo 1",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm48676",
+     "j": "Guerrero",
      "eq": "Fabril",
      "grupo": "Grupo 1",
      "v": 6,
@@ -2105,26 +2113,10 @@
      "pj": null
     },
     {
-     "id": "fm48676",
-     "j": "Guerrero",
-     "eq": "Fabril",
-     "grupo": "Grupo 1",
-     "v": 6,
-     "pj": null
-    },
-    {
      "id": "fm45916",
      "j": "Gallar",
      "eq": "Lugo",
      "grupo": "Grupo 1",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm50356",
-     "j": "Fofana",
-     "eq": "Villarreal B",
-     "grupo": "Grupo 2",
      "v": 6,
      "pj": null
     },
@@ -2145,25 +2137,17 @@
      "pj": null
     },
     {
-     "id": "fm46302",
-     "j": "Lancho",
-     "eq": "Alcorcón",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
-     "id": "fm46570",
-     "j": "Pau",
-     "eq": "Zaragoza",
-     "grupo": "Grupo 2",
-     "v": 6,
-     "pj": null
-    },
-    {
      "id": "fm48072",
      "j": "Alexis",
      "eq": "Sant Andreu",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm46302",
+     "j": "Lancho",
+     "eq": "Alcorcón",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
@@ -2177,9 +2161,25 @@
      "pj": null
     },
     {
+     "id": "fm50356",
+     "j": "Fofana",
+     "eq": "Villarreal B",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
      "id": "fm59474",
      "j": "Barattucci",
      "eq": "Villarreal B",
+     "grupo": "Grupo 2",
+     "v": 6,
+     "pj": null
+    },
+    {
+     "id": "fm46161",
+     "j": "Jardí",
+     "eq": "Zaragoza",
      "grupo": "Grupo 2",
      "v": 6,
      "pj": null
