@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T17:07:49+01:00",
+ "actualizado": "2026-12-23T18:07:45+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34396,6 +34396,59 @@
     "daznhm"
    ],
    "provisional": true
+  },
+  {
+   "id": "2627-5-18-real-madrid-castilla-ce-europa",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-02T16:30:00+01:00",
+   "local": "Real Madrid Castilla",
+   "localId": "real-madrid-castilla",
+   "visitante": "CE Europa",
+   "visitanteId": "ce-europa",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    {
+     "name": "betevé",
+     "short": "BTV",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Barcelona y en beteve.cat."
+    },
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "RMC",
+   "visitanteAbbr": "EUR",
+   "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-5-18-gimnastic-de-tarragona-rayo-majadahonda",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-02T17:30:00+01:00",
+   "local": "Gimnàstic de Tarragona",
+   "localId": "gimnastic-de-tarragona",
+   "visitante": "Rayo Majadahonda",
+   "visitanteId": "rayo-majadahonda",
+   "canales": [
+    {
+     "name": "Esport3",
+     "short": "E3",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Cataluña y en 3Cat."
+    },
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "NAS",
+   "visitanteAbbr": "MAJ",
+   "etiqueta": "Grupo 2",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite Esport3; completo, en FANPLAY TV y FootballClub."
   }
  ],
  "clasificacion": {
@@ -35494,17 +35547,6 @@
        "Alcorcón"
       ],
       [
-       "villarreal-b",
-       17,
-       7,
-       8,
-       2,
-       34,
-       22,
-       29,
-       "Villarreal B"
-      ],
-      [
        "real-murcia",
        17,
        9,
@@ -35514,6 +35556,17 @@
        18,
        29,
        "Real Murcia"
+      ],
+      [
+       "villarreal-b",
+       17,
+       7,
+       8,
+       2,
+       34,
+       22,
+       29,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -35582,17 +35635,6 @@
        "Real Jaén"
       ],
       [
-       "atletico-madrileno",
-       17,
-       5,
-       6,
-       6,
-       26,
-       26,
-       21,
-       "Atlético Madrileño"
-      ],
-      [
        "sd-huesca",
        17,
        5,
@@ -35602,6 +35644,17 @@
        24,
        21,
        "SD Huesca"
+      ],
+      [
+       "atletico-madrileno",
+       17,
+       5,
+       6,
+       6,
+       26,
+       26,
+       21,
+       "Atlético Madrileño"
       ],
       [
        "gimnastic-de-tarragona",
@@ -36087,9 +36140,48 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-23T17:07:49+01:00",
-  "cambio": "2026-12-23T17:07:49+01:00",
+  "comprobado": "2026-12-23T18:07:45+01:00",
+  "cambio": "2026-12-23T18:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-23T18:07:45+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Real Madrid Castilla – CE Europa",
+     "Nuevo partido: Gimnàstic de Tarragona – Rayo Majadahonda"
+    ],
+    "avisos": 28,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-5-18-real-madrid-castilla-ce-europa",
+       "t": "Real Madrid Castilla – CE Europa"
+      },
+      {
+       "id": "2627-5-18-gimnastic-de-tarragona-rayo-majadahonda",
+       "t": "Gimnàstic de Tarragona – Rayo Majadahonda"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-5-18-real-madrid-castilla-ce-europa",
+       "t": "Real Madrid Castilla – CE Europa (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-18-gimnastic-de-tarragona-rayo-majadahonda",
+       "t": "Gimnàstic de Tarragona – Rayo Majadahonda (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-23T17:07:49+01:00",
     "nuevos": 2,
@@ -36501,22 +36593,6 @@
    },
    {
     "hora": "2026-12-22T22:07:44+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-22T21:07:44+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
