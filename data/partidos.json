@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T12:07:48+01:00",
+ "actualizado": "2026-12-23T14:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34318,6 +34318,55 @@
      "pp": false
     }
    ]
+  },
+  {
+   "id": "2627-5-18-mirandes-cultural-leonesa",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-02T13:00:00+01:00",
+   "local": "Mirandés",
+   "localId": "mirandes",
+   "visitante": "Cultural Leonesa",
+   "visitanteId": "cultural-leonesa",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "MIR",
+   "visitanteAbbr": "CUL",
+   "etiqueta": "Grupo 1"
+  },
+  {
+   "id": "2627-1-18-ray-atm",
+   "liga": 1,
+   "jornada": "18",
+   "inicio": "2027-01-02T14:00:00+01:00",
+   "local": "Rayo Vallecano",
+   "localId": "ray",
+   "visitante": "Atlético de Madrid",
+   "visitanteId": "atm",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-20-eib-rsb",
+   "liga": 2,
+   "jornada": "20",
+   "inicio": "2027-01-02T14:00:00+01:00",
+   "local": "SD Eibar",
+   "localId": "eib",
+   "visitante": "Real Sociedad B",
+   "visitanteId": "rsb",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
@@ -35416,17 +35465,6 @@
        "Alcorcón"
       ],
       [
-       "villarreal-b",
-       17,
-       7,
-       8,
-       2,
-       34,
-       22,
-       29,
-       "Villarreal B"
-      ],
-      [
        "real-murcia",
        17,
        9,
@@ -35436,6 +35474,17 @@
        18,
        29,
        "Real Murcia"
+      ],
+      [
+       "villarreal-b",
+       17,
+       7,
+       8,
+       2,
+       34,
+       22,
+       29,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -35504,17 +35553,6 @@
        "Real Jaén"
       ],
       [
-       "atletico-madrileno",
-       17,
-       5,
-       6,
-       6,
-       26,
-       26,
-       21,
-       "Atlético Madrileño"
-      ],
-      [
        "sd-huesca",
        17,
        5,
@@ -35524,6 +35562,17 @@
        24,
        21,
        "SD Huesca"
+      ],
+      [
+       "atletico-madrileno",
+       17,
+       5,
+       6,
+       6,
+       26,
+       26,
+       21,
+       "Atlético Madrileño"
       ],
       [
        "gimnastic-de-tarragona",
@@ -36009,9 +36058,57 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-23T13:07:46+01:00",
-  "cambio": "2026-12-23T12:07:48+01:00",
+  "comprobado": "2026-12-23T14:07:42+01:00",
+  "cambio": "2026-12-23T14:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-23T14:07:42+01:00",
+    "nuevos": 3,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Rayo Vallecano – Atlético de Madrid",
+     "Nuevo partido: SD Eibar – Real Sociedad B",
+     "Nuevo partido: Mirandés – Cultural Leonesa"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-ray-atm",
+       "t": "Rayo Vallecano – Atlético de Madrid"
+      },
+      {
+       "id": "2627-2-20-eib-rsb",
+       "t": "SD Eibar – Real Sociedad B"
+      },
+      {
+       "id": "2627-5-18-mirandes-cultural-leonesa",
+       "t": "Mirandés – Cultural Leonesa"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-18-ray-atm",
+       "t": "Rayo Vallecano – Atlético de Madrid (Primera)"
+      },
+      {
+       "id": "2627-2-20-eib-rsb",
+       "t": "SD Eibar – Real Sociedad B (Segunda)"
+      },
+      {
+       "id": "2627-5-18-mirandes-cultural-leonesa",
+       "t": "Mirandés – Cultural Leonesa (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-23T13:07:46+01:00",
     "nuevos": 0,
@@ -36375,22 +36472,6 @@
     "tablas": [],
     "detalle": [],
     "avisos": 28,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-22T17:43:28+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
     "items": {
      "resultados": [],
      "canales": [],
