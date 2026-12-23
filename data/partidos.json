@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T18:07:45+01:00",
+ "actualizado": "2026-12-23T19:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34449,6 +34449,81 @@
    "visitanteAbbr": "MAJ",
    "etiqueta": "Grupo 2",
    "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite Esport3; completo, en FANPLAY TV y FootballClub."
+  },
+  {
+   "id": "2627-1-18-rso-osa",
+   "liga": 1,
+   "jornada": "18",
+   "inicio": "2027-01-02T18:30:00+01:00",
+   "local": "Real Sociedad",
+   "localId": "rso",
+   "visitante": "CA Osasuna",
+   "visitanteId": "osa",
+   "canales": [
+    "mliga"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-20-vll-bur",
+   "liga": 2,
+   "jornada": "20",
+   "inicio": "2027-01-02T18:30:00+01:00",
+   "local": "Real Valladolid",
+   "localId": "vll",
+   "visitante": "Burgos CF",
+   "visitanteId": "bur",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-5-18-deportivo-fabril-pontevedra",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-02T18:45:00+01:00",
+   "local": "Deportivo Fabril",
+   "localId": "deportivo-fabril",
+   "visitante": "Pontevedra",
+   "visitanteId": "pontevedra",
+   "canales": [
+    {
+     "name": "TVG",
+     "short": "TVG",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Galicia y en la web de la CRTVG."
+    },
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "FAB",
+   "visitanteAbbr": "PON",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite TVG; completo, en FANPLAY TV y FootballClub."
+  },
+  {
+   "id": "2627-5-18-unionistas-de-salamanca-ud-logrones",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-02T18:45:00+01:00",
+   "local": "Unionistas de Salamanca",
+   "localId": "unionistas-de-salamanca",
+   "visitante": "UD Logroñés",
+   "visitanteId": "ud-logrones",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "UNI",
+   "visitanteAbbr": "LOG",
+   "etiqueta": "Grupo 1"
   }
  ],
  "clasificacion": {
@@ -36140,9 +36215,64 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-23T18:07:45+01:00",
-  "cambio": "2026-12-23T18:07:45+01:00",
+  "comprobado": "2026-12-23T19:07:42+01:00",
+  "cambio": "2026-12-23T19:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-23T19:07:42+01:00",
+    "nuevos": 4,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: Real Sociedad – CA Osasuna",
+     "Nuevo partido: Real Valladolid – Burgos CF",
+     "Nuevo partido: Deportivo Fabril – Pontevedra",
+     "Nuevo partido: Unionistas de Salamanca – UD Logroñés"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rso-osa",
+       "t": "Real Sociedad – CA Osasuna"
+      },
+      {
+       "id": "2627-2-20-vll-bur",
+       "t": "Real Valladolid – Burgos CF"
+      },
+      {
+       "id": "2627-5-18-deportivo-fabril-pontevedra",
+       "t": "Deportivo Fabril – Pontevedra"
+      },
+      {
+       "id": "2627-5-18-unionistas-de-salamanca-ud-logrones",
+       "t": "Unionistas de Salamanca – UD Logroñés"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-18-rso-osa",
+       "t": "Real Sociedad – CA Osasuna (Primera)"
+      },
+      {
+       "id": "2627-2-20-vll-bur",
+       "t": "Real Valladolid – Burgos CF (Segunda)"
+      },
+      {
+       "id": "2627-5-18-deportivo-fabril-pontevedra",
+       "t": "Deportivo Fabril – Pontevedra (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-18-unionistas-de-salamanca-ud-logrones",
+       "t": "Unionistas de Salamanca – UD Logroñés (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-23T18:07:45+01:00",
     "nuevos": 2,
@@ -36577,22 +36707,6 @@
    },
    {
     "hora": "2026-12-22T22:56:10+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-22T22:07:44+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
