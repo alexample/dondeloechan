@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T10:07:42+01:00",
+ "actualizado": "2026-12-24T12:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34574,6 +34574,59 @@
    "localAbbr": "HER",
    "visitanteAbbr": "ALC",
    "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-5-18-cartagena-sd-huesca",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-03T12:00:00+01:00",
+   "local": "Cartagena",
+   "localId": "cartagena",
+   "visitante": "SD Huesca",
+   "visitanteId": "sd-huesca",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    {
+     "name": "Aragón TV",
+     "short": "ARA",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Aragón y en Aragón Play."
+    },
+    {
+     "name": "Aragón Play",
+     "short": "ARP",
+     "op": "free",
+     "dial": "Web",
+     "how": "Gratis en la web y la app de Aragón Play (sin emisión en la TDT)."
+    },
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "CAR",
+   "visitanteAbbr": "HUE",
+   "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-5-18-juventud-torremolinos-ud-ibiza",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-03T12:00:00+01:00",
+   "local": "Juventud Torremolinos",
+   "localId": "juventud-torremolinos",
+   "visitante": "UD Ibiza",
+   "visitanteId": "ud-ibiza",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "TOR",
+   "visitanteAbbr": "IBI",
+   "etiqueta": "Grupo 2",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
   }
  ],
  "clasificacion": {
@@ -36265,9 +36318,46 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-24T11:17:35+01:00",
-  "cambio": "2026-12-24T10:07:42+01:00",
+  "comprobado": "2026-12-24T12:07:42+01:00",
+  "cambio": "2026-12-24T12:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-24T12:07:42+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: Cartagena – SD Huesca",
+     "Nuevo partido: Juventud Torremolinos – UD Ibiza"
+    ],
+    "avisos": 28,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-5-18-cartagena-sd-huesca",
+       "t": "Cartagena – SD Huesca"
+      },
+      {
+       "id": "2627-5-18-juventud-torremolinos-ud-ibiza",
+       "t": "Juventud Torremolinos – UD Ibiza"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-5-18-cartagena-sd-huesca",
+       "t": "Cartagena – SD Huesca (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-18-juventud-torremolinos-ud-ibiza",
+       "t": "Juventud Torremolinos – UD Ibiza (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-24T11:17:35+01:00",
     "nuevos": 0,
@@ -36749,22 +36839,6 @@
    },
    {
     "hora": "2026-12-23T16:07:44+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-23T15:07:43+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,
