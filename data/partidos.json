@@ -36474,9 +36474,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-24T17:07:43+01:00",
+  "comprobado": "2026-12-24T18:07:42+01:00",
   "cambio": "2026-12-24T17:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-24T18:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 28,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-24T17:07:43+01:00",
     "nuevos": 7,
@@ -36967,52 +36983,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-23T21:07:45+01:00",
-    "nuevos": 3,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: RCD Espanyol – FC Barcelona",
-     "Nuevo partido: Granada CF – UD Almería",
-     "Nuevo partido: Hércules – Alcorcón"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-esp-bar",
-       "t": "RCD Espanyol – FC Barcelona"
-      },
-      {
-       "id": "2627-2-20-gra-alm",
-       "t": "Granada CF – UD Almería"
-      },
-      {
-       "id": "2627-5-18-hercules-alcorcon",
-       "t": "Hércules – Alcorcón"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-18-esp-bar",
-       "t": "RCD Espanyol – FC Barcelona (Primera)"
-      },
-      {
-       "id": "2627-2-20-gra-alm",
-       "t": "Granada CF – UD Almería (Segunda)"
-      },
-      {
-       "id": "2627-5-18-hercules-alcorcon",
-       "t": "Hércules – Alcorcón (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
