@@ -36265,9 +36265,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-24T11:07:44+01:00",
+  "comprobado": "2026-12-24T11:17:35+01:00",
   "cambio": "2026-12-24T10:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-24T11:17:35+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-24T11:07:44+01:00",
     "nuevos": 0,
@@ -36761,54 +36777,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-23T14:07:42+01:00",
-    "nuevos": 3,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Rayo Vallecano – Atlético de Madrid",
-     "Nuevo partido: SD Eibar – Real Sociedad B",
-     "Nuevo partido: Mirandés – Cultural Leonesa"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-ray-atm",
-       "t": "Rayo Vallecano – Atlético de Madrid"
-      },
-      {
-       "id": "2627-2-20-eib-rsb",
-       "t": "SD Eibar – Real Sociedad B"
-      },
-      {
-       "id": "2627-5-18-mirandes-cultural-leonesa",
-       "t": "Mirandés – Cultural Leonesa"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-18-ray-atm",
-       "t": "Rayo Vallecano – Atlético de Madrid (Primera)"
-      },
-      {
-       "id": "2627-2-20-eib-rsb",
-       "t": "SD Eibar – Real Sociedad B (Segunda)"
-      },
-      {
-       "id": "2627-5-18-mirandes-cultural-leonesa",
-       "t": "Mirandés – Cultural Leonesa (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
