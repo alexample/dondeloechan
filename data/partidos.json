@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T16:07:47+01:00",
+ "actualizado": "2026-12-24T17:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34656,6 +34656,133 @@
     "daznhm"
    ],
    "provisional": true
+  },
+  {
+   "id": "2627-5-18-algeciras-cf-real-zaragoza",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-03T16:00:00+01:00",
+   "local": "Algeciras CF",
+   "localId": "algeciras-cf",
+   "visitante": "Real Zaragoza",
+   "visitanteId": "real-zaragoza",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "ALG",
+   "visitanteAbbr": "ZAR",
+   "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-5-18-cd-coria-racing-ferrol",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-03T16:00:00+01:00",
+   "local": "CD Coria",
+   "localId": "cd-coria",
+   "visitante": "Racing Ferrol",
+   "visitanteId": "racing-ferrol",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "COR",
+   "visitanteAbbr": "RFE",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-18-cd-teruel-antequera",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-03T16:00:00+01:00",
+   "local": "CD Teruel",
+   "localId": "cd-teruel",
+   "visitante": "Antequera",
+   "visitanteId": "antequera",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "TER",
+   "visitanteAbbr": "ANT",
+   "etiqueta": "Grupo 2",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-18-ponferradina-arenas-club",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-03T16:00:00+01:00",
+   "local": "Ponferradina",
+   "localId": "ponferradina",
+   "visitante": "Arenas Club",
+   "visitanteId": "arenas-club",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "PFR",
+   "visitanteAbbr": "ARE",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-18-real-aviles-industrial-cp-cacereno",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-03T16:00:00+01:00",
+   "local": "Real Avilés Industrial",
+   "localId": "real-aviles-industrial",
+   "visitante": "CP Cacereño",
+   "visitanteId": "cp-cacereno",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "AVI",
+   "visitanteAbbr": "CAC",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-1-18-rma-get",
+   "liga": 1,
+   "jornada": "18",
+   "inicio": "2027-01-03T16:15:00+01:00",
+   "local": "Real Madrid",
+   "localId": "rma",
+   "visitante": "Getafe CF",
+   "visitanteId": "get",
+   "canales": [
+    "mliga",
+    "mplus7",
+    "orange1"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-20-cad-alb",
+   "liga": 2,
+   "jornada": "20",
+   "inicio": "2027-01-03T16:15:00+01:00",
+   "local": "Cádiz CF",
+   "localId": "cad",
+   "visitante": "Albacete BP",
+   "visitanteId": "alb",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
@@ -35754,17 +35881,6 @@
        "Alcorcón"
       ],
       [
-       "villarreal-b",
-       17,
-       7,
-       8,
-       2,
-       34,
-       22,
-       29,
-       "Villarreal B"
-      ],
-      [
        "real-murcia",
        17,
        9,
@@ -35774,6 +35890,17 @@
        18,
        29,
        "Real Murcia"
+      ],
+      [
+       "villarreal-b",
+       17,
+       7,
+       8,
+       2,
+       34,
+       22,
+       29,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -35842,17 +35969,6 @@
        "Real Jaén"
       ],
       [
-       "atletico-madrileno",
-       17,
-       5,
-       6,
-       6,
-       26,
-       26,
-       21,
-       "Atlético Madrileño"
-      ],
-      [
        "sd-huesca",
        17,
        5,
@@ -35862,6 +35978,17 @@
        24,
        21,
        "SD Huesca"
+      ],
+      [
+       "atletico-madrileno",
+       17,
+       5,
+       6,
+       6,
+       26,
+       26,
+       21,
+       "Atlético Madrileño"
       ],
       [
        "gimnastic-de-tarragona",
@@ -36347,9 +36474,93 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-24T16:07:47+01:00",
-  "cambio": "2026-12-24T16:07:47+01:00",
+  "comprobado": "2026-12-24T17:07:43+01:00",
+  "cambio": "2026-12-24T17:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-24T17:07:43+01:00",
+    "nuevos": 7,
+    "horas": 0,
+    "canales": 7,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Real Madrid – Getafe CF",
+     "Nuevo partido: Cádiz CF – Albacete BP",
+     "Nuevo partido: Real Avilés Industrial – CP Cacereño",
+     "Nuevo partido: Ponferradina – Arenas Club",
+     "Nuevo partido: CD Teruel – Antequera",
+     "Nuevo partido: Algeciras CF – Real Zaragoza",
+     "Nuevo partido: CD Coria – Racing Ferrol"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rma-get",
+       "t": "Real Madrid – Getafe CF"
+      },
+      {
+       "id": "2627-2-20-cad-alb",
+       "t": "Cádiz CF – Albacete BP"
+      },
+      {
+       "id": "2627-5-18-real-aviles-industrial-cp-cacereno",
+       "t": "Real Avilés Industrial – CP Cacereño"
+      },
+      {
+       "id": "2627-5-18-ponferradina-arenas-club",
+       "t": "Ponferradina – Arenas Club"
+      },
+      {
+       "id": "2627-5-18-cd-teruel-antequera",
+       "t": "CD Teruel – Antequera"
+      },
+      {
+       "id": "2627-5-18-algeciras-cf-real-zaragoza",
+       "t": "Algeciras CF – Real Zaragoza"
+      },
+      {
+       "id": "2627-5-18-cd-coria-racing-ferrol",
+       "t": "CD Coria – Racing Ferrol"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-18-rma-get",
+       "t": "Real Madrid – Getafe CF (Primera)"
+      },
+      {
+       "id": "2627-2-20-cad-alb",
+       "t": "Cádiz CF – Albacete BP (Segunda)"
+      },
+      {
+       "id": "2627-5-18-real-aviles-industrial-cp-cacereno",
+       "t": "Real Avilés Industrial – CP Cacereño (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-18-ponferradina-arenas-club",
+       "t": "Ponferradina – Arenas Club (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-18-cd-teruel-antequera",
+       "t": "CD Teruel – Antequera (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-18-algeciras-cf-real-zaragoza",
+       "t": "Algeciras CF – Real Zaragoza (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-18-cd-coria-racing-ferrol",
+       "t": "CD Coria – Racing Ferrol (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-24T16:07:47+01:00",
     "nuevos": 0,
@@ -36802,22 +37013,6 @@
        "t": "Hércules – Alcorcón (1ª RFEF)"
       }
      ]
-    }
-   },
-   {
-    "hora": "2026-12-23T20:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
     }
    }
   ]
