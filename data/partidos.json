@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T17:07:43+01:00",
+ "actualizado": "2026-12-24T18:42:20+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34783,6 +34783,172 @@
     "daznhm"
    ],
    "provisional": true
+  },
+  {
+   "id": "2627-5-18-aguilas-fc-atletico-madrileno",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-03T18:15:00+01:00",
+   "local": "Águilas FC",
+   "localId": "aguilas-fc",
+   "visitante": "Atlético Madrileño",
+   "visitanteId": "atletico-madrileno",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "AGU",
+   "visitanteAbbr": "ATM",
+   "etiqueta": "Grupo 2",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-18-cd-extremadura-ud-ourense",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-03T18:15:00+01:00",
+   "local": "CD Extremadura",
+   "localId": "cd-extremadura",
+   "visitante": "UD Ourense",
+   "visitanteId": "ud-ourense",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "EXT",
+   "visitanteAbbr": "OUR",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-18-ue-sant-andreu-real-jaen",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-03T18:15:00+01:00",
+   "local": "UE Sant Andreu",
+   "localId": "ue-sant-andreu",
+   "visitante": "Real Jaén",
+   "visitanteId": "real-jaen",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    {
+     "name": "Esport3",
+     "short": "E3",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Cataluña y en 3Cat."
+    },
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "SAN",
+   "visitanteAbbr": "JAE",
+   "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-5-18-zamora-real-union",
+   "liga": 5,
+   "jornada": "18",
+   "inicio": "2027-01-03T18:15:00+01:00",
+   "local": "Zamora",
+   "localId": "zamora",
+   "visitante": "Real Unión",
+   "visitanteId": "real-union",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "ZAM",
+   "visitanteAbbr": "RUN",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-1-18-mal-elc",
+   "liga": 1,
+   "jornada": "18",
+   "inicio": "2027-01-03T18:30:00+01:00",
+   "local": "Málaga CF",
+   "localId": "mal",
+   "visitante": "Elche CF",
+   "visitanteId": "elc",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-1-18-rac-ath",
+   "liga": 1,
+   "jornada": "18",
+   "inicio": "2027-01-03T18:30:00+01:00",
+   "local": "Real Racing Club",
+   "localId": "rac",
+   "visitante": "Athletic Club",
+   "visitanteId": "ath",
+   "canales": [
+    "mliga",
+    "daznll",
+    "daznfree"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-20-lpa-ten",
+   "liga": 2,
+   "jornada": "20",
+   "inicio": "2027-01-03T18:30:00+01:00",
+   "local": "UD Las Palmas",
+   "localId": "lpa",
+   "visitante": "CD Tenerife",
+   "visitanteId": "ten",
+   "canales": [
+    "hyper",
+    "daznhm",
+    {
+     "name": "Replay YouTube",
+     "short": "REP",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de ver en directo y en su web."
+    },
+    {
+     "name": "Televisión Canaria",
+     "short": "TVC",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Canarias y en la web de RTVC."
+    },
+    {
+     "name": "Replay",
+     "short": "REP",
+     "op": "free",
+     "dial": "",
+     "how": "Gratis por internet, en su web o aplicación."
+    }
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-20-ovi-cas",
+   "liga": 2,
+   "jornada": "20",
+   "inicio": "2027-01-03T18:30:00+01:00",
+   "local": "Real Oviedo",
+   "localId": "ovi",
+   "visitante": "CD Castellón",
+   "visitanteId": "cas",
+   "canales": [
+    "hyper",
+    "daznhm",
+    "orange2"
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
@@ -36474,9 +36640,100 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-24T18:07:42+01:00",
-  "cambio": "2026-12-24T17:07:43+01:00",
+  "comprobado": "2026-12-24T18:42:20+01:00",
+  "cambio": "2026-12-24T18:42:20+01:00",
   "historial": [
+   {
+    "hora": "2026-12-24T18:42:20+01:00",
+    "nuevos": 8,
+    "horas": 0,
+    "canales": 10,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: Málaga CF – Elche CF",
+     "Nuevo partido: Real Racing Club – Athletic Club",
+     "Nuevo partido: UD Las Palmas – CD Tenerife",
+     "Nuevo partido: Real Oviedo – CD Castellón",
+     "Nuevo partido: UE Sant Andreu – Real Jaén",
+     "Nuevo partido: Zamora – Real Unión",
+     "Nuevo partido: Águilas FC – Atlético Madrileño",
+     "Nuevo partido: CD Extremadura – UD Ourense"
+    ],
+    "avisos": 28,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-mal-elc",
+       "t": "Málaga CF – Elche CF"
+      },
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      },
+      {
+       "id": "2627-2-20-lpa-ten",
+       "t": "UD Las Palmas – CD Tenerife"
+      },
+      {
+       "id": "2627-2-20-ovi-cas",
+       "t": "Real Oviedo – CD Castellón"
+      },
+      {
+       "id": "2627-5-18-ue-sant-andreu-real-jaen",
+       "t": "UE Sant Andreu – Real Jaén"
+      },
+      {
+       "id": "2627-5-18-zamora-real-union",
+       "t": "Zamora – Real Unión"
+      },
+      {
+       "id": "2627-5-18-aguilas-fc-atletico-madrileno",
+       "t": "Águilas FC – Atlético Madrileño"
+      },
+      {
+       "id": "2627-5-18-cd-extremadura-ud-ourense",
+       "t": "CD Extremadura – UD Ourense"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-18-mal-elc",
+       "t": "Málaga CF – Elche CF (Primera)"
+      },
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club (Primera)"
+      },
+      {
+       "id": "2627-2-20-lpa-ten",
+       "t": "UD Las Palmas – CD Tenerife (Segunda)"
+      },
+      {
+       "id": "2627-2-20-ovi-cas",
+       "t": "Real Oviedo – CD Castellón (Segunda)"
+      },
+      {
+       "id": "2627-5-18-ue-sant-andreu-real-jaen",
+       "t": "UE Sant Andreu – Real Jaén (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-18-zamora-real-union",
+       "t": "Zamora – Real Unión (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-18-aguilas-fc-atletico-madrileno",
+       "t": "Águilas FC – Atlético Madrileño (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-18-cd-extremadura-ud-ourense",
+       "t": "CD Extremadura – UD Ourense (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-24T18:07:42+01:00",
     "nuevos": 0,
@@ -36962,22 +37219,6 @@
     ],
     "detalle": [],
     "avisos": 19,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-23T22:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
     "items": {
      "resultados": [],
      "canales": [],
