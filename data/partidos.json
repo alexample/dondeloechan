@@ -36690,9 +36690,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-25T17:07:42+01:00",
+  "comprobado": "2026-12-25T18:07:41+01:00",
   "cambio": "2026-12-24T21:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-25T18:07:41+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 28,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-25T17:07:42+01:00",
     "nuevos": 0,
@@ -37174,56 +37195,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-24T21:07:41+01:00",
-    "nuevos": 3,
-    "horas": 0,
-    "canales": 5,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: RC Celta – RC Deportivo",
-     "Nuevo partido: RCD Mallorca – Real Sporting",
-     "Nuevo partido: Barakaldo CF – Mérida"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      },
-      {
-       "id": "2627-1-18-cel-dep",
-       "t": "RC Celta – RC Deportivo"
-      },
-      {
-       "id": "2627-2-20-mll-spo",
-       "t": "RCD Mallorca – Real Sporting"
-      },
-      {
-       "id": "2627-5-18-barakaldo-cf-merida",
-       "t": "Barakaldo CF – Mérida"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-18-cel-dep",
-       "t": "RC Celta – RC Deportivo (Primera)"
-      },
-      {
-       "id": "2627-2-20-mll-spo",
-       "t": "RCD Mallorca – Real Sporting (Segunda)"
-      },
-      {
-       "id": "2627-5-18-barakaldo-cf-merida",
-       "t": "Barakaldo CF – Mérida (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
