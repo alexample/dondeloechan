@@ -36690,9 +36690,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-25T12:07:40+01:00",
+  "comprobado": "2026-12-25T13:07:42+01:00",
   "cambio": "2026-12-24T21:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-25T13:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-25T12:07:40+01:00",
     "nuevos": 0,
@@ -37268,90 +37289,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-24T17:07:43+01:00",
-    "nuevos": 7,
-    "horas": 0,
-    "canales": 7,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Real Madrid – Getafe CF",
-     "Nuevo partido: Cádiz CF – Albacete BP",
-     "Nuevo partido: Real Avilés Industrial – CP Cacereño",
-     "Nuevo partido: Ponferradina – Arenas Club",
-     "Nuevo partido: CD Teruel – Antequera",
-     "Nuevo partido: Algeciras CF – Real Zaragoza",
-     "Nuevo partido: CD Coria – Racing Ferrol"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rma-get",
-       "t": "Real Madrid – Getafe CF"
-      },
-      {
-       "id": "2627-2-20-cad-alb",
-       "t": "Cádiz CF – Albacete BP"
-      },
-      {
-       "id": "2627-5-18-real-aviles-industrial-cp-cacereno",
-       "t": "Real Avilés Industrial – CP Cacereño"
-      },
-      {
-       "id": "2627-5-18-ponferradina-arenas-club",
-       "t": "Ponferradina – Arenas Club"
-      },
-      {
-       "id": "2627-5-18-cd-teruel-antequera",
-       "t": "CD Teruel – Antequera"
-      },
-      {
-       "id": "2627-5-18-algeciras-cf-real-zaragoza",
-       "t": "Algeciras CF – Real Zaragoza"
-      },
-      {
-       "id": "2627-5-18-cd-coria-racing-ferrol",
-       "t": "CD Coria – Racing Ferrol"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-18-rma-get",
-       "t": "Real Madrid – Getafe CF (Primera)"
-      },
-      {
-       "id": "2627-2-20-cad-alb",
-       "t": "Cádiz CF – Albacete BP (Segunda)"
-      },
-      {
-       "id": "2627-5-18-real-aviles-industrial-cp-cacereno",
-       "t": "Real Avilés Industrial – CP Cacereño (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-18-ponferradina-arenas-club",
-       "t": "Ponferradina – Arenas Club (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-18-cd-teruel-antequera",
-       "t": "CD Teruel – Antequera (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-18-algeciras-cf-real-zaragoza",
-       "t": "Algeciras CF – Real Zaragoza (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-18-cd-coria-racing-ferrol",
-       "t": "CD Coria – Racing Ferrol (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
