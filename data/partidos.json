@@ -36690,9 +36690,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-25T14:07:42+01:00",
+  "comprobado": "2026-12-25T15:07:41+01:00",
   "cambio": "2026-12-24T21:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-25T15:07:41+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-25T14:07:42+01:00",
     "nuevos": 0,
@@ -37203,97 +37224,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-24T18:42:20+01:00",
-    "nuevos": 8,
-    "horas": 0,
-    "canales": 10,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: Málaga CF – Elche CF",
-     "Nuevo partido: Real Racing Club – Athletic Club",
-     "Nuevo partido: UD Las Palmas – CD Tenerife",
-     "Nuevo partido: Real Oviedo – CD Castellón",
-     "Nuevo partido: UE Sant Andreu – Real Jaén",
-     "Nuevo partido: Zamora – Real Unión",
-     "Nuevo partido: Águilas FC – Atlético Madrileño",
-     "Nuevo partido: CD Extremadura – UD Ourense"
-    ],
-    "avisos": 28,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-mal-elc",
-       "t": "Málaga CF – Elche CF"
-      },
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      },
-      {
-       "id": "2627-2-20-lpa-ten",
-       "t": "UD Las Palmas – CD Tenerife"
-      },
-      {
-       "id": "2627-2-20-ovi-cas",
-       "t": "Real Oviedo – CD Castellón"
-      },
-      {
-       "id": "2627-5-18-ue-sant-andreu-real-jaen",
-       "t": "UE Sant Andreu – Real Jaén"
-      },
-      {
-       "id": "2627-5-18-zamora-real-union",
-       "t": "Zamora – Real Unión"
-      },
-      {
-       "id": "2627-5-18-aguilas-fc-atletico-madrileno",
-       "t": "Águilas FC – Atlético Madrileño"
-      },
-      {
-       "id": "2627-5-18-cd-extremadura-ud-ourense",
-       "t": "CD Extremadura – UD Ourense"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-18-mal-elc",
-       "t": "Málaga CF – Elche CF (Primera)"
-      },
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club (Primera)"
-      },
-      {
-       "id": "2627-2-20-lpa-ten",
-       "t": "UD Las Palmas – CD Tenerife (Segunda)"
-      },
-      {
-       "id": "2627-2-20-ovi-cas",
-       "t": "Real Oviedo – CD Castellón (Segunda)"
-      },
-      {
-       "id": "2627-5-18-ue-sant-andreu-real-jaen",
-       "t": "UE Sant Andreu – Real Jaén (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-18-zamora-real-union",
-       "t": "Zamora – Real Unión (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-18-aguilas-fc-atletico-madrileno",
-       "t": "Águilas FC – Atlético Madrileño (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-18-cd-extremadura-ud-ourense",
-       "t": "CD Extremadura – UD Ourense (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
