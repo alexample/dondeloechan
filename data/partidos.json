@@ -36690,9 +36690,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-25T07:07:42+01:00",
+  "comprobado": "2026-12-25T08:07:42+01:00",
   "cambio": "2026-12-24T21:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-25T08:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-25T07:07:42+01:00",
     "nuevos": 0,
@@ -37350,22 +37371,6 @@
        "t": "Juventud Torremolinos – UD Ibiza (1ª RFEF)"
       }
      ]
-    }
-   },
-   {
-    "hora": "2026-12-24T11:17:35+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
     }
    }
   ]
