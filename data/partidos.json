@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T13:07:43+01:00",
+ "actualizado": "2026-12-26T20:07:40+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -29027,26 +29027,6 @@
    ]
   },
   {
-   "id": "2627-5-16-zamora-barakaldo-cf",
-   "liga": 5,
-   "jornada": "16",
-   "inicio": "2026-12-12T16:30:00+01:00",
-   "local": "Zamora",
-   "localId": "zamora",
-   "visitante": "Barakaldo CF",
-   "visitanteId": "barakaldo-cf",
-   "canales": [
-    "fanplay",
-    "fclub"
-   ],
-   "provisional": false,
-   "localAbbr": "ZAM",
-   "visitanteAbbr": "BAR",
-   "etiqueta": "Grupo 1",
-   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
-   "estado": "aplazado"
-  },
-  {
    "id": "2627-1-16-mal-bar",
    "liga": 1,
    "jornada": "16",
@@ -35083,6 +35063,26 @@
    "localAbbr": "MUR",
    "visitanteAbbr": "VIB",
    "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-5-16-zamora-barakaldo-cf",
+   "liga": 5,
+   "jornada": "16",
+   "inicio": "2027-01-06T19:30:00+01:00",
+   "local": "Zamora",
+   "localId": "zamora",
+   "visitante": "Barakaldo CF",
+   "visitanteId": "barakaldo-cf",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": false,
+   "localAbbr": "ZAM",
+   "visitanteAbbr": "BAR",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
+   "estado": "aplazado"
   }
  ],
  "clasificacion": {
@@ -36774,9 +36774,37 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-26T19:07:46+01:00",
-  "cambio": "2026-12-26T13:07:43+01:00",
+  "comprobado": "2026-12-26T20:07:40+01:00",
+  "cambio": "2026-12-26T20:07:40+01:00",
   "historial": [
+   {
+    "hora": "2026-12-26T20:07:40+01:00",
+    "nuevos": 0,
+    "horas": 1,
+    "canales": 2,
+    "resultados": 1,
+    "tablas": [],
+    "detalle": [
+     "Nueva hora: Zamora – Barakaldo CF, 06/01 19:30"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      }
+     ],
+     "horas": [
+      {
+       "id": "2627-5-16-zamora-barakaldo-cf",
+       "t": "Zamora – Barakaldo CF: nueva fecha tras el aplazamiento"
+      }
+     ],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-26T19:07:46+01:00",
     "nuevos": 0,
@@ -37264,27 +37292,6 @@
     "tablas": [],
     "detalle": [],
     "avisos": 28,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-25T23:51:13+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
     "items": {
      "resultados": [],
      "canales": [
