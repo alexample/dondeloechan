@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T06:07:44+01:00",
+ "actualizado": "2026-12-26T09:07:45+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -36181,17 +36181,6 @@
        "Alcorcón"
       ],
       [
-       "real-murcia",
-       17,
-       9,
-       2,
-       6,
-       22,
-       18,
-       29,
-       "Real Murcia"
-      ],
-      [
        "villarreal-b",
        17,
        7,
@@ -36201,6 +36190,17 @@
        22,
        29,
        "Villarreal B"
+      ],
+      [
+       "real-murcia",
+       17,
+       9,
+       2,
+       6,
+       22,
+       18,
+       29,
+       "Real Murcia"
       ],
       [
        "ud-ibiza",
@@ -36269,17 +36269,6 @@
        "Real Jaén"
       ],
       [
-       "sd-huesca",
-       17,
-       5,
-       6,
-       6,
-       19,
-       24,
-       21,
-       "SD Huesca"
-      ],
-      [
        "atletico-madrileno",
        17,
        5,
@@ -36289,6 +36278,17 @@
        26,
        21,
        "Atlético Madrileño"
+      ],
+      [
+       "sd-huesca",
+       17,
+       5,
+       6,
+       6,
+       19,
+       24,
+       21,
+       "SD Huesca"
       ],
       [
        "gimnastic-de-tarragona",
@@ -36774,9 +36774,32 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-26T08:07:43+01:00",
-  "cambio": "2026-12-26T06:07:44+01:00",
+  "comprobado": "2026-12-26T09:07:45+01:00",
+  "cambio": "2026-12-26T09:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-26T09:07:45+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 19,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-26T08:07:43+01:00",
     "nuevos": 0,
@@ -37307,27 +37330,6 @@
     "tablas": [],
     "detalle": [],
     "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-25T12:07:40+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 28,
     "items": {
      "resultados": [],
      "canales": [
