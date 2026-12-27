@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T16:07:46+01:00",
+ "actualizado": "2026-12-27T17:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -35080,6 +35080,21 @@
    "localAbbr": "MAJ"
   },
   {
+   "id": "2627-3-1-8-de-final-antequera-rso",
+   "liga": 3,
+   "jornada": "1/8 de final",
+   "inicio": "2027-01-06T16:30:00+01:00",
+   "local": "Antequera",
+   "localId": "antequera",
+   "visitante": "Real Sociedad",
+   "visitanteId": "rso",
+   "canales": [
+    "mcopa"
+   ],
+   "provisional": true,
+   "localAbbr": "ANT"
+  },
+  {
    "id": "2627-5-16-zamora-barakaldo-cf",
    "liga": 5,
    "jornada": "16",
@@ -36196,17 +36211,6 @@
        "Alcorcón"
       ],
       [
-       "villarreal-b",
-       17,
-       7,
-       8,
-       2,
-       34,
-       22,
-       29,
-       "Villarreal B"
-      ],
-      [
        "real-murcia",
        17,
        9,
@@ -36216,6 +36220,17 @@
        18,
        29,
        "Real Murcia"
+      ],
+      [
+       "villarreal-b",
+       17,
+       7,
+       8,
+       2,
+       34,
+       22,
+       29,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -36284,17 +36299,6 @@
        "Real Jaén"
       ],
       [
-       "atletico-madrileno",
-       17,
-       5,
-       6,
-       6,
-       26,
-       26,
-       21,
-       "Atlético Madrileño"
-      ],
-      [
        "sd-huesca",
        17,
        5,
@@ -36304,6 +36308,17 @@
        24,
        21,
        "SD Huesca"
+      ],
+      [
+       "atletico-madrileno",
+       17,
+       5,
+       6,
+       6,
+       26,
+       26,
+       21,
+       "Atlético Madrileño"
       ],
       [
        "gimnastic-de-tarragona",
@@ -36789,9 +36804,43 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-27T16:07:46+01:00",
-  "cambio": "2026-12-27T16:07:46+01:00",
+  "comprobado": "2026-12-27T17:07:42+01:00",
+  "cambio": "2026-12-27T17:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-27T17:07:42+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Antequera – Real Sociedad"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      },
+      {
+       "id": "2627-3-1-8-de-final-antequera-rso",
+       "t": "Antequera – Real Sociedad"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-3-1-8-de-final-antequera-rso",
+       "t": "Antequera – Real Sociedad (Copa)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-27T16:07:46+01:00",
     "nuevos": 0,
@@ -37283,38 +37332,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-26T21:07:41+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: Rayo Majadahonda – Atlético de Madrid"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      },
-      {
-       "id": "2627-3-1-8-de-final-rayo-majadahonda-atm",
-       "t": "Rayo Majadahonda – Atlético de Madrid"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-3-1-8-de-final-rayo-majadahonda-atm",
-       "t": "Rayo Majadahonda – Atlético de Madrid (Copa)"
-      }
-     ]
     }
    }
   ]
