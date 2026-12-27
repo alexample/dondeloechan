@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T19:07:41+01:00",
+ "actualizado": "2026-12-27T21:07:41+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -35127,6 +35127,29 @@
    "etiqueta": "Grupo 1",
    "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago).",
    "estado": "aplazado"
+  },
+  {
+   "id": "2627-3-1-8-de-final-ce-europa-rma",
+   "liga": 3,
+   "jornada": "1/8 de final",
+   "inicio": "2027-01-06T21:00:00+01:00",
+   "local": "CE Europa",
+   "localId": "ce-europa",
+   "visitante": "Real Madrid",
+   "visitanteId": "rma",
+   "canales": [
+    "la1",
+    {
+     "name": "TV3",
+     "short": "TV3",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de Cataluña y en su web."
+    },
+    "rtveplay"
+   ],
+   "provisional": true,
+   "localAbbr": "EUR"
   }
  ],
  "clasificacion": {
@@ -36818,9 +36841,41 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-27T20:43:48+01:00",
-  "cambio": "2026-12-27T19:07:41+01:00",
+  "comprobado": "2026-12-27T21:07:41+01:00",
+  "cambio": "2026-12-27T21:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-27T21:07:41+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: CE Europa – Real Madrid"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      },
+      {
+       "id": "2627-3-1-8-de-final-ce-europa-rma",
+       "t": "CE Europa – Real Madrid"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-3-1-8-de-final-ce-europa-rma",
+       "t": "CE Europa – Real Madrid (Copa)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-27T20:43:48+01:00",
     "nuevos": 0,
@@ -37319,27 +37374,6 @@
    },
    {
     "hora": "2026-12-27T01:43:35+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-27T01:07:41+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 2,
