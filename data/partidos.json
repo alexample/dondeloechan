@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T17:07:42+01:00",
+ "actualizado": "2026-12-27T19:07:41+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -35095,6 +35095,20 @@
    "localAbbr": "ANT"
   },
   {
+   "id": "2627-3-1-8-de-final-ath-dep",
+   "liga": 3,
+   "jornada": "1/8 de final",
+   "inicio": "2027-01-06T18:45:00+01:00",
+   "local": "Athletic Club",
+   "localId": "ath",
+   "visitante": "RC Deportivo",
+   "visitanteId": "dep",
+   "canales": [
+    "mcopa"
+   ],
+   "provisional": true
+  },
+  {
    "id": "2627-5-16-zamora-barakaldo-cf",
    "liga": 5,
    "jornada": "16",
@@ -36804,9 +36818,41 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-27T18:07:41+01:00",
-  "cambio": "2026-12-27T17:07:42+01:00",
+  "comprobado": "2026-12-27T19:07:41+01:00",
+  "cambio": "2026-12-27T19:07:41+01:00",
   "historial": [
+   {
+    "hora": "2026-12-27T19:07:41+01:00",
+    "nuevos": 1,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: Athletic Club – RC Deportivo"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      },
+      {
+       "id": "2627-3-1-8-de-final-ath-dep",
+       "t": "Athletic Club – RC Deportivo"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-3-1-8-de-final-ath-dep",
+       "t": "Athletic Club – RC Deportivo (Copa)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-27T18:07:41+01:00",
     "nuevos": 0,
@@ -37294,27 +37340,6 @@
    },
    {
     "hora": "2026-12-26T23:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-26T22:07:41+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 2,
