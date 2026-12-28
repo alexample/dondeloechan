@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T20:07:43+01:00",
+ "actualizado": "2026-12-28T21:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34517,7 +34517,7 @@
    "canales": [
     "daznll"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-20-gra-alm",
@@ -34533,7 +34533,7 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-18-hercules-alcorcon",
@@ -34550,7 +34550,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "HER",
    "visitanteAbbr": "ALC",
    "etiqueta": "Grupo 2"
@@ -35174,6 +35174,36 @@
    "localId": "ten",
    "visitante": "Sevilla FC",
    "visitanteId": "sev",
+   "canales": [
+    "mcopa"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-3-1-8-de-final-spo-bar",
+   "liga": 3,
+   "jornada": "1/8 de final",
+   "inicio": "2027-01-07T21:00:00+01:00",
+   "local": "Real Sporting",
+   "localId": "spo",
+   "visitante": "FC Barcelona",
+   "visitanteId": "bar",
+   "canales": [
+    "mliga",
+    "mcopa",
+    "orange1"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-3-1-8-de-final-val-ala",
+   "liga": 3,
+   "jornada": "1/8 de final",
+   "inicio": "2027-01-07T21:00:00+01:00",
+   "local": "Valencia CF",
+   "localId": "val",
+   "visitante": "Deportivo Alavés",
+   "visitanteId": "ala",
    "canales": [
     "mcopa"
    ],
@@ -36869,9 +36899,65 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-28T20:07:43+01:00",
-  "cambio": "2026-12-28T20:07:43+01:00",
+  "comprobado": "2026-12-28T21:07:42+01:00",
+  "cambio": "2026-12-28T21:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-28T21:07:42+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 7,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: Valencia CF – Deportivo Alavés",
+     "Nuevo partido: Real Sporting – FC Barcelona",
+     "Canal confirmado: RCD Espanyol – FC Barcelona",
+     "Canal confirmado: Granada CF – UD Almería",
+     "Canal confirmado: Hércules – Alcorcón"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      },
+      {
+       "id": "2627-1-18-esp-bar",
+       "t": "RCD Espanyol – FC Barcelona · confirmado"
+      },
+      {
+       "id": "2627-2-20-gra-alm",
+       "t": "Granada CF – UD Almería · confirmado"
+      },
+      {
+       "id": "2627-5-18-hercules-alcorcon",
+       "t": "Hércules – Alcorcón · confirmado"
+      },
+      {
+       "id": "2627-3-1-8-de-final-val-ala",
+       "t": "Valencia CF – Deportivo Alavés"
+      },
+      {
+       "id": "2627-3-1-8-de-final-spo-bar",
+       "t": "Real Sporting – FC Barcelona"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-3-1-8-de-final-val-ala",
+       "t": "Valencia CF – Deportivo Alavés (Copa)"
+      },
+      {
+       "id": "2627-3-1-8-de-final-spo-bar",
+       "t": "Real Sporting – FC Barcelona (Copa)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-28T20:07:43+01:00",
     "nuevos": 1,
@@ -37439,29 +37525,6 @@
     ],
     "detalle": [],
     "avisos": 28,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-28T00:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 41,
     "items": {
      "resultados": [],
      "canales": [
