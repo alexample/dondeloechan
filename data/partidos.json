@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T13:07:46+01:00",
+ "actualizado": "2026-12-28T14:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34331,7 +34331,7 @@
    "canales": [
     "daznll"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-20-eib-rsb",
@@ -34346,7 +34346,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-1-18-lev-val",
@@ -36248,17 +36248,6 @@
        "Alcorcón"
       ],
       [
-       "villarreal-b",
-       17,
-       7,
-       8,
-       2,
-       34,
-       22,
-       29,
-       "Villarreal B"
-      ],
-      [
        "real-murcia",
        17,
        9,
@@ -36268,6 +36257,17 @@
        18,
        29,
        "Real Murcia"
+      ],
+      [
+       "villarreal-b",
+       17,
+       7,
+       8,
+       2,
+       34,
+       22,
+       29,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -36336,17 +36336,6 @@
        "Real Jaén"
       ],
       [
-       "atletico-madrileno",
-       17,
-       5,
-       6,
-       6,
-       26,
-       26,
-       21,
-       "Atlético Madrileño"
-      ],
-      [
        "sd-huesca",
        17,
        5,
@@ -36356,6 +36345,17 @@
        24,
        21,
        "SD Huesca"
+      ],
+      [
+       "atletico-madrileno",
+       17,
+       5,
+       6,
+       6,
+       26,
+       26,
+       21,
+       "Atlético Madrileño"
       ],
       [
        "gimnastic-de-tarragona",
@@ -36841,9 +36841,43 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-28T13:07:46+01:00",
-  "cambio": "2026-12-28T13:07:46+01:00",
+  "comprobado": "2026-12-28T14:07:43+01:00",
+  "cambio": "2026-12-28T14:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-28T14:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Canal confirmado: Rayo Vallecano – Atlético de Madrid",
+     "Canal confirmado: SD Eibar – Real Sociedad B"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      },
+      {
+       "id": "2627-1-18-ray-atm",
+       "t": "Rayo Vallecano – Atlético de Madrid · confirmado"
+      },
+      {
+       "id": "2627-2-20-eib-rsb",
+       "t": "SD Eibar – Real Sociedad B · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-28T13:07:46+01:00",
     "nuevos": 0,
@@ -37363,40 +37397,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-27T17:07:42+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Antequera – Real Sociedad"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      },
-      {
-       "id": "2627-3-1-8-de-final-antequera-rso",
-       "t": "Antequera – Real Sociedad"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-3-1-8-de-final-antequera-rso",
-       "t": "Antequera – Real Sociedad (Copa)"
-      }
-     ]
     }
    }
   ]
