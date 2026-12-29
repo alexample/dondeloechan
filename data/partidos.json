@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T19:07:44+01:00",
+ "actualizado": "2026-12-29T21:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34945,7 +34945,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "BAR",
    "visitanteAbbr": "MER",
    "etiqueta": "Grupo 1"
@@ -34962,7 +34962,7 @@
    "canales": [
     "mliga"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-20-mll-spo",
@@ -34978,7 +34978,7 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-20-leg-clb",
@@ -35228,6 +35228,36 @@
    "localAbbr": "CUL",
    "visitanteAbbr": "FAB",
    "etiqueta": "Grupo 1"
+  },
+  {
+   "id": "2627-2-21-sab-vll",
+   "liga": 2,
+   "jornada": "21",
+   "inicio": "2027-01-08T20:30:00+01:00",
+   "local": "CE Sabadell",
+   "localId": "sab",
+   "visitante": "Real Valladolid",
+   "visitanteId": "vll",
+   "canales": [
+    "hyper",
+    "daznhm",
+    "orange2"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-1-19-elc-get",
+   "liga": 1,
+   "jornada": "19",
+   "inicio": "2027-01-08T21:00:00+01:00",
+   "local": "Elche CF",
+   "localId": "elc",
+   "visitante": "Getafe CF",
+   "visitanteId": "get",
+   "canales": [
+    "mliga"
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
@@ -36326,17 +36356,6 @@
        "Alcorcón"
       ],
       [
-       "real-murcia",
-       17,
-       9,
-       2,
-       6,
-       22,
-       18,
-       29,
-       "Real Murcia"
-      ],
-      [
        "villarreal-b",
        17,
        7,
@@ -36346,6 +36365,17 @@
        22,
        29,
        "Villarreal B"
+      ],
+      [
+       "real-murcia",
+       17,
+       9,
+       2,
+       6,
+       22,
+       18,
+       29,
+       "Real Murcia"
       ],
       [
        "ud-ibiza",
@@ -36414,17 +36444,6 @@
        "Real Jaén"
       ],
       [
-       "sd-huesca",
-       17,
-       5,
-       6,
-       6,
-       19,
-       24,
-       21,
-       "SD Huesca"
-      ],
-      [
        "atletico-madrileno",
        17,
        5,
@@ -36434,6 +36453,17 @@
        26,
        21,
        "Atlético Madrileño"
+      ],
+      [
+       "sd-huesca",
+       17,
+       5,
+       6,
+       6,
+       19,
+       24,
+       21,
+       "SD Huesca"
       ],
       [
        "gimnastic-de-tarragona",
@@ -36919,9 +36949,63 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-29T20:07:47+01:00",
-  "cambio": "2026-12-29T19:07:44+01:00",
+  "comprobado": "2026-12-29T21:07:47+01:00",
+  "cambio": "2026-12-29T21:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-29T21:07:47+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 5,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Elche CF – Getafe CF",
+     "Nuevo partido: CE Sabadell – Real Valladolid",
+     "Canal confirmado: RC Celta – RC Deportivo",
+     "Canal confirmado: RCD Mallorca – Real Sporting",
+     "Canal confirmado: Barakaldo CF – Mérida"
+    ],
+    "avisos": 19,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-19-elc-get",
+       "t": "Elche CF – Getafe CF"
+      },
+      {
+       "id": "2627-2-21-sab-vll",
+       "t": "CE Sabadell – Real Valladolid"
+      },
+      {
+       "id": "2627-1-18-cel-dep",
+       "t": "RC Celta – RC Deportivo · confirmado"
+      },
+      {
+       "id": "2627-2-20-mll-spo",
+       "t": "RCD Mallorca – Real Sporting · confirmado"
+      },
+      {
+       "id": "2627-5-18-barakaldo-cf-merida",
+       "t": "Barakaldo CF – Mérida · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-19-elc-get",
+       "t": "Elche CF – Getafe CF (Primera)"
+      },
+      {
+       "id": "2627-2-21-sab-vll",
+       "t": "CE Sabadell – Real Valladolid (Segunda)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-29T20:07:47+01:00",
     "nuevos": 0,
@@ -37499,27 +37583,6 @@
     "tablas": [],
     "detalle": [],
     "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-29T00:07:41+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 28,
     "items": {
      "resultados": [],
      "canales": [
