@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T17:07:42+01:00",
+ "actualizado": "2026-12-29T18:58:02+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34777,7 +34777,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "AGU",
    "visitanteAbbr": "ATM",
    "etiqueta": "Grupo 2",
@@ -34796,7 +34796,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "EXT",
    "visitanteAbbr": "OUR",
    "etiqueta": "Grupo 1",
@@ -34824,7 +34824,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "SAN",
    "visitanteAbbr": "JAE",
    "etiqueta": "Grupo 2"
@@ -34842,7 +34842,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "ZAM",
    "visitanteAbbr": "RUN",
    "etiqueta": "Grupo 1",
@@ -34860,7 +34860,7 @@
    "canales": [
     "daznll"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-1-18-rac-ath",
@@ -34876,7 +34876,7 @@
     "daznll",
     "daznfree"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-20-lpa-ten",
@@ -34912,7 +34912,7 @@
      "how": "Gratis por internet, en su web o aplicación."
     }
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-20-ovi-cas",
@@ -34928,7 +34928,7 @@
     "daznhm",
     "orange2"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-18-barakaldo-cf-merida",
@@ -36899,9 +36899,67 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-29T18:07:44+01:00",
-  "cambio": "2026-12-29T17:07:42+01:00",
+  "comprobado": "2026-12-29T18:58:02+01:00",
+  "cambio": "2026-12-29T18:58:02+01:00",
   "historial": [
+   {
+    "hora": "2026-12-29T18:58:02+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 9,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Málaga CF – Elche CF",
+     "Canal confirmado: Real Racing Club – Athletic Club",
+     "Canal confirmado: UD Las Palmas – CD Tenerife",
+     "Canal confirmado: Real Oviedo – CD Castellón",
+     "Canal confirmado: UE Sant Andreu – Real Jaén",
+     "Canal confirmado: Zamora – Real Unión",
+     "Canal confirmado: Águilas FC – Atlético Madrileño",
+     "Canal confirmado: CD Extremadura – UD Ourense"
+    ],
+    "avisos": 28,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      },
+      {
+       "id": "2627-1-18-mal-elc",
+       "t": "Málaga CF – Elche CF · confirmado"
+      },
+      {
+       "id": "2627-2-20-lpa-ten",
+       "t": "UD Las Palmas – CD Tenerife · confirmado"
+      },
+      {
+       "id": "2627-2-20-ovi-cas",
+       "t": "Real Oviedo – CD Castellón · confirmado"
+      },
+      {
+       "id": "2627-5-18-ue-sant-andreu-real-jaen",
+       "t": "UE Sant Andreu – Real Jaén · confirmado"
+      },
+      {
+       "id": "2627-5-18-zamora-real-union",
+       "t": "Zamora – Real Unión · confirmado"
+      },
+      {
+       "id": "2627-5-18-aguilas-fc-atletico-madrileno",
+       "t": "Águilas FC – Atlético Madrileño · confirmado"
+      },
+      {
+       "id": "2627-5-18-cd-extremadura-ud-ourense",
+       "t": "CD Extremadura – UD Ourense · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-29T18:07:44+01:00",
     "nuevos": 0,
@@ -37450,62 +37508,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-28T21:07:42+01:00",
-    "nuevos": 2,
-    "horas": 0,
-    "canales": 7,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: Valencia CF – Deportivo Alavés",
-     "Nuevo partido: Real Sporting – FC Barcelona",
-     "Canal confirmado: RCD Espanyol – FC Barcelona",
-     "Canal confirmado: Granada CF – UD Almería",
-     "Canal confirmado: Hércules – Alcorcón"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      },
-      {
-       "id": "2627-1-18-esp-bar",
-       "t": "RCD Espanyol – FC Barcelona · confirmado"
-      },
-      {
-       "id": "2627-2-20-gra-alm",
-       "t": "Granada CF – UD Almería · confirmado"
-      },
-      {
-       "id": "2627-5-18-hercules-alcorcon",
-       "t": "Hércules – Alcorcón · confirmado"
-      },
-      {
-       "id": "2627-3-1-8-de-final-val-ala",
-       "t": "Valencia CF – Deportivo Alavés"
-      },
-      {
-       "id": "2627-3-1-8-de-final-spo-bar",
-       "t": "Real Sporting – FC Barcelona"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-3-1-8-de-final-val-ala",
-       "t": "Valencia CF – Deportivo Alavés (Copa)"
-      },
-      {
-       "id": "2627-3-1-8-de-final-spo-bar",
-       "t": "Real Sporting – FC Barcelona (Copa)"
-      }
-     ]
     }
    }
   ]
