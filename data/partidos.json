@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T13:07:42+01:00",
+ "actualizado": "2026-12-29T14:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34620,7 +34620,7 @@
    "canales": [
     "mliga"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-20-cor-and",
@@ -34635,7 +34635,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-18-algeciras-cf-real-zaragoza",
@@ -36899,9 +36899,41 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-29T13:07:42+01:00",
-  "cambio": "2026-12-29T13:07:42+01:00",
+  "comprobado": "2026-12-29T14:07:43+01:00",
+  "cambio": "2026-12-29T14:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-29T14:07:43+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Canal confirmado: Villarreal CF – Sevilla FC",
+     "Canal confirmado: Córdoba CF – FC Andorra"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      },
+      {
+       "id": "2627-1-18-vil-sev",
+       "t": "Villarreal CF – Sevilla FC · confirmado"
+      },
+      {
+       "id": "2627-2-20-cor-and",
+       "t": "Córdoba CF – FC Andorra · confirmado"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-29T13:07:42+01:00",
     "nuevos": 0,
@@ -37486,43 +37518,6 @@
       {
        "id": "2627-5-18-gimnastic-de-tarragona-rayo-majadahonda",
        "t": "Gimnàstic de Tarragona – Rayo Majadahonda · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-28T17:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 5,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: Levante UD – Valencia CF",
-     "Canal confirmado: Girona FC – CE Sabadell",
-     "Canal confirmado: Real Madrid Castilla – CE Europa"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      },
-      {
-       "id": "2627-1-18-lev-val",
-       "t": "Levante UD – Valencia CF · confirmado"
-      },
-      {
-       "id": "2627-2-20-gir-sab",
-       "t": "Girona FC – CE Sabadell · confirmado"
-      },
-      {
-       "id": "2627-5-18-real-madrid-castilla-ce-europa",
-       "t": "Real Madrid Castilla – CE Europa · confirmado"
       }
      ],
      "horas": [],
