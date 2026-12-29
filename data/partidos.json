@@ -36899,9 +36899,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-29T10:07:48+01:00",
+  "comprobado": "2026-12-29T10:31:01+01:00",
   "cambio": "2026-12-29T10:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-29T10:31:01+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-29T10:07:48+01:00",
     "nuevos": 0,
@@ -37500,35 +37521,6 @@
       {
        "id": "2627-2-20-eib-rsb",
        "t": "SD Eibar – Real Sociedad B · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-28T13:07:46+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 3,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Canal confirmado: Mirandés – Cultural Leonesa"
-    ],
-    "avisos": 19,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      },
-      {
-       "id": "2627-5-18-mirandes-cultural-leonesa",
-       "t": "Mirandés – Cultural Leonesa · confirmado"
       }
      ],
      "horas": [],
