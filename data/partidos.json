@@ -36899,9 +36899,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-29T10:31:01+01:00",
+  "comprobado": "2026-12-29T11:07:42+01:00",
   "cambio": "2026-12-29T10:07:48+01:00",
   "historial": [
+   {
+    "hora": "2026-12-29T11:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-18-rac-ath",
+       "t": "Real Racing Club – Athletic Club"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-29T10:31:01+01:00",
     "nuevos": 0,
@@ -37487,40 +37508,6 @@
       {
        "id": "2627-1-18-rac-ath",
        "t": "Real Racing Club – Athletic Club"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-28T14:07:43+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 4,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Canal confirmado: Rayo Vallecano – Atlético de Madrid",
-     "Canal confirmado: SD Eibar – Real Sociedad B"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      },
-      {
-       "id": "2627-1-18-ray-atm",
-       "t": "Rayo Vallecano – Atlético de Madrid · confirmado"
-      },
-      {
-       "id": "2627-2-20-eib-rsb",
-       "t": "SD Eibar – Real Sociedad B · confirmado"
       }
      ],
      "horas": [],
