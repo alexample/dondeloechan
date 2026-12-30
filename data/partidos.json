@@ -37209,9 +37209,25 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-30T19:07:43+01:00",
+  "comprobado": "2026-12-30T20:07:49+01:00",
   "cambio": "2026-12-30T19:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-30T20:07:49+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 0,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-30T19:07:43+01:00",
     "nuevos": 5,
@@ -37733,36 +37749,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-29T22:07:43+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 1,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: UD Logroñés – Bilbao Athletic"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-19-ud-logrones-bilbao-athletic",
-       "t": "UD Logroñés – Bilbao Athletic"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-19-ud-logrones-bilbao-athletic",
-       "t": "UD Logroñés – Bilbao Athletic (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
