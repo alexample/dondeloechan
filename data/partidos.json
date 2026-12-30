@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T19:07:43+01:00",
+ "actualizado": "2026-12-30T21:07:45+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -35027,7 +35027,7 @@
    "canales": [
     "daznll"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-2-20-eld-ceu",
@@ -35042,7 +35042,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-18-real-murcia-villarreal-b",
@@ -35518,6 +35518,55 @@
    "visitanteAbbr": "TOR",
    "etiqueta": "Grupo 2",
    "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-1-19-rma-lev",
+   "liga": 1,
+   "jornada": "19",
+   "inicio": "2027-01-09T21:00:00+01:00",
+   "local": "Real Madrid",
+   "localId": "rma",
+   "visitante": "Levante UD",
+   "visitanteId": "lev",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-21-ceu-gir",
+   "liga": 2,
+   "jornada": "21",
+   "inicio": "2027-01-09T21:00:00+01:00",
+   "local": "AD Ceuta FC",
+   "localId": "ceu",
+   "visitante": "Girona FC",
+   "visitanteId": "gir",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-5-19-real-union-ponferradina",
+   "liga": 5,
+   "jornada": "19",
+   "inicio": "2027-01-09T21:00:00+01:00",
+   "local": "Real Unión",
+   "localId": "real-union",
+   "visitante": "Ponferradina",
+   "visitanteId": "ponferradina",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "RUN",
+   "visitanteAbbr": "PFR",
+   "etiqueta": "Grupo 1"
   }
  ],
  "clasificacion": {
@@ -37209,9 +37258,65 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-30T20:07:49+01:00",
-  "cambio": "2026-12-30T19:07:43+01:00",
+  "comprobado": "2026-12-30T21:07:45+01:00",
+  "cambio": "2026-12-30T21:07:45+01:00",
   "historial": [
+   {
+    "hora": "2026-12-30T21:07:45+01:00",
+    "nuevos": 3,
+    "horas": 0,
+    "canales": 5,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: Real Madrid – Levante UD",
+     "Nuevo partido: AD Ceuta FC – Girona FC",
+     "Nuevo partido: Real Unión – Ponferradina",
+     "Canal confirmado: Real Betis – Deportivo Alavés",
+     "Canal confirmado: CD Eldense – AD Ceuta FC"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-19-rma-lev",
+       "t": "Real Madrid – Levante UD"
+      },
+      {
+       "id": "2627-2-21-ceu-gir",
+       "t": "AD Ceuta FC – Girona FC"
+      },
+      {
+       "id": "2627-1-18-bet-ala",
+       "t": "Real Betis – Deportivo Alavés · confirmado"
+      },
+      {
+       "id": "2627-2-20-eld-ceu",
+       "t": "CD Eldense – AD Ceuta FC · confirmado"
+      },
+      {
+       "id": "2627-5-19-real-union-ponferradina",
+       "t": "Real Unión – Ponferradina"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-19-rma-lev",
+       "t": "Real Madrid – Levante UD (Primera)"
+      },
+      {
+       "id": "2627-2-21-ceu-gir",
+       "t": "AD Ceuta FC – Girona FC (Segunda)"
+      },
+      {
+       "id": "2627-5-19-real-union-ponferradina",
+       "t": "Real Unión – Ponferradina (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-30T20:07:49+01:00",
     "nuevos": 0,
@@ -37726,24 +37831,6 @@
     ],
     "detalle": [],
     "avisos": 28,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-29T23:07:45+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [],
-    "avisos": 19,
     "items": {
      "resultados": [],
      "canales": [],
