@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T13:07:43+01:00",
+ "actualizado": "2026-12-30T14:08:23+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -35298,6 +35298,49 @@
    "localAbbr": "VIB",
    "visitanteAbbr": "RMC",
    "etiqueta": "Grupo 2"
+  },
+  {
+   "id": "2627-1-19-atm-rac",
+   "liga": 1,
+   "jornada": "19",
+   "inicio": "2027-01-09T14:00:00+01:00",
+   "local": "Atlético de Madrid",
+   "localId": "atm",
+   "visitante": "Real Racing Club",
+   "visitanteId": "rac",
+   "canales": [
+    "mliga"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-21-clb-gra",
+   "liga": 2,
+   "jornada": "21",
+   "inicio": "2027-01-09T14:00:00+01:00",
+   "local": "Celta Fortuna",
+   "localId": "clb",
+   "visitante": "Granada CF",
+   "visitanteId": "gra",
+   "canales": [
+    "hyper",
+    "daznhm",
+    {
+     "name": "Replay YouTube",
+     "short": "REP",
+     "op": "free",
+     "dial": "TDT",
+     "how": "Gratis en la TDT de ver en directo y en su web."
+    },
+    {
+     "name": "Replay",
+     "short": "REP",
+     "op": "free",
+     "dial": "",
+     "how": "Gratis por internet, en su web o aplicación."
+    }
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
@@ -36989,9 +37032,46 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-30T13:07:43+01:00",
-  "cambio": "2026-12-30T13:07:43+01:00",
+  "comprobado": "2026-12-30T14:08:23+01:00",
+  "cambio": "2026-12-30T14:08:23+01:00",
   "historial": [
+   {
+    "hora": "2026-12-30T14:08:23+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 3,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: Atlético de Madrid – Real Racing Club",
+     "Nuevo partido: Celta Fortuna – Granada CF"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-19-atm-rac",
+       "t": "Atlético de Madrid – Real Racing Club"
+      },
+      {
+       "id": "2627-2-21-clb-gra",
+       "t": "Celta Fortuna – Granada CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-19-atm-rac",
+       "t": "Atlético de Madrid – Real Racing Club (Primera)"
+      },
+      {
+       "id": "2627-2-21-clb-gra",
+       "t": "Celta Fortuna – Granada CF (Segunda)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-30T13:07:43+01:00",
     "nuevos": 1,
@@ -37493,38 +37573,6 @@
       {
        "id": "2627-1-18-rac-ath",
        "t": "Real Racing Club – Athletic Club"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-29T17:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 4,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: Real Madrid – Getafe CF",
-     "Canal confirmado: Cádiz CF – Albacete BP"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-18-rac-ath",
-       "t": "Real Racing Club – Athletic Club"
-      },
-      {
-       "id": "2627-1-18-rma-get",
-       "t": "Real Madrid – Getafe CF · confirmado"
-      },
-      {
-       "id": "2627-2-20-cad-alb",
-       "t": "Cádiz CF – Albacete BP · confirmado"
       }
      ],
      "horas": [],
