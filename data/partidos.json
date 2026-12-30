@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T14:08:23+01:00",
+ "actualizado": "2026-12-30T17:07:42+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -35341,6 +35341,94 @@
     }
    ],
    "provisional": true
+  },
+  {
+   "id": "2627-1-19-dep-ray",
+   "liga": 1,
+   "jornada": "19",
+   "inicio": "2027-01-09T16:15:00+01:00",
+   "local": "RC Deportivo",
+   "localId": "dep",
+   "visitante": "Rayo Vallecano",
+   "visitanteId": "ray",
+   "canales": [
+    "daznll",
+    "daznfree"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-21-alb-and",
+   "liga": 2,
+   "jornada": "21",
+   "inicio": "2027-01-09T16:15:00+01:00",
+   "local": "Albacete BP",
+   "localId": "alb",
+   "visitante": "FC Andorra",
+   "visitanteId": "and",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-5-19-antequera-atletico-madrileno",
+   "liga": 5,
+   "jornada": "19",
+   "inicio": "2027-01-09T16:30:00+01:00",
+   "local": "Antequera",
+   "localId": "antequera",
+   "visitante": "Atlético Madrileño",
+   "visitanteId": "atletico-madrileno",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "ANT",
+   "visitanteAbbr": "ATM",
+   "etiqueta": "Grupo 2",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-19-merida-unionistas-de-salamanca",
+   "liga": 5,
+   "jornada": "19",
+   "inicio": "2027-01-09T16:30:00+01:00",
+   "local": "Mérida",
+   "localId": "merida",
+   "visitante": "Unionistas de Salamanca",
+   "visitanteId": "unionistas-de-salamanca",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "MER",
+   "visitanteAbbr": "UNI",
+   "etiqueta": "Grupo 1"
+  },
+  {
+   "id": "2627-5-19-ud-ourense-zamora",
+   "liga": 5,
+   "jornada": "19",
+   "inicio": "2027-01-09T16:30:00+01:00",
+   "local": "UD Ourense",
+   "localId": "ud-ourense",
+   "visitante": "Zamora",
+   "visitanteId": "zamora",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "OUR",
+   "visitanteAbbr": "ZAM",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
   }
  ],
  "clasificacion": {
@@ -37032,9 +37120,73 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-30T16:05:19+01:00",
-  "cambio": "2026-12-30T14:08:23+01:00",
+  "comprobado": "2026-12-30T17:07:42+01:00",
+  "cambio": "2026-12-30T17:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-30T17:07:42+01:00",
+    "nuevos": 5,
+    "horas": 0,
+    "canales": 5,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: RC Deportivo – Rayo Vallecano",
+     "Nuevo partido: Albacete BP – FC Andorra",
+     "Nuevo partido: Mérida – Unionistas de Salamanca",
+     "Nuevo partido: Antequera – Atlético Madrileño",
+     "Nuevo partido: UD Ourense – Zamora"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-19-dep-ray",
+       "t": "RC Deportivo – Rayo Vallecano"
+      },
+      {
+       "id": "2627-2-21-alb-and",
+       "t": "Albacete BP – FC Andorra"
+      },
+      {
+       "id": "2627-5-19-merida-unionistas-de-salamanca",
+       "t": "Mérida – Unionistas de Salamanca"
+      },
+      {
+       "id": "2627-5-19-antequera-atletico-madrileno",
+       "t": "Antequera – Atlético Madrileño"
+      },
+      {
+       "id": "2627-5-19-ud-ourense-zamora",
+       "t": "UD Ourense – Zamora"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-19-dep-ray",
+       "t": "RC Deportivo – Rayo Vallecano (Primera)"
+      },
+      {
+       "id": "2627-2-21-alb-and",
+       "t": "Albacete BP – FC Andorra (Segunda)"
+      },
+      {
+       "id": "2627-5-19-merida-unionistas-de-salamanca",
+       "t": "Mérida – Unionistas de Salamanca (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-19-antequera-atletico-madrileno",
+       "t": "Antequera – Atlético Madrileño (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-19-ud-ourense-zamora",
+       "t": "UD Ourense – Zamora (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-30T16:05:19+01:00",
     "nuevos": 0,
@@ -37502,34 +37654,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-29T19:07:44+01:00",
-    "nuevos": 1,
-    "horas": 0,
-    "canales": 1,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: Cultural Leonesa – Deportivo Fabril"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-19-cultural-leonesa-deportivo-fabril",
-       "t": "Cultural Leonesa – Deportivo Fabril"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-19-cultural-leonesa-deportivo-fabril",
-       "t": "Cultural Leonesa – Deportivo Fabril (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
