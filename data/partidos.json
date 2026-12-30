@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:07:42+01:00",
+ "actualizado": "2026-12-30T19:07:43+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -34993,7 +34993,7 @@
     "hyper",
     "daznhm"
    ],
-   "provisional": true
+   "provisional": false
   },
   {
    "id": "2627-5-18-bilbao-athletic-cd-lugo",
@@ -35010,7 +35010,7 @@
     "fanplay",
     "fclub"
    ],
-   "provisional": true,
+   "provisional": false,
    "localAbbr": "BIL",
    "visitanteAbbr": "LUG",
    "etiqueta": "Grupo 1"
@@ -35428,6 +35428,95 @@
    "localAbbr": "OUR",
    "visitanteAbbr": "ZAM",
    "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-2-21-alm-lpa",
+   "liga": 2,
+   "jornada": "21",
+   "inicio": "2027-01-09T18:30:00+01:00",
+   "local": "UD Almería",
+   "localId": "alm",
+   "visitante": "UD Las Palmas",
+   "visitanteId": "lpa",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-21-mll-ovi",
+   "liga": 2,
+   "jornada": "21",
+   "inicio": "2027-01-09T18:30:00+01:00",
+   "local": "RCD Mallorca",
+   "localId": "mll",
+   "visitante": "Real Oviedo",
+   "visitanteId": "ovi",
+   "canales": [
+    "hyper",
+    "daznhm",
+    "orange2"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-5-19-arenas-club-mirandes",
+   "liga": 5,
+   "jornada": "19",
+   "inicio": "2027-01-09T18:45:00+01:00",
+   "local": "Arenas Club",
+   "localId": "arenas-club",
+   "visitante": "Mirandés",
+   "visitanteId": "mirandes",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "ARE",
+   "visitanteAbbr": "MIR",
+   "etiqueta": "Grupo 1",
+   "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
+  },
+  {
+   "id": "2627-5-19-racing-ferrol-real-aviles-industrial",
+   "liga": 5,
+   "jornada": "19",
+   "inicio": "2027-01-09T18:45:00+01:00",
+   "local": "Racing Ferrol",
+   "localId": "racing-ferrol",
+   "visitante": "Real Avilés Industrial",
+   "visitanteId": "real-aviles-industrial",
+   "canales": [
+    "rfef",
+    "daznrfef",
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "RFE",
+   "visitanteAbbr": "AVI",
+   "etiqueta": "Grupo 1"
+  },
+  {
+   "id": "2627-5-19-rayo-majadahonda-juventud-torremolinos",
+   "liga": 5,
+   "jornada": "19",
+   "inicio": "2027-01-09T18:45:00+01:00",
+   "local": "Rayo Majadahonda",
+   "localId": "rayo-majadahonda",
+   "visitante": "Juventud Torremolinos",
+   "visitanteId": "juventud-torremolinos",
+   "canales": [
+    "fanplay",
+    "fclub"
+   ],
+   "provisional": true,
+   "localAbbr": "MAJ",
+   "visitanteAbbr": "TOR",
+   "etiqueta": "Grupo 2",
    "nota": "No está entre los 10 de Movistar Plus+ y DAZN: solo se puede ver en FANPLAY TV o FootballClub (de pago)."
   }
  ],
@@ -37120,9 +37209,83 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-30T18:07:47+01:00",
-  "cambio": "2026-12-30T17:07:42+01:00",
+  "comprobado": "2026-12-30T19:07:43+01:00",
+  "cambio": "2026-12-30T19:07:43+01:00",
   "historial": [
+   {
+    "hora": "2026-12-30T19:07:43+01:00",
+    "nuevos": 5,
+    "horas": 0,
+    "canales": 7,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [
+     "Nuevo partido: UD Almería – UD Las Palmas",
+     "Nuevo partido: RCD Mallorca – Real Oviedo",
+     "Nuevo partido: Racing Ferrol – Real Avilés Industrial",
+     "Nuevo partido: Arenas Club – Mirandés",
+     "Nuevo partido: Rayo Majadahonda – Juventud Torremolinos",
+     "Canal confirmado: CD Leganés – Celta Fortuna",
+     "Canal confirmado: Bilbao Athletic – CD Lugo"
+    ],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-2-21-alm-lpa",
+       "t": "UD Almería – UD Las Palmas"
+      },
+      {
+       "id": "2627-2-21-mll-ovi",
+       "t": "RCD Mallorca – Real Oviedo"
+      },
+      {
+       "id": "2627-2-20-leg-clb",
+       "t": "CD Leganés – Celta Fortuna · confirmado"
+      },
+      {
+       "id": "2627-5-18-bilbao-athletic-cd-lugo",
+       "t": "Bilbao Athletic – CD Lugo · confirmado"
+      },
+      {
+       "id": "2627-5-19-racing-ferrol-real-aviles-industrial",
+       "t": "Racing Ferrol – Real Avilés Industrial"
+      },
+      {
+       "id": "2627-5-19-arenas-club-mirandes",
+       "t": "Arenas Club – Mirandés"
+      },
+      {
+       "id": "2627-5-19-rayo-majadahonda-juventud-torremolinos",
+       "t": "Rayo Majadahonda – Juventud Torremolinos"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-2-21-alm-lpa",
+       "t": "UD Almería – UD Las Palmas (Segunda)"
+      },
+      {
+       "id": "2627-2-21-mll-ovi",
+       "t": "RCD Mallorca – Real Oviedo (Segunda)"
+      },
+      {
+       "id": "2627-5-19-racing-ferrol-real-aviles-industrial",
+       "t": "Racing Ferrol – Real Avilés Industrial (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-19-arenas-club-mirandes",
+       "t": "Arenas Club – Mirandés (1ª RFEF)"
+      },
+      {
+       "id": "2627-5-19-rayo-majadahonda-juventud-torremolinos",
+       "t": "Rayo Majadahonda – Juventud Torremolinos (1ª RFEF)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-30T18:07:47+01:00",
     "nuevos": 0,
@@ -37598,60 +37761,6 @@
       {
        "id": "2627-5-19-ud-logrones-bilbao-athletic",
        "t": "UD Logroñés – Bilbao Athletic (1ª RFEF)"
-      }
-     ]
-    }
-   },
-   {
-    "hora": "2026-12-29T21:07:47+01:00",
-    "nuevos": 2,
-    "horas": 0,
-    "canales": 5,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Elche CF – Getafe CF",
-     "Nuevo partido: CE Sabadell – Real Valladolid",
-     "Canal confirmado: RC Celta – RC Deportivo",
-     "Canal confirmado: RCD Mallorca – Real Sporting",
-     "Canal confirmado: Barakaldo CF – Mérida"
-    ],
-    "avisos": 19,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-19-elc-get",
-       "t": "Elche CF – Getafe CF"
-      },
-      {
-       "id": "2627-2-21-sab-vll",
-       "t": "CE Sabadell – Real Valladolid"
-      },
-      {
-       "id": "2627-1-18-cel-dep",
-       "t": "RC Celta – RC Deportivo · confirmado"
-      },
-      {
-       "id": "2627-2-20-mll-spo",
-       "t": "RCD Mallorca – Real Sporting · confirmado"
-      },
-      {
-       "id": "2627-5-18-barakaldo-cf-merida",
-       "t": "Barakaldo CF – Mérida · confirmado"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-19-elc-get",
-       "t": "Elche CF – Getafe CF (Primera)"
-      },
-      {
-       "id": "2627-2-21-sab-vll",
-       "t": "CE Sabadell – Real Valladolid (Segunda)"
       }
      ]
     }
