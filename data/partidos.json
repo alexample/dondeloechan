@@ -37487,9 +37487,30 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-31T17:07:42+01:00",
+  "comprobado": "2026-12-31T18:07:44+01:00",
   "cambio": "2026-12-31T17:07:42+01:00",
   "historial": [
+   {
+    "hora": "2026-12-31T18:07:44+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 28,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-19-val-mal",
+       "t": "Valencia CF – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2026-12-31T17:07:42+01:00",
     "nuevos": 4,
@@ -37991,62 +38012,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-30T21:07:45+01:00",
-    "nuevos": 3,
-    "horas": 0,
-    "canales": 5,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: Real Madrid – Levante UD",
-     "Nuevo partido: AD Ceuta FC – Girona FC",
-     "Nuevo partido: Real Unión – Ponferradina",
-     "Canal confirmado: Real Betis – Deportivo Alavés",
-     "Canal confirmado: CD Eldense – AD Ceuta FC"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-19-rma-lev",
-       "t": "Real Madrid – Levante UD"
-      },
-      {
-       "id": "2627-2-21-ceu-gir",
-       "t": "AD Ceuta FC – Girona FC"
-      },
-      {
-       "id": "2627-1-18-bet-ala",
-       "t": "Real Betis – Deportivo Alavés · confirmado"
-      },
-      {
-       "id": "2627-2-20-eld-ceu",
-       "t": "CD Eldense – AD Ceuta FC · confirmado"
-      },
-      {
-       "id": "2627-5-19-real-union-ponferradina",
-       "t": "Real Unión – Ponferradina"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-19-rma-lev",
-       "t": "Real Madrid – Levante UD (Primera)"
-      },
-      {
-       "id": "2627-2-21-ceu-gir",
-       "t": "AD Ceuta FC – Girona FC (Segunda)"
-      },
-      {
-       "id": "2627-5-19-real-union-ponferradina",
-       "t": "Real Unión – Ponferradina (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
