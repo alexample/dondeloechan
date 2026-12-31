@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T17:07:42+01:00",
+ "actualizado": "2026-12-31T19:07:47+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -35796,6 +35796,35 @@
    "visitanteAbbr": "EXT",
    "etiqueta": "Grupo 1",
    "nota": "No está entre los 10 de Movistar Plus+ y DAZN. En abierto lo emite TVG; completo, en FANPLAY TV y FootballClub."
+  },
+  {
+   "id": "2627-1-19-ath-vil",
+   "liga": 1,
+   "jornada": "19",
+   "inicio": "2027-01-10T18:30:00+01:00",
+   "local": "Athletic Club",
+   "localId": "ath",
+   "visitante": "Villarreal CF",
+   "visitanteId": "vil",
+   "canales": [
+    "daznll"
+   ],
+   "provisional": true
+  },
+  {
+   "id": "2627-2-21-spo-cor",
+   "liga": 2,
+   "jornada": "21",
+   "inicio": "2027-01-10T18:30:00+01:00",
+   "local": "Real Sporting",
+   "localId": "spo",
+   "visitante": "Córdoba CF",
+   "visitanteId": "cor",
+   "canales": [
+    "hyper",
+    "daznhm"
+   ],
+   "provisional": true
   }
  ],
  "clasificacion": {
@@ -36894,17 +36923,6 @@
        "Alcorcón"
       ],
       [
-       "real-murcia",
-       17,
-       9,
-       2,
-       6,
-       22,
-       18,
-       29,
-       "Real Murcia"
-      ],
-      [
        "villarreal-b",
        17,
        7,
@@ -36914,6 +36932,17 @@
        22,
        29,
        "Villarreal B"
+      ],
+      [
+       "real-murcia",
+       17,
+       9,
+       2,
+       6,
+       22,
+       18,
+       29,
+       "Real Murcia"
       ],
       [
        "ud-ibiza",
@@ -36982,17 +37011,6 @@
        "Real Jaén"
       ],
       [
-       "sd-huesca",
-       17,
-       5,
-       6,
-       6,
-       19,
-       24,
-       21,
-       "SD Huesca"
-      ],
-      [
        "atletico-madrileno",
        17,
        5,
@@ -37002,6 +37020,17 @@
        26,
        21,
        "Atlético Madrileño"
+      ],
+      [
+       "sd-huesca",
+       17,
+       5,
+       6,
+       6,
+       19,
+       24,
+       21,
+       "SD Huesca"
       ],
       [
        "gimnastic-de-tarragona",
@@ -37487,9 +37516,52 @@
   }
  },
  "robot": {
-  "comprobado": "2026-12-31T18:07:44+01:00",
-  "cambio": "2026-12-31T17:07:42+01:00",
+  "comprobado": "2026-12-31T19:07:47+01:00",
+  "cambio": "2026-12-31T19:07:47+01:00",
   "historial": [
+   {
+    "hora": "2026-12-31T19:07:47+01:00",
+    "nuevos": 2,
+    "horas": 0,
+    "canales": 4,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [
+     "Nuevo partido: Athletic Club – Villarreal CF",
+     "Nuevo partido: Real Sporting – Córdoba CF"
+    ],
+    "avisos": 19,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-19-val-mal",
+       "t": "Valencia CF – Málaga CF"
+      },
+      {
+       "id": "2627-1-19-ath-vil",
+       "t": "Athletic Club – Villarreal CF"
+      },
+      {
+       "id": "2627-2-21-spo-cor",
+       "t": "Real Sporting – Córdoba CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": [
+      {
+       "id": "2627-1-19-ath-vil",
+       "t": "Athletic Club – Villarreal CF (Primera)"
+      },
+      {
+       "id": "2627-2-21-spo-cor",
+       "t": "Real Sporting – Córdoba CF (Segunda)"
+      }
+     ]
+    }
+   },
    {
     "hora": "2026-12-31T18:07:44+01:00",
     "nuevos": 0,
@@ -37987,29 +38059,6 @@
     "items": {
      "resultados": [],
      "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-30T22:07:41+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 1,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Canal confirmado: Real Murcia – Villarreal B"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-18-real-murcia-villarreal-b",
-       "t": "Real Murcia – Villarreal B · confirmado"
-      }
-     ],
      "horas": [],
      "nuevos": []
     }
