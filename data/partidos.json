@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T07:07:42+01:00",
+ "actualizado": "2027-01-01T16:07:46+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -37028,17 +37028,6 @@
        "Alcorcón"
       ],
       [
-       "real-murcia",
-       17,
-       9,
-       2,
-       6,
-       22,
-       18,
-       29,
-       "Real Murcia"
-      ],
-      [
        "villarreal-b",
        17,
        7,
@@ -37048,6 +37037,17 @@
        22,
        29,
        "Villarreal B"
+      ],
+      [
+       "real-murcia",
+       17,
+       9,
+       2,
+       6,
+       22,
+       18,
+       29,
+       "Real Murcia"
       ],
       [
        "ud-ibiza",
@@ -37116,17 +37116,6 @@
        "Real Jaén"
       ],
       [
-       "sd-huesca",
-       17,
-       5,
-       6,
-       6,
-       19,
-       24,
-       21,
-       "SD Huesca"
-      ],
-      [
        "atletico-madrileno",
        17,
        5,
@@ -37136,6 +37125,17 @@
        26,
        21,
        "Atlético Madrileño"
+      ],
+      [
+       "sd-huesca",
+       17,
+       5,
+       6,
+       6,
+       19,
+       24,
+       21,
+       "SD Huesca"
       ],
       [
        "gimnastic-de-tarragona",
@@ -37621,9 +37621,32 @@
   }
  },
  "robot": {
-  "comprobado": "2027-01-01T15:07:41+01:00",
-  "cambio": "2027-01-01T07:07:42+01:00",
+  "comprobado": "2027-01-01T16:07:46+01:00",
+  "cambio": "2027-01-01T16:07:46+01:00",
   "historial": [
+   {
+    "hora": "2027-01-01T16:07:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 19,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-19-val-mal",
+       "t": "Valencia CF – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2027-01-01T15:07:41+01:00",
     "nuevos": 0,
@@ -38166,49 +38189,6 @@
       {
        "id": "2627-5-19-real-murcia-aguilas-fc",
        "t": "Real Murcia – Águilas FC (1ª RFEF)"
-      }
-     ]
-    }
-   },
-   {
-    "hora": "2026-12-31T19:07:47+01:00",
-    "nuevos": 2,
-    "horas": 0,
-    "canales": 4,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: Athletic Club – Villarreal CF",
-     "Nuevo partido: Real Sporting – Córdoba CF"
-    ],
-    "avisos": 19,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-19-val-mal",
-       "t": "Valencia CF – Málaga CF"
-      },
-      {
-       "id": "2627-1-19-ath-vil",
-       "t": "Athletic Club – Villarreal CF"
-      },
-      {
-       "id": "2627-2-21-spo-cor",
-       "t": "Real Sporting – Córdoba CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-19-ath-vil",
-       "t": "Athletic Club – Villarreal CF (Primera)"
-      },
-      {
-       "id": "2627-2-21-spo-cor",
-       "t": "Real Sporting – Córdoba CF (Segunda)"
       }
      ]
     }
