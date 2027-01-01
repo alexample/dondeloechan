@@ -37621,9 +37621,30 @@
   }
  },
  "robot": {
-  "comprobado": "2027-01-01T09:07:41+01:00",
+  "comprobado": "2027-01-01T09:14:46+01:00",
   "cambio": "2027-01-01T07:07:42+01:00",
   "historial": [
+   {
+    "hora": "2027-01-01T09:14:46+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-19-val-mal",
+       "t": "Valencia CF – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2027-01-01T09:07:41+01:00",
     "nuevos": 0,
@@ -38268,43 +38289,6 @@
      "canales": [],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-31T12:07:41+01:00",
-    "nuevos": 2,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: Alcorcón – Cartagena",
-     "Nuevo partido: UD Ibiza – Algeciras CF"
-    ],
-    "avisos": 28,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-19-alcorcon-cartagena",
-       "t": "Alcorcón – Cartagena"
-      },
-      {
-       "id": "2627-5-19-ud-ibiza-algeciras-cf",
-       "t": "UD Ibiza – Algeciras CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-19-alcorcon-cartagena",
-       "t": "Alcorcón – Cartagena (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-19-ud-ibiza-algeciras-cf",
-       "t": "UD Ibiza – Algeciras CF (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
