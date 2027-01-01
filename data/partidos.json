@@ -37621,9 +37621,30 @@
   }
  },
  "robot": {
-  "comprobado": "2027-01-01T13:07:40+01:00",
+  "comprobado": "2027-01-01T14:07:42+01:00",
   "cambio": "2027-01-01T07:07:42+01:00",
   "historial": [
+   {
+    "hora": "2027-01-01T14:07:42+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-19-val-mal",
+       "t": "Valencia CF – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2027-01-01T13:07:40+01:00",
     "nuevos": 0,
@@ -38190,61 +38211,6 @@
      ],
      "horas": [],
      "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-31T17:07:42+01:00",
-    "nuevos": 4,
-    "horas": 0,
-    "canales": 5,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [
-     "Nuevo partido: RCD Espanyol – Real Betis",
-     "Nuevo partido: Valencia CF – Málaga CF",
-     "Nuevo partido: CD Leganés – SD Eibar",
-     "Nuevo partido: CD Lugo – CD Extremadura"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-19-esp-bet",
-       "t": "RCD Espanyol – Real Betis"
-      },
-      {
-       "id": "2627-1-19-val-mal",
-       "t": "Valencia CF – Málaga CF"
-      },
-      {
-       "id": "2627-2-21-leg-eib",
-       "t": "CD Leganés – SD Eibar"
-      },
-      {
-       "id": "2627-5-19-cd-lugo-cd-extremadura",
-       "t": "CD Lugo – CD Extremadura"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-1-19-esp-bet",
-       "t": "RCD Espanyol – Real Betis (Primera)"
-      },
-      {
-       "id": "2627-1-19-val-mal",
-       "t": "Valencia CF – Málaga CF (Primera)"
-      },
-      {
-       "id": "2627-2-21-leg-eib",
-       "t": "CD Leganés – SD Eibar (Segunda)"
-      },
-      {
-       "id": "2627-5-19-cd-lugo-cd-extremadura",
-       "t": "CD Lugo – CD Extremadura (1ª RFEF)"
-      }
-     ]
     }
    }
   ]
