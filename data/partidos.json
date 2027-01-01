@@ -37621,9 +37621,30 @@
   }
  },
  "robot": {
-  "comprobado": "2027-01-01T12:07:41+01:00",
+  "comprobado": "2027-01-01T13:07:40+01:00",
   "cambio": "2027-01-01T07:07:42+01:00",
   "historial": [
+   {
+    "hora": "2027-01-01T13:07:40+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-19-val-mal",
+       "t": "Valencia CF – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2027-01-01T12:07:41+01:00",
     "nuevos": 0,
@@ -38222,63 +38243,6 @@
       {
        "id": "2627-5-19-cd-lugo-cd-extremadura",
        "t": "CD Lugo – CD Extremadura (1ª RFEF)"
-      }
-     ]
-    }
-   },
-   {
-    "hora": "2026-12-31T16:07:40+01:00",
-    "nuevos": 4,
-    "horas": 0,
-    "canales": 4,
-    "resultados": 0,
-    "tablas": [
-     "Primera Federación"
-    ],
-    "detalle": [
-     "Nuevo partido: SD Huesca – Hércules",
-     "Nuevo partido: CP Cacereño – Barakaldo CF",
-     "Nuevo partido: Pontevedra – CD Coria",
-     "Nuevo partido: CE Europa – CD Teruel"
-    ],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-5-19-sd-huesca-hercules",
-       "t": "SD Huesca – Hércules"
-      },
-      {
-       "id": "2627-5-19-cp-cacereno-barakaldo-cf",
-       "t": "CP Cacereño – Barakaldo CF"
-      },
-      {
-       "id": "2627-5-19-pontevedra-cd-coria",
-       "t": "Pontevedra – CD Coria"
-      },
-      {
-       "id": "2627-5-19-ce-europa-cd-teruel",
-       "t": "CE Europa – CD Teruel"
-      }
-     ],
-     "horas": [],
-     "nuevos": [
-      {
-       "id": "2627-5-19-sd-huesca-hercules",
-       "t": "SD Huesca – Hércules (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-19-cp-cacereno-barakaldo-cf",
-       "t": "CP Cacereño – Barakaldo CF (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-19-pontevedra-cd-coria",
-       "t": "Pontevedra – CD Coria (1ª RFEF)"
-      },
-      {
-       "id": "2627-5-19-ce-europa-cd-teruel",
-       "t": "CE Europa – CD Teruel (1ª RFEF)"
       }
      ]
     }
