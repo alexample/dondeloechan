@@ -37621,9 +37621,30 @@
   }
  },
  "robot": {
-  "comprobado": "2027-01-01T00:07:41+01:00",
+  "comprobado": "2027-01-01T01:07:41+01:00",
   "cambio": "2027-01-01T00:07:41+01:00",
   "historial": [
+   {
+    "hora": "2027-01-01T01:07:41+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-19-val-mal",
+       "t": "Valencia CF – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2027-01-01T00:07:41+01:00",
     "nuevos": 0,
@@ -38223,22 +38244,6 @@
    },
    {
     "hora": "2026-12-31T04:07:42+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 0,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2026-12-31T03:39:25+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 0,

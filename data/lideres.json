@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T21:09:42+00:00",
+ "actualizado": "2027-01-01T00:09:28+00:00",
  "fuente": "ESPN",
  "ligas": {
   "1": {
@@ -1059,15 +1059,6 @@
      "media": 1.17
     },
     {
-     "id": "84064",
-     "j": "Jorge Moreno",
-     "eq": "Tenerife",
-     "pj": 12,
-     "gc": 15,
-     "par": 0,
-     "media": 1.25
-    },
-    {
      "id": "264077",
      "j": "Dani Martín",
      "eq": "Tenerife",
@@ -1075,6 +1066,15 @@
      "gc": 23,
      "par": 39,
      "media": 1.28
+    },
+    {
+     "id": "189960",
+     "j": "Ander Cantero",
+     "eq": "Burgos",
+     "pj": 19,
+     "gc": 25,
+     "par": 53,
+     "media": 1.32
     }
    ]
   },
