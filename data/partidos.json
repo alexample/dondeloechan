@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T04:27:50+01:00",
+ "actualizado": "2027-01-02T05:07:41+01:00",
  "partidos": [
   {
    "id": "2627-2-10-leg-cor",
@@ -37057,17 +37057,6 @@
        "Alcorcón"
       ],
       [
-       "villarreal-b",
-       17,
-       7,
-       8,
-       2,
-       34,
-       22,
-       29,
-       "Villarreal B"
-      ],
-      [
        "real-murcia",
        17,
        9,
@@ -37077,6 +37066,17 @@
        18,
        29,
        "Real Murcia"
+      ],
+      [
+       "villarreal-b",
+       17,
+       7,
+       8,
+       2,
+       34,
+       22,
+       29,
+       "Villarreal B"
       ],
       [
        "ud-ibiza",
@@ -37145,17 +37145,6 @@
        "Real Jaén"
       ],
       [
-       "atletico-madrileno",
-       17,
-       5,
-       6,
-       6,
-       26,
-       26,
-       21,
-       "Atlético Madrileño"
-      ],
-      [
        "sd-huesca",
        17,
        5,
@@ -37165,6 +37154,17 @@
        24,
        21,
        "SD Huesca"
+      ],
+      [
+       "atletico-madrileno",
+       17,
+       5,
+       6,
+       6,
+       26,
+       26,
+       21,
+       "Atlético Madrileño"
       ],
       [
        "gimnastic-de-tarragona",
@@ -37650,9 +37650,32 @@
   }
  },
  "robot": {
-  "comprobado": "2027-01-02T04:27:50+01:00",
-  "cambio": "2027-01-02T04:27:50+01:00",
+  "comprobado": "2027-01-02T05:07:41+01:00",
+  "cambio": "2027-01-02T05:07:41+01:00",
   "historial": [
+   {
+    "hora": "2027-01-02T05:07:41+01:00",
+    "nuevos": 0,
+    "horas": 0,
+    "canales": 2,
+    "resultados": 0,
+    "tablas": [
+     "Primera Federación"
+    ],
+    "detalle": [],
+    "avisos": 6,
+    "items": {
+     "resultados": [],
+     "canales": [
+      {
+       "id": "2627-1-19-val-mal",
+       "t": "Valencia CF – Málaga CF"
+      }
+     ],
+     "horas": [],
+     "nuevos": []
+    }
+   },
    {
     "hora": "2027-01-02T04:27:50+01:00",
     "nuevos": 0,
@@ -38156,27 +38179,6 @@
    },
    {
     "hora": "2027-01-01T09:14:46+01:00",
-    "nuevos": 0,
-    "horas": 0,
-    "canales": 2,
-    "resultados": 0,
-    "tablas": [],
-    "detalle": [],
-    "avisos": 6,
-    "items": {
-     "resultados": [],
-     "canales": [
-      {
-       "id": "2627-1-19-val-mal",
-       "t": "Valencia CF – Málaga CF"
-      }
-     ],
-     "horas": [],
-     "nuevos": []
-    }
-   },
-   {
-    "hora": "2027-01-01T09:07:41+01:00",
     "nuevos": 0,
     "horas": 0,
     "canales": 2,
